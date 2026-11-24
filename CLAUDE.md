@@ -908,3 +908,6 @@ arrancar.
 4. Añadir el capítulo a `comun/concordancia.json`.
 5. Cambiar en `site/kaccayana/index.html` la tarjeta «en preparación» por un
    enlace real.
+
+## Material de referencia
+- `comun/recursos-en-linea.md`: cursos grabados, conferencias y textos en línea sobre gramática pāḷi. Consultar al buscar explicaciones orales o fuentes secundarias.
