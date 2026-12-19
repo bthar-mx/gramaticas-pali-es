@@ -1,14 +1,14 @@
 {
  "meta": {
-  "version": "0.4",
-  "fecha": "2026-10-15",
+  "version": "0.5",
+  "fecha": "2026-12-19",
   "estado": {
    "es": "Revisado",
    "en": "Revised"
   },
   "nota_version": {
-   "es": "«Partículas» revisado entrada por entrada contra las gramáticas y el Canon, como «Indeclinables» en la 0.3: traducciones, sentidos, ejemplos y referencias corregidos, sentidos añadidos con la etiqueta IEBH, la página PTS junto a la del Sexto Concilio y dos erratas de la 0.1 revertidas (C-119, C-151); la lista está al pie. Sin la etiqueta «En revisión». Antes, en la versión 0.3 (15 de octubre de 2026), la revisión de «Indeclinables».",
-   "en": "«Particles» revised entry by entry against the grammars and the Canon, as «Indeclinables» was in 0.3: translations, senses, examples and references corrected, senses added with the IEBH label, the PTS page beside the Sixth Council page, and two errata from 0.1 reverted (C-119, C-151); the list is at the foot. No longer labelled «Under review». Earlier, in version 0.3 (15 October 2026), the revision of «Indeclinables»."
+   "es": "Los sentidos de cada prefijo van numerados. Se añaden, con la etiqueta IEBH y su fuente, lo que el Catupadavibhāga del Saddanīti (cap. XXVII) trae y la página no tenía como entrada propia: el sentido *abhinipphanna* de *pa* y las partículas *kva* y *kuhiṃ*; cotejado con las clases de Sayadaw U Issariya sobre ese capítulo. Antes, en la 0.4 (15 de octubre de 2026), la revisión de «Partículas».",
+   "en": "The senses of each prefix are numbered. Added, with the IEBH label and their source, what the Catupadavibhāga of Saddanīti (ch. XXVII) has and the page lacked as an entry of its own: the sense *abhinipphanna* of *pa* and the particles *kva* and *kuhiṃ*; checked against Sayadaw U Issariya’s classes on that chapter. Earlier, in 0.4 (15 October 2026), the revision of «Particles»."
   },
   "atribucion": {
    "es": "Bhikkhu Nandisena, edición revisada por IEBH",
@@ -2556,6 +2556,10 @@
   "33": {
    "es": "Según Kacc. §601 (Rū. §334), las formas en *tave*, *tuna*, etc. no reciben el tratamiento de nombre; Niruttidīpanī (Nir. p. 162) precisa que tras *tvā*/*tvāna* se elide la primera inflexión y tras *tuṃ*/*tave* la cuarta.",
    "en": "According to Kacc. §601 (Rū. §334), forms in *tave*, *tuna*, etc. do not receive the treatment of a noun; Niruttidīpanī (Nir. p. 162) specifies that after *tvā*/*tvāna* the first inflection is elided and after *tuṃ*/*tave* the fourth."
+  },
+  "34": {
+   "es": "Sad. (Smith pp. 881–882): *abhinipphanne – pakataṃ*, ya citado en la nota 2; aquí como sentido propio. Lo explica Sayadaw U Issariya en la clase 5 de su curso sobre el Catupadavibhāga del Saddanīti.",
+   "en": "Sad. (Smith pp. 881–882): *abhinipphanne – pakataṃ*, already cited in note 2; here as a sense of its own. Explained by Sayadaw U Issariya in class 5 of his course on the Catupadavibhāga of Saddanīti."
   }
  },
  "clases": [
@@ -2609,7 +2613,8 @@
       {
        "tipo": "txt",
        "es": "Modo (*pakāra*):",
-       "en": "Mode (*pakāra*):"
+       "en": "Mode (*pakāra*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -2620,7 +2625,8 @@
       {
        "tipo": "txt",
        "es": "Comienzo (*ādikamma*):[^2]",
-       "en": "Beginning (*ādikamma*):[^2]"
+       "en": "Beginning (*ādikamma*):[^2]",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -2631,7 +2637,8 @@
       {
        "tipo": "txt",
        "es": "Prominente; principal (*padhāna*):",
-       "en": "Prominent; principal (*padhāna*):"
+       "en": "Prominent; principal (*padhāna*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -2642,7 +2649,8 @@
       {
        "tipo": "txt",
        "es": "Supremacía (*issariya*):",
-       "en": "Supremacy (*issariya*):"
+       "en": "Supremacy (*issariya*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -2653,7 +2661,8 @@
       {
        "tipo": "txt",
        "es": "Dentro (*antobhāva*):",
-       "en": "Inside (*antobhāva*):"
+       "en": "Inside (*antobhāva*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -2664,7 +2673,8 @@
       {
        "tipo": "txt",
        "es": "Separación (*viyoga*):",
-       "en": "Separation (*viyoga*):"
+       "en": "Separation (*viyoga*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -2675,7 +2685,8 @@
       {
        "tipo": "txt",
        "es": "Más allá de ése, el siguiente en la serie (*tappara*):[^3]",
-       "en": "Beyond that, the next in the series (*tappara*):[^3]"
+       "en": "Beyond that, the next in the series (*tappara*):[^3]",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -2687,7 +2698,8 @@
        "tipo": "txt",
        "es": "Sucesión (de generaciones) (*tadanubandha*):[^16]",
        "en": "Succession (of generations) (*tadanubandha*):[^16]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -2704,7 +2716,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de mucho, abundancia (*bhusattha*):",
-       "en": "In the sense of much, abundance (*bhusattha*):"
+       "en": "In the sense of much, abundance (*bhusattha*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -2715,7 +2728,8 @@
       {
        "tipo": "txt",
        "es": "Origen (*sambhava*):",
-       "en": "Origin (*sambhava*):"
+       "en": "Origin (*sambhava*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -2726,7 +2740,8 @@
       {
        "tipo": "txt",
        "es": "Satisfacción (*titti*):",
-       "en": "Satisfaction (*titti*):"
+       "en": "Satisfaction (*titti*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -2743,7 +2758,8 @@
       {
        "tipo": "txt",
        "es": "Limpio (*anāvila*):",
-       "en": "Clean (*anāvila*):"
+       "en": "Clean (*anāvila*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -2754,13 +2770,27 @@
       {
        "tipo": "txt",
        "es": "Aspiración (*patthana*):",
-       "en": "Aspiration (*patthana*):"
+       "en": "Aspiration (*patthana*):",
+       "acep": 13
       },
       {
        "tipo": "ej",
        "es": "determinación, deseo.",
        "en": "resolve, wish.",
        "pali": "paṇihitaṃ"
+      },
+      {
+       "tipo": "txt",
+       "es": "Realizado, llevado a cabo (*abhinipphanna*):[^34]",
+       "en": "Accomplished, brought about (*abhinipphanna*):[^34]",
+       "nuevo": true,
+       "acep": 14
+      },
+      {
+       "tipo": "ej",
+       "pali": "pakataṃ",
+       "es": "hecho, realizado.",
+       "en": "done, made."
       }
      ]
     },
@@ -2771,7 +2801,8 @@
       {
        "tipo": "txt",
        "es": "Disminución (*parihāni*):",
-       "en": "Decline (*parihāni*):"
+       "en": "Decline (*parihāni*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -2782,7 +2813,8 @@
       {
        "tipo": "txt",
        "es": "Derrota (*parājaya*):[^4]",
-       "en": "Defeat (*parājaya*):[^4]"
+       "en": "Defeat (*parājaya*):[^4]",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -2793,7 +2825,8 @@
       {
        "tipo": "txt",
        "es": "Destino (*gati*):",
-       "en": "Destination (*gati*):"
+       "en": "Destination (*gati*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -2804,7 +2837,8 @@
       {
        "tipo": "txt",
        "es": "Esfuerzo, denuedo (*vikkama*):",
-       "en": "Effort, valour (*vikkama*):"
+       "en": "Effort, valour (*vikkama*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -2815,7 +2849,8 @@
       {
        "tipo": "txt",
        "es": "Frotando; tocando (*āmasana*):",
-       "en": "Rubbing; touching (*āmasana*):"
+       "en": "Rubbing; touching (*āmasana*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -2832,7 +2867,8 @@
       {
        "tipo": "txt",
        "es": "Completo; sin residuo (*nissesa*):",
-       "en": "Complete; without remainder (*nissesa*):"
+       "en": "Complete; without remainder (*nissesa*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -2849,7 +2885,8 @@
       {
        "tipo": "txt",
        "es": "Salido (*niggata*):",
-       "en": "Gone out (*niggata*):"
+       "en": "Gone out (*niggata*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -2866,7 +2903,8 @@
       {
        "tipo": "txt",
        "es": "Llevar afuera (*nīharaṇa*):",
-       "en": "Taking out (*nīharaṇa*):"
+       "en": "Taking out (*nīharaṇa*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -2877,7 +2915,8 @@
       {
        "tipo": "txt",
        "es": "Poner dentro; hacer entrar (*antopavesana*):",
-       "en": "Putting inside; making enter (*antopavesana*):"
+       "en": "Putting inside; making enter (*antopavesana*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -2888,7 +2927,8 @@
       {
        "tipo": "txt",
        "es": "Inexistencia (*abhāva*):",
-       "en": "Non-existence (*abhāva*):"
+       "en": "Non-existence (*abhāva*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -2899,7 +2939,8 @@
       {
        "tipo": "txt",
        "es": "Prevención; prohibición (*nisedha*):",
-       "en": "Prevention; prohibition (*nisedha*):"
+       "en": "Prevention; prohibition (*nisedha*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -2910,7 +2951,8 @@
       {
        "tipo": "txt",
        "es": "Salida, haber salido (*nikkhanta*):",
-       "en": "Exit, having gone out (*nikkhanta*):"
+       "en": "Exit, having gone out (*nikkhanta*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -2921,7 +2963,8 @@
       {
        "tipo": "txt",
        "es": "Manifestación (*pātubhāva*):",
-       "en": "Manifestation (*pātubhāva*):"
+       "en": "Manifestation (*pātubhāva*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -2932,7 +2975,8 @@
       {
        "tipo": "txt",
        "es": "Determinación (*avadhāraṇa*):",
-       "en": "Determination (*avadhāraṇa*):"
+       "en": "Determination (*avadhāraṇa*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -2943,7 +2987,8 @@
       {
        "tipo": "txt",
        "es": "División, separación (*vibhajana*):",
-       "en": "Division, separation (*vibhajana*):"
+       "en": "Division, separation (*vibhajana*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -2954,7 +2999,8 @@
       {
        "tipo": "txt",
        "es": "Símil, ejemplo (*upamā*):",
-       "en": "Simile, example (*upamā*):"
+       "en": "Simile, example (*upamā*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -2965,7 +3011,8 @@
       {
        "tipo": "txt",
        "es": "Consideración (*upadhāraṇa*):",
-       "en": "Consideration (*upadhāraṇa*):"
+       "en": "Consideration (*upadhāraṇa*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -2976,7 +3023,8 @@
       {
        "tipo": "txt",
        "es": "Fin, conclusión (*avasāna*):",
-       "en": "End, conclusion (*avasāna*):"
+       "en": "End, conclusion (*avasāna*):",
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -2987,7 +3035,8 @@
       {
        "tipo": "txt",
        "es": "Hábil, listo (*cheka*):",
-       "en": "Skilful, clever (*cheka*):"
+       "en": "Skilful, clever (*cheka*):",
+       "acep": 14
       },
       {
        "tipo": "ej",
@@ -3004,7 +3053,8 @@
       {
        "tipo": "txt",
        "es": "Sacar afuera (*nīharaṇa*):[^18]",
-       "en": "Taking out (*nīharaṇa*):[^18]"
+       "en": "Taking out (*nīharaṇa*):[^18]",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3015,7 +3065,8 @@
       {
        "tipo": "txt",
        "es": "Cubriendo, obstrucción (*āvaraṇa*):",
-       "en": "Covering, obstruction (*āvaraṇa*):"
+       "en": "Covering, obstruction (*āvaraṇa*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3027,7 +3078,8 @@
        "tipo": "txt",
        "es": "Salida (*niggama*):[^19]",
        "en": "Departure (*niggama*):[^19]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3044,7 +3096,8 @@
       {
        "tipo": "txt",
        "es": "Salido, ido arriba (*uggata*):",
-       "en": "Gone out, gone up (*uggata*):"
+       "en": "Gone out, gone up (*uggata*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3055,7 +3108,8 @@
       {
        "tipo": "txt",
        "es": "Acción hacia arriba (*uddhakamma*):",
-       "en": "Upward action (*uddhakamma*):"
+       "en": "Upward action (*uddhakamma*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3072,7 +3126,8 @@
       {
        "tipo": "txt",
        "es": "Prominente; principal (*padhāna*):",
-       "en": "Prominent; principal (*padhāna*):"
+       "en": "Prominent; principal (*padhāna*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3083,7 +3138,8 @@
       {
        "tipo": "txt",
        "es": "Separación (*viyoga*):",
-       "en": "Separation (*viyoga*):"
+       "en": "Separation (*viyoga*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3094,7 +3150,8 @@
       {
        "tipo": "txt",
        "es": "Origen (*sambhava*):",
-       "en": "Origin (*sambhava*):"
+       "en": "Origin (*sambhava*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3105,7 +3162,8 @@
       {
        "tipo": "txt",
        "es": "Obtención de existencia, surgimiento (*attalābha*; var. *atthalābha*):[^20]",
-       "en": "Obtaining existence, arising (*attalābha*; var. *atthalābha*):[^20]"
+       "en": "Obtaining existence, arising (*attalābha*; var. *atthalābha*):[^20]",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3116,7 +3174,8 @@
       {
        "tipo": "txt",
        "es": "Poder, habilidad (*satti*):",
-       "en": "Power, ability (*satti*):"
+       "en": "Power, ability (*satti*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3127,7 +3186,8 @@
       {
        "tipo": "txt",
        "es": "Enunciación (de algo) en su propia forma (*sarūpakathana*), es decir, *uddesa*, enunciación sumaria (cf. nota 6; Nir. p. 158):",
-       "en": "Stating (something) in its own form (*sarūpakathana*), that is, *uddesa*, summary statement (cf. note 6; Nir. p. 158):"
+       "en": "Stating (something) in its own form (*sarūpakathana*), that is, *uddesa*, summary statement (cf. note 6; Nir. p. 158):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -3144,7 +3204,8 @@
       {
        "tipo": "txt",
        "es": "Desagradable (*asobhana*):",
-       "en": "Unpleasant (*asobhana*):"
+       "en": "Unpleasant (*asobhana*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3155,7 +3216,8 @@
       {
        "tipo": "txt",
        "es": "Inexistencia (*abhāva*):[^21]",
-       "en": "Non-existence (*abhāva*):[^21]"
+       "en": "Non-existence (*abhāva*):[^21]",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3166,7 +3228,8 @@
       {
        "tipo": "txt",
        "es": "Vil (*kucchita*):",
-       "en": "Vile (*kucchita*):"
+       "en": "Vile (*kucchita*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3177,7 +3240,8 @@
       {
        "tipo": "txt",
        "es": "Ausencia de prosperidad (*asamiddhi*):",
-       "en": "Absence of prosperity (*asamiddhi*):"
+       "en": "Absence of prosperity (*asamiddhi*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3188,7 +3252,8 @@
       {
        "tipo": "txt",
        "es": "Difícil (*kiccha*):",
-       "en": "Difficult (*kiccha*):"
+       "en": "Difficult (*kiccha*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3199,7 +3264,8 @@
       {
        "tipo": "txt",
        "es": "Fealdad; mala apariencia (*virūpatā*):",
-       "en": "Ugliness; bad appearance (*virūpatā*):"
+       "en": "Ugliness; bad appearance (*virūpatā*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3222,7 +3288,8 @@
       {
        "tipo": "txt",
        "es": "Combinación (*samodhāna*):",
-       "en": "Combination (*samodhāna*):"
+       "en": "Combination (*samodhāna*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3233,7 +3300,8 @@
       {
        "tipo": "txt",
        "es": "Correctamente y en forma pareja (*sammā-sama*):",
-       "en": "Rightly and evenly (*sammā-sama*):"
+       "en": "Rightly and evenly (*sammā-sama*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3250,7 +3318,8 @@
       {
        "tipo": "txt",
        "es": "Estado de estar por todas partes (*samantabhāva*):",
-       "en": "State of being everywhere (*samantabhāva*):"
+       "en": "State of being everywhere (*samantabhāva*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3267,7 +3336,8 @@
       {
        "tipo": "txt",
        "es": "Reunión, encuentro (*saṅgata*):",
-       "en": "Meeting, encounter (*saṅgata*):"
+       "en": "Meeting, encounter (*saṅgata*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3278,7 +3348,8 @@
       {
        "tipo": "txt",
        "es": "Resumen, abreviación (*saṅkhepa*):",
-       "en": "Summary, abbreviation (*saṅkhepa*):"
+       "en": "Summary, abbreviation (*saṅkhepa*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3289,7 +3360,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de mucho, abundancia (*bhusattha*):",
-       "en": "In the sense of much, abundance (*bhusattha*):"
+       "en": "In the sense of much, abundance (*bhusattha*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3300,7 +3372,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de junto (*sahattha*):",
-       "en": "In the sense of together (*sahattha*):"
+       "en": "In the sense of together (*sahattha*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3311,7 +3384,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de poco (*appattha*):",
-       "en": "In the sense of little (*appattha*):"
+       "en": "In the sense of little (*appattha*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -3322,7 +3396,8 @@
       {
        "tipo": "txt",
        "es": "Origen (*pabhava*):",
-       "en": "Origin (*pabhava*):"
+       "en": "Origin (*pabhava*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -3333,7 +3408,8 @@
       {
        "tipo": "txt",
        "es": "Condición de estar enfrente (*abhimukhabhāva*):",
-       "en": "Condition of being in front (*abhimukhabhāva*):"
+       "en": "Condition of being in front (*abhimukhabhāva*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -3344,7 +3420,8 @@
       {
        "tipo": "txt",
        "es": "Acogida, inclusión (*saṅgaha*):",
-       "en": "Welcoming, inclusion (*saṅgaha*):"
+       "en": "Welcoming, inclusion (*saṅgaha*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -3355,7 +3432,8 @@
       {
        "tipo": "txt",
        "es": "Cubriendo, cerrando (*pidhāna*):",
-       "en": "Covering, closing (*pidhāna*):"
+       "en": "Covering, closing (*pidhāna*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -3366,7 +3444,8 @@
       {
        "tipo": "txt",
        "es": "Hacer una y otra vez (*punappunakaraṇa*):",
-       "en": "Doing again and again (*punappunakaraṇa*):"
+       "en": "Doing again and again (*punappunakaraṇa*):",
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -3377,7 +3456,8 @@
       {
        "tipo": "txt",
        "es": "Prosperidad, éxito (*samiddhi*):",
-       "en": "Prosperity, success (*samiddhi*):"
+       "en": "Prosperity, success (*samiddhi*):",
+       "acep": 14
       },
       {
        "tipo": "ej",
@@ -3394,7 +3474,8 @@
       {
        "tipo": "txt",
        "es": "Distinción (*visesa*):",
-       "en": "Distinction (*visesa*):"
+       "en": "Distinction (*visesa*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3411,7 +3492,8 @@
       {
        "tipo": "txt",
        "es": "Variedad, muchas formas (*vividha*):",
-       "en": "Variety, many forms (*vividha*):"
+       "en": "Variety, many forms (*vividha*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3428,7 +3510,8 @@
       {
        "tipo": "txt",
        "es": "Oposición (*viruddha*):",
-       "en": "Opposition (*viruddha*):"
+       "en": "Opposition (*viruddha*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3439,7 +3522,8 @@
       {
        "tipo": "txt",
        "es": "Ausencia (*vigata*):",
-       "en": "Absence (*vigata*):"
+       "en": "Absence (*vigata*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3450,7 +3534,8 @@
       {
        "tipo": "txt",
        "es": "Fealdad; mala apariencia (*virūpatā*):",
-       "en": "Ugliness; bad appearance (*virūpatā*):"
+       "en": "Ugliness; bad appearance (*virūpatā*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3462,7 +3547,8 @@
        "tipo": "txt",
        "es": "Separación (*viyoga*):[^22]",
        "en": "Separation (*viyoga*):[^22]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3474,7 +3560,8 @@
        "tipo": "txt",
        "es": "Comienzo de la acción (*ādikamma*):",
        "en": "Beginning of the action (*ādikamma*):",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3491,17 +3578,20 @@
       {
        "tipo": "txt",
        "es": "Parte baja (*adhobhāga*):",
-       "en": "Lower part (*adhobhāga*):"
+       "en": "Lower part (*adhobhāga*):",
+       "acep": 1
       },
       {
-       "tipo": "txt",
-       "es": "*avakkhittacakkhu*, uno con los ojos mirando hacia abajo.",
-       "en": "*avakkhittacakkhu*, one with eyes looking downward."
+       "tipo": "ej",
+       "pali": "avakkhittacakkhu",
+       "es": "uno con los ojos mirando hacia abajo.",
+       "en": "one with eyes looking downward."
       },
       {
        "tipo": "txt",
        "es": "Separación (*viyoga*):",
-       "en": "Separation (*viyoga*):"
+       "en": "Separation (*viyoga*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3518,7 +3608,8 @@
       {
        "tipo": "txt",
        "es": "Desdén, desprecio (*paribhava*):",
-       "en": "Disdain, contempt (*paribhava*):"
+       "en": "Disdain, contempt (*paribhava*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3535,7 +3626,8 @@
       {
        "tipo": "txt",
        "es": "Conocimiento (*jānana*):",
-       "en": "Knowing (*jānana*):"
+       "en": "Knowing (*jānana*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3546,7 +3638,8 @@
       {
        "tipo": "txt",
        "es": "Pureza (*suddhi*):",
-       "en": "Purity (*suddhi*):"
+       "en": "Purity (*suddhi*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3557,7 +3650,8 @@
       {
        "tipo": "txt",
        "es": "Resolución (*nicchaya*):",
-       "en": "Resolution (*nicchaya*):"
+       "en": "Resolution (*nicchaya*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3568,7 +3662,8 @@
       {
        "tipo": "txt",
        "es": "Lugar, región (*desa*):",
-       "en": "Place, region (*desa*):"
+       "en": "Place, region (*desa*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3579,7 +3674,8 @@
       {
        "tipo": "txt",
        "es": "Robo (*theyya*):",
-       "en": "Theft (*theyya*):"
+       "en": "Theft (*theyya*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -3596,7 +3692,8 @@
       {
        "tipo": "txt",
        "es": "Seguido (*anugata*):",
-       "en": "Followed (*anugata*):"
+       "en": "Followed (*anugata*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3607,7 +3704,8 @@
       {
        "tipo": "txt",
        "es": "Continuo; que ocurre sin cesar (*anupacchinna*):",
-       "en": "Continuous; occurring without ceasing (*anupacchinna*):"
+       "en": "Continuous; occurring without ceasing (*anupacchinna*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3618,7 +3716,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de la voz “después” o “detrás” (*pacchāsaddattha*):",
-       "en": "In the sense of the word “after” or “behind” (*pacchāsaddattha*):"
+       "en": "In the sense of the word “after” or “behind” (*pacchāsaddattha*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3629,7 +3728,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de mucho, abundancia (*bhusattha*):",
-       "en": "In the sense of much, abundance (*bhusattha*):"
+       "en": "In the sense of much, abundance (*bhusattha*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3640,7 +3740,8 @@
       {
        "tipo": "txt",
        "es": "Similar (*sādissa*):",
-       "en": "Similar (*sādissa*):"
+       "en": "Similar (*sādissa*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3651,7 +3752,8 @@
       {
        "tipo": "txt",
        "es": "Inferior (*hīna*):",
-       "en": "Inferior (*hīna*):"
+       "en": "Inferior (*hīna*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3662,7 +3764,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de la tercera inflexión (*tatiyattha*):",
-       "en": "In the sense of the third inflection (*tatiyattha*):"
+       "en": "In the sense of the third inflection (*tatiyattha*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3673,7 +3776,8 @@
       {
        "tipo": "txt",
        "es": "Marca (*lakkhaṇa*):",
-       "en": "Mark (*lakkhaṇa*):"
+       "en": "Mark (*lakkhaṇa*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -3684,7 +3788,8 @@
       {
        "tipo": "txt",
        "es": "Señalar que es de tal manera (*itthambhūtakkhāna*):",
-       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):"
+       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -3695,7 +3800,8 @@
       {
        "tipo": "txt",
        "es": "Parte, porción (*bhāga*):",
-       "en": "Part, portion (*bhāga*):"
+       "en": "Part, portion (*bhāga*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -3706,7 +3812,8 @@
       {
        "tipo": "txt",
        "es": "Distribución, repetición distributiva (*vicchā*):",
-       "en": "Distribution, distributive repetition (*vicchā*):"
+       "en": "Distribution, distributive repetition (*vicchā*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -3718,7 +3825,8 @@
        "tipo": "txt",
        "es": "Repetición (*punappunabhāva*):[^23]",
        "en": "Repetition (*punappunabhāva*):[^23]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -3730,7 +3838,8 @@
        "tipo": "txt",
        "es": "Condición de menor (*kaniṭṭhabhāva*):",
        "en": "Condition of being junior (*kaniṭṭhabhāva*):",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -3747,7 +3856,8 @@
       {
        "tipo": "txt",
        "es": "Condición de todo alrededor (*samantatobhāva*):",
-       "en": "Condition of being all around (*samantatobhāva*):"
+       "en": "Condition of being all around (*samantatobhāva*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3758,7 +3868,8 @@
       {
        "tipo": "txt",
        "es": "Delimitación, determinación (*pariccheda*):",
-       "en": "Delimitation, determination (*pariccheda*):"
+       "en": "Delimitation, determination (*pariccheda*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3769,7 +3880,8 @@
       {
        "tipo": "txt",
        "es": "Evitar (*vajjana*):",
-       "en": "Avoiding (*vajjana*):"
+       "en": "Avoiding (*vajjana*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3780,7 +3892,8 @@
       {
        "tipo": "txt",
        "es": "Abrazo (*āliṅgana*):",
-       "en": "Embrace (*āliṅgana*):"
+       "en": "Embrace (*āliṅgana*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3791,7 +3904,8 @@
       {
        "tipo": "txt",
        "es": "Vestirse (*nivāsana*):",
-       "en": "Dressing (*nivāsana*):"
+       "en": "Dressing (*nivāsana*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3802,7 +3916,8 @@
       {
        "tipo": "txt",
        "es": "Veneración (*pūjā*):",
-       "en": "Veneration (*pūjā*):"
+       "en": "Veneration (*pūjā*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3813,7 +3928,8 @@
       {
        "tipo": "txt",
        "es": "Alimentación (*bhojana*):",
-       "en": "Feeding (*bhojana*):"
+       "en": "Feeding (*bhojana*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3824,7 +3940,8 @@
       {
        "tipo": "txt",
        "es": "Despreciar (*avajānana*):",
-       "en": "Despising (*avajānana*):"
+       "en": "Despising (*avajānana*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -3835,7 +3952,8 @@
       {
        "tipo": "txt",
        "es": "Culpar, señalar la falta (*dosakkhāna*):",
-       "en": "Blaming, pointing out a fault (*dosakkhāna*):"
+       "en": "Blaming, pointing out a fault (*dosakkhāna*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -3846,7 +3964,8 @@
       {
        "tipo": "txt",
        "es": "Marca (*lakkhaṇa*):",
-       "en": "Mark (*lakkhaṇa*):"
+       "en": "Mark (*lakkhaṇa*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -3858,7 +3977,8 @@
        "tipo": "txt",
        "es": "Señalar que es de tal manera (*itthambhūtakkhāna*):[^24]",
        "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):[^24]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -3870,7 +3990,8 @@
        "tipo": "txt",
        "es": "Parte, porción (*bhāga*):",
        "en": "Part, portion (*bhāga*):",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -3882,7 +4003,8 @@
        "tipo": "txt",
        "es": "Distribución, repetición distributiva (*vicchā*):",
        "en": "Distribution, distributive repetition (*vicchā*):",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -3899,7 +4021,8 @@
       {
        "tipo": "txt",
        "es": "Superior (*adhika*):",
-       "en": "Superior (*adhika*):"
+       "en": "Superior (*adhika*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -3910,7 +4033,8 @@
       {
        "tipo": "txt",
        "es": "Señorío, dominio (*issara*):",
-       "en": "Lordship, dominion (*issara*):"
+       "en": "Lordship, dominion (*issara*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -3927,7 +4051,8 @@
       {
        "tipo": "txt",
        "es": "Condición de estar arriba (*uparibhāva*):",
-       "en": "Condition of being above (*uparibhāva*):"
+       "en": "Condition of being above (*uparibhāva*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -3944,7 +4069,8 @@
       {
        "tipo": "txt",
        "es": "Opresión (*adhibhavana*):",
-       "en": "Oppression (*adhibhavana*):"
+       "en": "Oppression (*adhibhavana*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -3955,7 +4081,8 @@
       {
        "tipo": "txt",
        "es": "Aprender, estudiar (*ajjhāyana*):",
-       "en": "Learning, studying (*ajjhāyana*):"
+       "en": "Learning, studying (*ajjhāyana*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -3966,7 +4093,8 @@
       {
        "tipo": "txt",
        "es": "Determinación (*adhiṭṭhāna*):",
-       "en": "Determination (*adhiṭṭhāna*):"
+       "en": "Determination (*adhiṭṭhāna*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -3977,7 +4105,8 @@
       {
        "tipo": "txt",
        "es": "Resolución (*nicchaya*):",
-       "en": "Resolution (*nicchaya*):"
+       "en": "Resolution (*nicchaya*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -3988,7 +4117,8 @@
       {
        "tipo": "txt",
        "es": "Consecución (*pāpuṇana*):",
-       "en": "Attainment (*pāpuṇana*):"
+       "en": "Attainment (*pāpuṇana*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -4000,7 +4130,8 @@
        "tipo": "txt",
        "es": "Especificación (*visesana*): (sin ejemplo en la fuente)[^25]",
        "en": "Specification (*visesana*): (no example in the source)[^25]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 9
       }
      ]
     },
@@ -4011,7 +4142,8 @@
       {
        "tipo": "txt",
        "es": "Condición de estar enfrente (*abhimukhabhāva*):",
-       "en": "Condition of being in front (*abhimukhabhāva*):"
+       "en": "Condition of being in front (*abhimukhabhāva*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4022,7 +4154,8 @@
       {
        "tipo": "txt",
        "es": "Distinción (*visiṭṭha*):",
-       "en": "Distinction (*visiṭṭha*):"
+       "en": "Distinction (*visiṭṭha*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4033,7 +4166,8 @@
       {
        "tipo": "txt",
        "es": "Superior, que excede (*adhika*):",
-       "en": "Superior, exceeding (*adhika*):"
+       "en": "Superior, exceeding (*adhika*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4044,7 +4178,8 @@
       {
        "tipo": "txt",
        "es": "Acción hacia arriba (*uddhakamma*):",
-       "en": "Upward action (*uddhakamma*):"
+       "en": "Upward action (*uddhakamma*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4055,7 +4190,8 @@
       {
        "tipo": "txt",
        "es": "Familia; buena familia (*kula*):",
-       "en": "Family; good family (*kula*):"
+       "en": "Family; good family (*kula*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4066,7 +4202,8 @@
       {
        "tipo": "txt",
        "es": "Adecuado (*sāruppa*):",
-       "en": "Suitable (*sāruppa*):"
+       "en": "Suitable (*sāruppa*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -4077,7 +4214,8 @@
       {
        "tipo": "txt",
        "es": "Saludo (*vandana*):",
-       "en": "Salutation (*vandana*):"
+       "en": "Salutation (*vandana*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -4088,7 +4226,8 @@
       {
        "tipo": "txt",
        "es": "Marca (*lakkhaṇa*):",
-       "en": "Mark (*lakkhaṇa*):"
+       "en": "Mark (*lakkhaṇa*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -4099,7 +4238,8 @@
       {
        "tipo": "txt",
        "es": "Señalar que es de tal manera (*itthambhūtakkhāna*):",
-       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):"
+       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -4110,7 +4250,8 @@
       {
        "tipo": "txt",
        "es": "Sucesión; extensión (*vicchā*):",
-       "en": "Succession; distribution (*vicchā*):"
+       "en": "Succession; distribution (*vicchā*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -4127,7 +4268,8 @@
       {
        "tipo": "txt",
        "es": "Presente ante (los sentidos) (*patigata*):",
-       "en": "Present before (the senses) (*patigata*):"
+       "en": "Present before (the senses) (*patigata*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4138,7 +4280,8 @@
       {
        "tipo": "txt",
        "es": "En sentido contrario (*paṭiloma*):",
-       "en": "In the opposite direction (*paṭiloma*):"
+       "en": "In the opposite direction (*paṭiloma*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4149,7 +4292,8 @@
       {
        "tipo": "txt",
        "es": "Representación, sustitución (*patinidhi*):",
-       "en": "Representation, substitution (*patinidhi*):"
+       "en": "Representation, substitution (*patinidhi*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4160,7 +4304,8 @@
       {
        "tipo": "txt",
        "es": "Intercambio (*patidāna*):",
-       "en": "Exchange (*patidāna*):"
+       "en": "Exchange (*patidāna*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4171,7 +4316,8 @@
       {
        "tipo": "txt",
        "es": "Prevención; prohibición (*nisedha*):",
-       "en": "Prevention; prohibition (*nisedha*):"
+       "en": "Prevention; prohibition (*nisedha*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4182,7 +4328,8 @@
       {
        "tipo": "txt",
        "es": "Regreso (*nivattana*):",
-       "en": "Return (*nivattana*):"
+       "en": "Return (*nivattana*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -4193,7 +4340,8 @@
       {
        "tipo": "txt",
        "es": "Similar (*sādissa*):",
-       "en": "Similar (*sādissa*):"
+       "en": "Similar (*sādissa*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -4204,7 +4352,8 @@
       {
        "tipo": "txt",
        "es": "Curando; reparación (*patikaraṇa*):",
-       "en": "Curing; repair (*patikaraṇa*):"
+       "en": "Curing; repair (*patikaraṇa*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -4215,7 +4364,8 @@
       {
        "tipo": "txt",
        "es": "Tomar, recibir (*ādāna*):",
-       "en": "Taking, receiving (*ādāna*):"
+       "en": "Taking, receiving (*ādāna*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -4226,7 +4376,8 @@
       {
        "tipo": "txt",
        "es": "Despertar (*patibodha*):",
-       "en": "Awakening (*patibodha*):"
+       "en": "Awakening (*patibodha*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -4237,7 +4388,8 @@
       {
        "tipo": "txt",
        "es": "Debido a que (*paṭicca*):",
-       "en": "Because of (*paṭicca*):"
+       "en": "Because of (*paṭicca*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -4248,7 +4400,8 @@
       {
        "tipo": "txt",
        "es": "Marca (*lakkhaṇa*):",
-       "en": "Mark (*lakkhaṇa*):"
+       "en": "Mark (*lakkhaṇa*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -4259,7 +4412,8 @@
       {
        "tipo": "txt",
        "es": "Señalar que es de tal manera (*itthambhūtakkhāna*):",
-       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):"
+       "en": "Pointing out that it is of such a manner (*itthambhūtakkhāna*):",
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -4270,7 +4424,8 @@
       {
        "tipo": "txt",
        "es": "Parte, porción (*bhāga*):",
-       "en": "Part, portion (*bhāga*):"
+       "en": "Part, portion (*bhāga*):",
+       "acep": 14
       },
       {
        "tipo": "ej",
@@ -4281,7 +4436,8 @@
       {
        "tipo": "txt",
        "es": "Sucesión; extensión (*vicchā*):",
-       "en": "Succession; distribution (*vicchā*):"
+       "en": "Succession; distribution (*vicchā*):",
+       "acep": 15
       },
       {
        "tipo": "ej",
@@ -4298,7 +4454,8 @@
       {
        "tipo": "txt",
        "es": "Agradable, hermoso (*sobhana*):",
-       "en": "Pleasant, beautiful (*sobhana*):"
+       "en": "Pleasant, beautiful (*sobhana*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4309,7 +4466,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de bien y correcto (*suṭṭhu-sammādattha*):",
-       "en": "In the sense of well and rightly (*suṭṭhu-sammādattha*):"
+       "en": "In the sense of well and rightly (*suṭṭhu-sammādattha*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4320,7 +4478,8 @@
       {
        "tipo": "txt",
        "es": "Prosperidad, éxito (*samiddhi*):",
-       "en": "Prosperity, success (*samiddhi*):"
+       "en": "Prosperity, success (*samiddhi*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4331,7 +4490,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de fácil (*sukhattha*):",
-       "en": "In the sense of easy (*sukhattha*):"
+       "en": "In the sense of easy (*sukhattha*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4348,7 +4508,8 @@
       {
        "tipo": "txt",
        "es": "Condición de estar enfrente, de estar cara a cara (*abhimukhabhāva*):",
-       "en": "Condition of being in front, of being face to face (*abhimukhabhāva*):"
+       "en": "Condition of being in front, of being face to face (*abhimukhabhāva*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4359,7 +4520,8 @@
       {
        "tipo": "txt",
        "es": "Acción hacia arriba (*uddhakamma*):",
-       "en": "Upward action (*uddhakamma*):"
+       "en": "Upward action (*uddhakamma*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4370,7 +4532,8 @@
       {
        "tipo": "txt",
        "es": "Límite (*mariyādā*):",
-       "en": "Limit (*mariyādā*):"
+       "en": "Limit (*mariyādā*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4381,7 +4544,8 @@
       {
        "tipo": "txt",
        "es": "Inclusión completa (*abhividhi*):",
-       "en": "Complete inclusion (*abhividhi*):"
+       "en": "Complete inclusion (*abhividhi*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4392,7 +4556,8 @@
       {
        "tipo": "txt",
        "es": "Llegar a, incurrir (*patti*):",
-       "en": "Reaching, incurring (*patti*):"
+       "en": "Reaching, incurring (*patti*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4403,7 +4568,8 @@
       {
        "tipo": "txt",
        "es": "Deseo (*icchā*):",
-       "en": "Desire (*icchā*):"
+       "en": "Desire (*icchā*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -4414,7 +4580,8 @@
       {
        "tipo": "txt",
        "es": "Abrazar (*parissajana*):",
-       "en": "Embracing (*parissajana*):"
+       "en": "Embracing (*parissajana*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -4425,7 +4592,8 @@
       {
        "tipo": "txt",
        "es": "Comienzo (*ādikamma*):",
-       "en": "Beginning (*ādikamma*):"
+       "en": "Beginning (*ādikamma*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -4436,7 +4604,8 @@
       {
        "tipo": "txt",
        "es": "Tomar (*gahaṇa*):",
-       "en": "Taking (*gahaṇa*):"
+       "en": "Taking (*gahaṇa*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -4447,7 +4616,8 @@
       {
        "tipo": "txt",
        "es": "Morada (*nivāsa*):",
-       "en": "Abode (*nivāsa*):"
+       "en": "Abode (*nivāsa*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -4458,7 +4628,8 @@
       {
        "tipo": "txt",
        "es": "Cercanía (*samīpa*):",
-       "en": "Nearness (*samīpa*):"
+       "en": "Nearness (*samīpa*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -4469,7 +4640,8 @@
       {
        "tipo": "txt",
        "es": "Dirigirse, llamar (*avhāna*):",
-       "en": "Addressing, calling (*avhāna*):"
+       "en": "Addressing, calling (*avhāna*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -4486,7 +4658,8 @@
       {
        "tipo": "txt",
        "es": "Trascendiendo (*atikkamana*):",
-       "en": "Transcending (*atikkamana*):"
+       "en": "Transcending (*atikkamana*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4497,7 +4670,8 @@
       {
        "tipo": "txt",
        "es": "Trascendido (*atikkanta*):",
-       "en": "Transcended (*atikkanta*):"
+       "en": "Transcended (*atikkanta*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4508,7 +4682,8 @@
       {
        "tipo": "txt",
        "es": "Excelencia, grado sumo (*atisaya*):",
-       "en": "Excellence, highest degree (*atisaya*):"
+       "en": "Excellence, highest degree (*atisaya*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4519,7 +4694,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de mucho (*bhusattha*):",
-       "en": "In the sense of much (*bhusattha*):"
+       "en": "In the sense of much (*bhusattha*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4537,7 +4713,8 @@
        "tipo": "txt",
        "es": "Hacia adentro (*antobhāva*):[^27]",
        "en": "Inwards (*antobhāva*):[^27]",
-       "nuevo": true
+       "nuevo": true,
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4554,7 +4731,8 @@
       {
        "tipo": "txt",
        "es": "Suposición enfática, hipérbole «incluso» (*sambhāvanā*):",
-       "en": "Emphatic supposition, hyperbole “even” (*sambhāvanā*):"
+       "en": "Emphatic supposition, hyperbole “even” (*sambhāvanā*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4571,7 +4749,8 @@
       {
        "tipo": "txt",
        "es": "Referencia a algo anterior (*apekkhā*):",
-       "en": "Reference to something previous (*apekkhā*):"
+       "en": "Reference to something previous (*apekkhā*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4582,7 +4761,8 @@
       {
        "tipo": "txt",
        "es": "Colección (*samuccaya*):",
-       "en": "Collection (*samuccaya*):"
+       "en": "Collection (*samuccaya*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4599,7 +4779,8 @@
       {
        "tipo": "txt",
        "es": "Reproche (*garaha*):",
-       "en": "Reproach (*garaha*):"
+       "en": "Reproach (*garaha*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4610,7 +4791,8 @@
       {
        "tipo": "txt",
        "es": "Pregunta (*pañha*):",
-       "en": "Question (*pañha*):"
+       "en": "Question (*pañha*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4627,7 +4809,8 @@
       {
        "tipo": "txt",
        "es": "Ido, marchado; sin (*apagata*):",
-       "en": "Gone, departed; without (*apagata*):"
+       "en": "Gone, departed; without (*apagata*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4638,7 +4821,8 @@
       {
        "tipo": "txt",
        "es": "Reproche (*garaha*):",
-       "en": "Reproach (*garaha*):"
+       "en": "Reproach (*garaha*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4649,7 +4833,8 @@
       {
        "tipo": "txt",
        "es": "Evitar (*vajjana*):",
-       "en": "Avoiding (*vajjana*):"
+       "en": "Avoiding (*vajjana*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4660,7 +4845,8 @@
       {
        "tipo": "txt",
        "es": "Veneración (*pūjā*):",
-       "en": "Veneration (*pūjā*):"
+       "en": "Veneration (*pūjā*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4671,7 +4857,8 @@
       {
        "tipo": "txt",
        "es": "Ofensa (*padussana*):",
-       "en": "Offence (*padussana*):"
+       "en": "Offence (*padussana*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4688,7 +4875,8 @@
       {
        "tipo": "txt",
        "es": "Aproximación (*upagamana*):",
-       "en": "Approaching (*upagamana*):"
+       "en": "Approaching (*upagamana*):",
+       "acep": 1
       },
       {
        "tipo": "ej",
@@ -4699,7 +4887,8 @@
       {
        "tipo": "txt",
        "es": "Cercanía (*samīpa*):",
-       "en": "Nearness (*samīpa*):"
+       "en": "Nearness (*samīpa*):",
+       "acep": 2
       },
       {
        "tipo": "ej",
@@ -4710,7 +4899,8 @@
       {
        "tipo": "txt",
        "es": "Renacer (*upapatti*):",
-       "en": "Rebirth (*upapatti*):"
+       "en": "Rebirth (*upapatti*):",
+       "acep": 3
       },
       {
        "tipo": "ej",
@@ -4721,7 +4911,8 @@
       {
        "tipo": "txt",
        "es": "Razón, lo razonable (*yutti*):",
-       "en": "Reason, what is reasonable (*yutti*):"
+       "en": "Reason, what is reasonable (*yutti*):",
+       "acep": 4
       },
       {
        "tipo": "ej",
@@ -4732,7 +4923,8 @@
       {
        "tipo": "txt",
        "es": "Semejanza (*sādissa*):",
-       "en": "Resemblance (*sādissa*):"
+       "en": "Resemblance (*sādissa*):",
+       "acep": 5
       },
       {
        "tipo": "ej",
@@ -4743,7 +4935,8 @@
       {
        "tipo": "txt",
        "es": "Superior, que excede (*adhika*):",
-       "en": "Superior, exceeding (*adhika*):"
+       "en": "Superior, exceeding (*adhika*):",
+       "acep": 6
       },
       {
        "tipo": "ej",
@@ -4754,7 +4947,8 @@
       {
        "tipo": "txt",
        "es": "Condición de estar arriba (*uparibhāva*):",
-       "en": "Condition of being above (*uparibhāva*):"
+       "en": "Condition of being above (*uparibhāva*):",
+       "acep": 7
       },
       {
        "tipo": "ej",
@@ -4765,7 +4959,8 @@
       {
        "tipo": "txt",
        "es": "Ayuno (*anasana*):",
-       "en": "Fasting (*anasana*):"
+       "en": "Fasting (*anasana*):",
+       "acep": 8
       },
       {
        "tipo": "ej",
@@ -4776,7 +4971,8 @@
       {
        "tipo": "txt",
        "es": "Culpar, señalar la falta (*dosakkhāna*):",
-       "en": "Blaming, pointing out a fault (*dosakkhāna*):"
+       "en": "Blaming, pointing out a fault (*dosakkhāna*):",
+       "acep": 9
       },
       {
        "tipo": "ej",
@@ -4787,7 +4983,8 @@
       {
        "tipo": "txt",
        "es": "Nombre técnico, designación (*saññā*):",
-       "en": "Technical name, designation (*saññā*):"
+       "en": "Technical name, designation (*saññā*):",
+       "acep": 10
       },
       {
        "tipo": "ej",
@@ -4804,7 +5001,8 @@
       {
        "tipo": "txt",
        "es": "Acción anterior (*pubbakamma*):",
-       "en": "Prior action (*pubbakamma*):"
+       "en": "Prior action (*pubbakamma*):",
+       "acep": 11
       },
       {
        "tipo": "ej",
@@ -4815,7 +5013,8 @@
       {
        "tipo": "txt",
        "es": "Veneración (*pūjā*):",
-       "en": "Veneration (*pūjā*):"
+       "en": "Veneration (*pūjā*):",
+       "acep": 12
       },
       {
        "tipo": "ej",
@@ -4832,7 +5031,8 @@
       {
        "tipo": "txt",
        "es": "Modo de tomar (*gayhākāra*):",
-       "en": "Mode of taking (*gayhākāra*):"
+       "en": "Mode of taking (*gayhākāra*):",
+       "acep": 13
       },
       {
        "tipo": "ej",
@@ -4843,7 +5043,8 @@
       {
        "tipo": "txt",
        "es": "En el significado de mucho, abundancia (*bhusattha*):",
-       "en": "In the sense of much, abundance (*bhusattha*):"
+       "en": "In the sense of much, abundance (*bhusattha*):",
+       "acep": 14
       },
       {
        "tipo": "ej",
@@ -7021,6 +7222,58 @@
      "fuente": {
       "es": "Comentario: MṬ. i 186: «kiñcāpīti ayaṃ ‘yadipī’ti iminā samānattho nipāto»; MA. i 99 glosa kiñcāpi con yadipi: «idaṃ vuttaṃ hoti – yadipi so bhikkhu…». La ṭīkā llama nipāta a *kiñcāpi* y dice que equivale a *yadipi*; de *yadipi* mismo no se ha hallado que se diga «nipāto». *yadipi* = *yadi* + *pi*.",
       "en": "Commentary: MṬ. i 186: «kiñcāpīti ayaṃ ‘yadipī’ti iminā samānattho nipāto»; MA. i 99 glosses kiñcāpi with yadipi: «idaṃ vuttaṃ hoti – yadipi so bhikkhu…». The ṭīkā calls *kiñcāpi* a nipāta and says it is equivalent to *yadipi*; it has not been found said of *yadipi* itself that it is a «nipāto». *yadipi* = *yadi* + *pi*."
+     }
+    },
+    {
+     "id": "n-kva",
+     "lema": "kva",
+     "nuevo": true,
+     "cab": {
+      "es": "**kva**, (adv. interrogativo de lugar, 7.ª) ¿Dónde? ¿Adónde? (*kiṃ* + *va*, con *ka* por *kiṃ*, Kacc. §227). Mismo sentido que **kuhiṃ**, **kahaṃ** y **kattha**.",
+      "en": "**kva**, (interrogative adv. of place, 7th case) Where? Whither? (*kiṃ* + *va*, with *ka* for *kiṃ*, Kacc. §227). Same sense as **kuhiṃ**, **kahaṃ** and **kattha**."
+     },
+     "caso": [
+      "7"
+     ],
+     "nir": "",
+     "bloques": [
+      {
+       "tipo": "ej",
+       "pali": "kva gato ’si tvaṃ Devānaṃpiyatissa",
+       "es": "¿adónde has ido, Devānaṃpiyatissa? (ejemplo de la vutti de Kacc. §227)",
+       "en": "where have you gone, Devānaṃpiyatissa? (example from the vutti of Kacc. §227)"
+      }
+     ],
+     "notas": [],
+     "fuente": {
+      "es": "Saddanīti, Suttamālā, cap. XXVII (ed. Smith, p. 894), en la lista de los nipātas en sentido de 7.ª: «*… tatra, tattha, tahiṃ, kva, kuhiṃ, kuhaṃ, kahaṃ, kuhiñcanaṃ*»; lo lee Sayadaw U Issariya en la clase 18 de su curso sobre el Catupadavibhāga. Kacc. §227 (*kissa ka ve ca*) forma *kva*; Abhidhānappadīpikā v. 1160 lo pone entre los adverbios de lugar. En el corpus del Sexto Concilio aparece 29 veces.",
+      "en": "Saddanīti, Suttamālā, ch. XXVII (Smith ed., p. 894), in the list of particles in the sense of the 7th case: «*… tatra, tattha, tahiṃ, kva, kuhiṃ, kuhaṃ, kahaṃ, kuhiñcanaṃ*»; read by Sayadaw U Issariya in class 18 of his course on the Catupadavibhāga. Kacc. §227 (*kissa ka ve ca*) forms *kva*; Abhidhānappadīpikā v. 1160 places it among the adverbs of place. It occurs 29 times in the Sixth Council corpus."
+     }
+    },
+    {
+     "id": "n-kuhim",
+     "lema": "kuhiṃ",
+     "nuevo": true,
+     "cab": {
+      "es": "**kuhiṃ**, (adv. interrogativo de lugar, 7.ª) ¿Dónde? ¿Adónde? (*kiṃ* + *hiṃ*, con *ku* por *kiṃ*, Kacc. §228). Variantes: **kuhaṃ**, **kuhiñcanaṃ**.",
+      "en": "**kuhiṃ**, (interrogative adv. of place, 7th case) Where? Whither? (*kiṃ* + *hiṃ*, with *ku* for *kiṃ*, Kacc. §228). Variants: **kuhaṃ**, **kuhiñcanaṃ**."
+     },
+     "caso": [
+      "7"
+     ],
+     "nir": "",
+     "bloques": [
+      {
+       "tipo": "ej",
+       "pali": "kuhiṃ gacchasi",
+       "es": "¿adónde vas? (ejemplo de la vutti de Kacc. §228)",
+       "en": "where are you going? (example from the vutti of Kacc. §228)"
+      }
+     ],
+     "notas": [],
+     "fuente": {
+      "es": "Saddanīti, Suttamālā, cap. XXVII (ed. Smith, p. 894), en la misma lista de los nipātas en sentido de 7.ª (clase 18 de Sayadaw U Issariya); Kacc. §228 (*ku hiṃ-haṃsu ca*); Rūpasiddhi (p. 124): «*kismin ti kuhiṃ kuhaṃ kuhiñcanaṃ*»; Abhidhānappadīpikā v. 1160. En el corpus del Sexto Concilio aparece 538 veces.",
+      "en": "Saddanīti, Suttamālā, ch. XXVII (Smith ed., p. 894), in the same list of particles in the sense of the 7th case (class 18 of Sayadaw U Issariya); Kacc. §228 (*ku hiṃ-haṃsu ca*); Rūpasiddhi (p. 124): «*kismin ti kuhiṃ kuhaṃ kuhiñcanaṃ*»; Abhidhānappadīpikā v. 1160. It occurs 538 times in the Sixth Council corpus."
      }
     }
    ]

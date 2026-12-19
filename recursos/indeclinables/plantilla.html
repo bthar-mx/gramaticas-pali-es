@@ -22,6 +22,8 @@ html{scroll-padding-top:calc(var(--cabecera-h,0px) + var(--barh,74px) + 10px)}
 .sb-sec>summary .n{color:var(--text2);font-weight:400;letter-spacing:0}
 .sb-sec.on:not([open])>summary{background:var(--bg);box-shadow:inset 2px 0 0 var(--haritala)}
 .sidebar a[hidden],.sb-sec[hidden]{display:none}
+.sidebar a.sb-u{display:flex;justify-content:space-between;gap:8px}
+.sidebar a.sb-u .n{font-family:var(--mono);font-size:10px;color:var(--text2)}
 
 /* letra inicial */
 .sec{margin:40px 0 6px;display:flex;align-items:baseline;gap:12px}
@@ -91,6 +93,27 @@ footer.rc-pie p{max-width:78ch}
 .gnotas p{margin:3px 0}
 .bl.sufh{margin:14px 0 2px;font-weight:700;font-size:17px}
 .erratas-h{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);margin:14px 0 2px}
+
+/* prefijos: mapa de los veinte y sentidos numerados (v0.5) */
+.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin:18px 0 8px;max-width:78ch}
+.ugrid a{display:flex;flex-direction:column;gap:2px;padding:8px 10px 7px;border:1px solid var(--border);border-radius:3px;background:var(--bg2);
+  color:var(--text);text-decoration:none;transition:border-color .15s,background .15s}
+.ugrid a:hover,.ugrid a:focus-visible{border-color:var(--haritala);background:var(--bg)}
+.ugrid a i{font-family:var(--serif);font-size:20px;line-height:1.1;color:var(--haritala)}
+.ugrid a span{font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--text2)}
+.ugrid a[hidden]{display:none}
+.card.upa{padding:22px 0 24px}
+.ucab{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:0 0 4px}
+.ucab b{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.1;color:var(--haritala)}
+.ucab .cnt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--text2)}
+.bl.acep{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:10px;align-items:baseline;margin:14px 0 2px;font-weight:600}
+.bl.acep .an{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+  border:1px solid var(--haritala);color:var(--haritala);font-family:var(--mono);font-size:10.5px;font-weight:600;line-height:1}
+.bl.acep .chip{font-weight:600}
+ul.ejs.ac{margin-left:36px;max-width:84ch}
+ul.ejs li{border-radius:2px}
+ul.ejs li:hover{background:var(--hover)}
+@media (max-width:640px){ul.ejs.ac{margin-left:14px}.bl.acep{grid-template-columns:22px minmax(0,1fr);column-gap:8px}}
 </style>
 </head>
 <body>
@@ -158,12 +181,13 @@ es:{title:'Indeclinables',estado:M.estado.es,sb_open:'Desplegar',sb_close:'Plega
   ref_tit:'Página de la edición birmana del Sexto Concilio (Chaṭṭhasaṅgāyana)',
   nuevo:'IEBH',nuevo_tit:'Entrada añadida por IEBH; no está en el documento de 2013',nuevo_s_tit:'Sentido añadido por IEBH; no está en el documento de 2013',correc_i:'Correcciones revisadas en «Indeclinables» (versión 0.3)',correc_p:'Correcciones revisadas en «Partículas» (versión 0.4)',fuente:'Fuente',
   cols:['#','sufijo','Rū. §','inflexión','ejemplos'],kacc:'Sutta de Kaccāyana correspondiente (concordancia del IEBH)',
-  notas_h:'Notas',
+  notas_h:'Notas',ugrid:'Los veinte prefijos',sentidos:n=>n+(n===1?' sentido':' sentidos'),
   hero:(p,n,s)=>`<div><b>${p}</b> prefijos</div><div><b>${n}</b> partículas</div><div><b>${s}</b> sufijos de caso</div>`,
   lic:'Material del Instituto de Estudios Buddhistas Hispano (IEBH), a partir de la obra de Bhikkhu Nandisena.<br>Este material puede ser reproducido para uso personal y distribuido de forma gratuita.<br>Copyright © 2026 Instituto de Estudios Buddhistas Hispano (IEBH). Publicado bajo licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license noopener" target="_blank">CC&nbsp;BY-NC-ND&nbsp;4.0</a>.',
   erratas_p:'Erratas corregidas en «Partículas»',erratas_i:'Erratas corregidas en «Indeclinables»',
   notas:(a,b)=>`<p><strong>Qué es esta página.</strong> Los documentos <i>Indeclinables (Avyaya)</i> y <i>Partículas (Nipāta)</i> de Bhikkhu Nandisena (2013; ${esc(M.publicacion)}), reunidos en una sola página: el primero da las seis clases de indeclinables y el segundo desarrolla la segunda, las partículas. Atribución: ${esc(M.atribucion.es)}.</p>
   <p><strong>Las referencias.</strong> Las de los ejemplos (D. ii 64, J. i 11, DhA. i 41…) son páginas de la edición birmana del Sexto Concilio, no de la PTS. En la tabla de los sufijos de caso, la columna «Rū. §» es de Nandisena; el enlace al sutta de Kaccāyana es un añadido del IEBH.</p>
+  <p><strong>Los sentidos de los prefijos</strong> van numerados en el orden del documento de Nandisena, con lo añadido por IEBH al final; la numeración es del IEBH (v0.5), para poder citarlos («<i>pa</i> 3»). Lo añadido en la 0.5 sale del Catupadavibhāga del Saddanīti (Suttamālā, cap. XXVII, ed. Smith), cotejado con las clases de Sayadaw U Issariya sobre ese capítulo; cada añadido lleva su fuente.</p>
   <p><strong>El caso.</strong> En las partículas, la etiqueta 1.ª, 2.ª… 7.ª dice en el sentido de qué inflexión se usa, según Rūpasiddhi y Saddanīti; donde Niruttidīpanī asigna otra, se indica aparte con «Nir.».</p>
   <p><strong>Las partículas añadidas (IEBH).</strong> Faltan en el documento de 2013 y las recogen las gramáticas (Kaccāyana, Rūpasiddhi, Saddanīti, Niruttidīpanī), Abhidhānappadīpikā o los propios comentarios, que las llaman <i>nipāta</i>. Cada una dice su fuente; el ejemplo, cuando lo hay, está comprobado en el texto del Sexto Concilio.</p>
   <p><strong>Erratas corregidas en esta edición (${a} + ${b}).</strong> Sólo las evidentes: tipografía, una referencia que no cae en la página citada, una palabra repetida. Lo que es cuestión de interpretación queda para la revisión.</p>`},
@@ -183,12 +207,13 @@ en:{title:'Indeclinables',estado:M.estado.en,sb_open:'Expand',sb_close:'Collapse
   ref_tit:'Page of the Burmese Sixth Council (Chaṭṭhasaṅgāyana) edition',
   nuevo:'IEBH',nuevo_tit:'Entry added by IEBH; not in the 2013 document',nuevo_s_tit:'Sense added by IEBH; not in the 2013 document',correc_i:'Reviewed corrections in «Indeclinables» (version 0.3), in Spanish',correc_p:'Reviewed corrections in «Particles» (version 0.4), in Spanish',fuente:'Source',
   cols:['#','suffix','Rū. §','inflection','examples'],kacc:'Corresponding Kaccāyana sutta (IEBH concordance)',
-  notas_h:'Notes',
+  notas_h:'Notes',ugrid:'The twenty prefixes',sentidos:n=>n+(n===1?' sense':' senses'),
   hero:(p,n,s)=>`<div><b>${p}</b> prefixes</div><div><b>${n}</b> particles</div><div><b>${s}</b> case suffixes</div>`,
   lic:'Material of the Instituto de Estudios Buddhistas Hispano (IEBH), based on the work of Bhikkhu Nandisena.<br>This material may be reproduced for personal use and distributed free of charge.<br>Copyright © 2026 Instituto de Estudios Buddhistas Hispano (IEBH). Published under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank">CC&nbsp;BY-NC-ND&nbsp;4.0</a> licence.',
   erratas_p:'Errata corrected in «Particles»',erratas_i:'Errata corrected in «Indeclinables»',
   notas:(a,b)=>`<p><strong>What this page is.</strong> Bhikkhu Nandisena’s <i>Indeclinables (Avyaya)</i> and <i>Partículas (Nipāta)</i> (2013; ${esc(M.publicacion)}), brought together on one page: the first gives the six classes of indeclinables and the second develops the second class, the particles. Attribution: ${esc(M.atribucion.en)}. The English is a draft translation of the Spanish.</p>
   <p><strong>References.</strong> Those of the examples (D. ii 64, J. i 11, DhA. i 41…) are pages of the Burmese Sixth Council edition, not of the PTS. In the table of case suffixes, the «Rū. §» column is Nandisena’s; the link to the Kaccāyana sutta is an IEBH addition.</p>
+  <p><strong>The senses of the prefixes</strong> are numbered in the order of Nandisena’s document, with IEBH’s additions at the end; the numbering is IEBH’s (v0.5), so that they can be cited («<i>pa</i> 3»). What was added in 0.5 comes from the Catupadavibhāga of Saddanīti (Suttamālā, ch. XXVII, Smith ed.), checked against Sayadaw U Issariya’s classes on that chapter; each addition gives its source.</p>
   <p><strong>Case.</strong> For the particles, the 1st, 2nd… 7th label says in the sense of which inflection it is used, according to Rūpasiddhi and Saddanīti; where Niruttidīpanī assigns another, it is shown separately with «Nir.».</p>
   <p><strong>The added particles (IEBH).</strong> They are missing from the 2013 document and are recorded by the grammars (Kaccāyana, Rūpasiddhi, Saddanīti, Niruttidīpanī), by Abhidhānappadīpikā or by the commentaries themselves, which call them <i>nipāta</i>. Each gives its source; the example, where there is one, has been checked in the Sixth Council text.</p>
   <p><strong>Errata corrected in this edition (${a} + ${b}).</strong> Only the obvious ones: typography, a reference that does not fall on the page cited, a repeated word. Matters of interpretation are left for the revision. The lists quote the Spanish text.</p>`}};
@@ -218,15 +243,17 @@ let cl=claseDe(QS.get('c'))||claseDe(decodeURIComponent(location.hash.slice(1)))
 
 /* ---- partículas (clase 2) ---- */
 function bloques(bs,id){
-  const t=T[lang],L=lang;let h='',ul=null;
+  const t=T[lang],L=lang;let h='',ul=null,ac=false;
   const cerrar=()=>{if(ul!==null){h+=ul+'</ul>';ul=null}};
   bs.forEach(b=>{
     if(b.tipo==='ej'&&!(b[L]||b.es||'').trim()){cerrar();h+=`<p class="bl sufh"><i>${md(b.pali,id)}</i></p>`;return}
     if(b.tipo==='ej'){
-      if(ul===null)ul=`<ul class="ejs${b.nivel===2?' n2':''}">`;
+      if(ul===null)ul=`<ul class="ejs${b.nivel===2?' n2':''}${ac?' ac':''}">`;
       const ref=b.ref?`<span class="rf" title="${esc(t.ref_tit)}">${esc(b.ref)}</span>`:'';
       ul+=`<li><span class="p">${md(b.pali,id)}${ref}</span><span class="t">${md(b[L]||b.es,id)}</span></li>`;
-    }else{cerrar();h+=`<p class="bl${b.nivel===2?' n2':''}">${md(b[L]||b.es,id)}${b.nuevo?` <span class="chip nuevo" title="${esc(t.nuevo_s_tit)}">${t.nuevo}</span>`:''}</p>`}
+    }else{cerrar();const nv=b.nuevo?` <span class="chip nuevo" title="${esc(t.nuevo_s_tit)}">${t.nuevo}</span>`:'';
+      if(b.acep){ac=true;h+=`<p class="bl acep"><span class="an" aria-hidden="true">${b.acep}</span><span><span class="vh">${b.acep}. </span>${md(b[L]||b.es,id)}${nv}</span></p>`}
+      else h+=`<p class="bl${b.nivel===2?' n2':''}">${md(b[L]||b.es,id)}${nv}</p>`}
   });
   cerrar();return h;
 }
@@ -272,9 +299,11 @@ function render(){
     });
   }else if(cl==='upasagga'){
     h+=intro(c);todo+=JSON.stringify(c.intro);
+    const nA=x=>x.bloques.filter(b=>b.acep).length;
+    h+=`<nav class="ugrid" id="ugrid" aria-label="${esc(t.ugrid)}">`+c.entradas.map(x=>`<a href="#${x.id}" data-c="${x.id}"><i>${esc(x.lema)}</i><span>${esc(t.sentidos(nA(x)))}</span></a>`).join('')+'</nav>';
     h+='<section class="grp">'+c.entradas.map(x=>{todo+=JSON.stringify(x.bloques);
-      return `<article class="card" id="${x.id}" data-c="sin"><p class="ecab"><b>${esc(x.lema)}</b></p>${bloques(x.bloques,'in')}</article>`}).join('')+'</section>';
-    sb+=c.entradas.map(x=>`<a href="#${x.id}" data-c="${x.id}"><i>${esc(x.lema)}</i></a>`).join('');
+      return `<article class="card upa" id="${x.id}" data-c="sin"><p class="ucab"><b lang="pi">${esc(x.lema)}</b><span class="cnt">${esc(t.sentidos(nA(x)))}</span></p>${bloques(x.bloques,'in')}</article>`}).join('')+'</section>';
+    sb+=c.entradas.map(x=>`<a href="#${x.id}" data-c="${x.id}" class="sb-u"><i>${esc(x.lema)}</i><span class="n">${nA(x)}</span></a>`).join('');
   }else if(cl==='vibhatti'){
     h+=intro(c);todo+=JSON.stringify(c.intro);
     h+=`<div class="rc-desliza"><table class="ptab"><thead><tr>${t.cols.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>`;
@@ -311,6 +340,7 @@ function filtrar(){
   document.querySelectorAll('#out .card').forEach(c=>{const ok=(cl!=='nipata'||caso==='all'||c.dataset.c.split(' ').includes(caso))&&(!q||c.dataset.t.includes(q));c.hidden=!ok;if(ok)n++});
   document.querySelectorAll('#out section.grp').forEach(s=>{s.hidden=!s.querySelector('.card:not([hidden])')});
   document.querySelectorAll('#out .cintro').forEach(s=>{if(!s.closest('.card'))s.hidden=!!q});
+  document.querySelectorAll('#ugrid a').forEach(a=>{const el=document.getElementById(a.dataset.c);a.hidden=!el||el.hidden});
   document.querySelectorAll('#sb-list .sb-sec').forEach(d=>{let v=0;d.querySelectorAll('a[data-c]').forEach(a=>{const el=document.getElementById(a.dataset.c);const ok=!!el&&!el.hidden;a.hidden=!ok;if(ok)v++});d.hidden=!v;d.querySelector('.n').textContent=v});
   document.querySelectorAll('#sb-list > a[data-c]').forEach(a=>{const el=document.getElementById(a.dataset.c);a.hidden=!el||el.hidden});
   document.getElementById('count').textContent=T[lang].rows(n,cl);

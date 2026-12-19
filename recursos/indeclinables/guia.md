@@ -178,6 +178,7 @@ La lista sigue: inferencia, recuerdo y reflexión (*nūna*); lo conocido de oíd
 | --- | --- | --- |
 | Pestañas 1–6 | Sobre el contenido | Las seis clases de indeclinables. La pestaña activa se conserva en la dirección (…?c=nipata). Al buscar, un punto marca las pestañas que tienen coincidencias. |
 | Índice lateral | A la izquierda (en el móvil, botón ☰) | El índice de la pestaña activa. En las partículas, agrupadas por su letra inicial, en el orden del alfabeto pāḷi: a ā i ī u ū e o k kh g gh… Las aspiradas (kh, th, bh…) son letras propias. Pulse una letra para desplegarla y una entrada para ir a ella. |
+| Mapa de los prefijos | Al principio de la pestaña 1 | Los veinte prefijos, cada uno con su número de sentidos. Pulse uno para ir a su entrada. |
 | DESPLEGAR / PLEGAR | Arriba del índice | Abrir o cerrar todas las letras del índice. |
 | Buscador | Barra superior | Busca en el pāḷi, en la traducción y en las referencias. No hace falta escribir los diacríticos: «sadhu» encuentra *sādhu*, y «D. ii 64» encuentra los ejemplos de esa página. |
 | TODAS / 1.ª / VOCATIVO / 2.ª … 7.ª | Junto al buscador (sólo en la pestaña de las partículas) | Mostrar sólo las partículas que se usan en el sentido de esa inflexión. Se combina con el buscador. A la derecha se ve cuántas quedan a la vista. |
@@ -199,6 +200,7 @@ Tome como ejemplo la entrada **kira**:
 - **Los sentidos**, cada uno con su término pāḷi en cursiva entre paréntesis, y después las traducciones más habituales.
 - **Los ejemplos**: a la izquierda el pāḷi, con su referencia en letra pequeña; a la derecha la traducción. Algunas entradas agrupan los ejemplos bajo cada sentido.
 - **Las notas**: un número volado remite a la nota, al final de la entrada.
+- **En los prefijos**, cada sentido lleva un número (1, 2, 3…) y sus ejemplos debajo. La numeración es del IEBH y sirve para citar un sentido: «*pa* 3» es el tercer sentido de *pa*.
 - **«véase»**: algunas entradas son sólo una remisión a la forma principal (*ajju*, véase *ajja*).
 
 ### Las referencias
@@ -242,7 +244,7 @@ Las referencias de los ejemplos remiten a la **edición birmana del Sexto Concil
 ## 6. Lo que esta versión no tiene todavía
 
 - **La revisión completa.** Las correcciones de fondo —sentidos, traducciones, referencias dudosas, añadidos de Rūpasiddhi-ṭīkā y de Saddanīti— están preparadas y pendientes de aprobación. Entrarán en una próxima versión.
-- **Partículas añadidas.** Las 71 partículas con la etiqueta **IEBH** no están en el documento de 2013: las recogen las gramáticas, Abhidhānappadīpikā o los propios comentarios. Cada una dice su fuente; cuando el Canon y los comentarios no dan un ejemplo, la entrada lo dice.
+- **Partículas añadidas.** Las 73 partículas con la etiqueta **IEBH** no están en el documento de 2013: las recogen las gramáticas, Abhidhānappadīpikā o los propios comentarios. Cada una dice su fuente; cuando el Canon y los comentarios no dan un ejemplo, la entrada lo dice.
 - **El inglés** es provisional.
 
 ## 7. Fuentes y cómo citar
@@ -435,6 +437,7 @@ The list goes on: inference, recollection and reflection (*nūna*); hearsay (*ki
 | --- | --- | --- |
 | Tabs 1–6 | Above the content | The six classes of indeclinables. The active tab is kept in the address (…?c=nipata). When you search, a dot marks the tabs that have matches. |
 | Side index | On the left (on a phone, the ☰ button) | The index of the active tab. For the particles, grouped by initial letter, in the order of the Pāḷi alphabet: a ā i ī u ū e o k kh g gh… The aspirates (kh, th, bh…) are letters of their own. Click a letter to open it and an entry to go to it. |
+| Map of the prefixes | At the top of tab 1 | The twenty prefixes, each with its number of senses. Click one to go to its entry. |
 | EXPAND / COLLAPSE | Above the index | Open or close every letter in the index. |
 | Search box | Top bar | Searches the Pāḷi, the translation and the references. You need not type diacritics: “sadhu” finds *sādhu*, and “D. ii 64” finds the examples on that page. |
 | ALL / 1ST / VOCATIVE / 2ND … 7TH | Beside the search box (particles tab only) | Show only the particles used in the sense of that inflection. It combines with the search. The count on the right says how many remain in view. |
@@ -456,6 +459,7 @@ Take the entry **kira** as an example:
 - **The senses**, each with its Pāḷi term in italics in brackets, followed by the usual translations.
 - **The examples**: the Pāḷi on the left, with its reference in small type; the translation on the right. Some entries group the examples under each sense.
 - **The notes**: a superscript number points to the note at the end of the entry.
+- **For the prefixes**, each sense has a number (1, 2, 3…) with its examples below it. The numbering is IEBH’s and serves to cite a sense: “*pa* 3” is the third sense of *pa*.
 - **“see”**: some entries are only a cross-reference to the main form (*ajju*, see *ajja*).
 
 ### The references
@@ -499,7 +503,7 @@ The references of the examples point to the **Burmese Sixth Council edition** (C
 ## 6. What this version does not have yet
 
 - **The full revision.** The substantive corrections —senses, translations, doubtful references, additions from Rūpasiddhi-ṭīkā and Saddanīti— are prepared and awaiting approval. They will come in a later version.
-- **Added particles.** The 71 particles labelled **IEBH** are not in the 2013 document: they are recorded by the grammars, Abhidhānappadīpikā or the commentaries themselves. Each gives its source; where the Canon and the commentaries offer no example, the entry says so.
+- **Added particles.** The 73 particles labelled **IEBH** are not in the 2013 document: they are recorded by the grammars, Abhidhānappadīpikā or the commentaries themselves. Each gives its source; where the Canon and the commentaries offer no example, the entry says so.
 - **The English** is provisional.
 
 ## 7. Sources and how to cite
