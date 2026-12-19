@@ -911,3 +911,9 @@ arrancar.
 
 ## Material de referencia
 - `comun/recursos-en-linea.md`: cursos grabados, conferencias y textos en línea sobre gramática pāḷi. Consultar al buscar explicaciones orales o fuentes secundarias.
+
+## Saddanīti (desde el 2026-12-19)
+
+La traducción del Saddanīti (Padamālā y Suttamālā) vive en `saddaniti/`, con
+sus propias instrucciones en `saddaniti/CLAUDE.md`. Leerlas antes de trabajar
+en ella. Lo común (idioma, glosario, convenciones, publicación) sigue aquí.
