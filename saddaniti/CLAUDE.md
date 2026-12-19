@@ -6,7 +6,8 @@ es propio del Saddanīti.
 
 ## Qué se traduce
 
-El *Saddanīti* de Aggavaṃsa (Pagan, 1154), sus dos partes gramaticales:
+El *Saddanīti* de Aggavaṃsa (Pagan, 1154), sus dos partes gramaticales, al
+español y al inglés:
 
 | Parte | Capítulos (numeración de toda la obra) | Carpeta |
 | --- | --- | --- |
@@ -14,7 +15,32 @@ El *Saddanīti* de Aggavaṃsa (Pagan, 1154), sus dos partes gramaticales:
 | Suttamālā | XX–XXVIII (1.347 suttas numerados en XX–XXVI; XXVII y XXVIII sin numerar) | `saddaniti/suttamala/` |
 
 La Dhātumālā (15–19) queda fuera; se consulta a través de `/recursos/raices/`.
-Público: estudiantes hispanohablantes de pāḷi con formación buddhista.
+Público: estudiantes de pāḷi con formación buddhista, hispanohablantes y
+anglohablantes.
+
+## La edición inglesa
+
+Como en Kaccāyana (sesión 45; memorando
+`docs/ingles/memo-sandhi-en-glosario-y-desviaciones.md`):
+
+- **Dos maestros por capítulo**, con la misma estructura: `NN-nombre.md`
+  (español) y `NN-nombre.en.md` (inglés), en `saddaniti/padamala/` o
+  `saddaniti/suttamala/`. Salen en `/saddaniti/…` y `/en/saddaniti/…`, con
+  botón ES/EN y hreflang.
+- **El español va primero y es la referencia**: se traduce del pāḷi al
+  español, el IEBH lo aprueba, y el inglés se hace después siguiendo al
+  español aprobado. Las dos ediciones dicen lo mismo: mismos ejemplos, mismas
+  notas, misma numeración; una nota nueva o una corrección se lleva a las dos.
+- **Glosario inglés fijo**: el de Kaccāyana (memorando citado, §2, y la
+  terminología de los kāraka: starting point, recipient, place, instrument,
+  object, subject, possessor; *kvaci / vā / navā* = sometimes / optionally /
+  occasionally). Un término nuevo se propone y se añade, no se improvisa.
+- Donde exista una traducción inglesa publicada de un pasaje, no se copia: se
+  cita, y la nuestra sigue al español.
+- Sin artículo ante títulos de obras también en inglés («according to
+  Rūpasiddhi»).
+- Mientras el IEBH no revise el inglés, la página lo dice: «The English is a
+  draft translation of the Spanish».
 
 ## Las fuentes y su autoridad
 
@@ -73,6 +99,6 @@ Sexto Concilio antes de publicarlo; si no aparece, se dice.
 
 ## Estado
 
-- **2026-12-19**: carpetas creadas. Piloto acordado: **Suttamālā, cap. XX
+- **2026-12-19**: carpetas creadas; se añade la edición inglesa a la meta. Piloto acordado: **Suttamālā, cap. XX
   (Sandhikappa), Smith pp. 603–641, suttas 1–191**; el piloto, los primeros
   diez suttas. La transcripción de ese capítulo tiene 36 marcas DUDA.
