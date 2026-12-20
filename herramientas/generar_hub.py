@@ -216,7 +216,9 @@ def texto_sutta(s, hubs):
     if len(bloques) > 2:
         partes.append('<div class="rest-content hub-resto">{0}</div>'.format(
             "".join(GC.parrafos(b, {}) for b in bloques[2:])))
-    cab = '<p class="hub-ref">{0}. {1}. <span class="sutta-pali-title">{2}</span>{3}</p>'.format(
+    # Encabeza la sección el sutta, no «Texto y traducción», que ya está en el
+    # índice de la página (IEBH, 2026-12-20).
+    cab = ('<span class="hub-ref">{0}. {1}.</span> <span lang="pi">{2}</span>{3}').format(
         s["n"], GC.escapar_html(s["rup"]), GC.escapar_html(s["pali"]),
         " <span class=\"sutta-ref-num\">({0})</span>".format(", ".join(s["sadd"])) if s["sadd"] else "")
     desglose = ""
@@ -224,7 +226,7 @@ def texto_sutta(s, hubs):
         voces = "{0} {1}".format(s["voces"], GC.L["voz"][0] if s["voces"] == 1 else GC.L["voz"][1])
         desglose = '<div class="sutta-breakdown">[{0} = {1}]</div>'.format(
             GC.escapar_html(s["desglose"]), voces)
-    return para_hub(cab + desglose + "".join(partes), hubs), para_hub(traduccion, hubs)
+    return cab, para_hub(desglose + "".join(partes), hubs), para_hub(traduccion, hubs)
 
 
 # ---------------------------------------------------------------- citas
@@ -474,7 +476,7 @@ def pagina(n, lengua, s, conc_s, info, prev, sig, citas_html, hubs, kanda_nombre
     cap_url = "{0}{1}kaccayana/{2}/".format(raiz, "en/" if lengua == "en" else "", slug)
     otra = "en" if lengua == "es" else "es"
     otra_url = "/{0}s/{1}/".format("en/" if otra == "en" else "", n)
-    texto, traduccion = texto_sutta(s, hubs)
+    cab_sutta, texto, traduccion = texto_sutta(s, hubs)
     pali = conc_s["pali"]
     titulo_cap = info["titulo_pali"]
 
@@ -538,8 +540,8 @@ def pagina(n, lengua, s, conc_s, info, prev, sig, citas_html, hubs, kanda_nombre
         '<ul class="hub-chips" aria-label="{numeros}">{chips}</ul>\n'
         '</header>\n'
         '<div class="hub-cuerpo">\n{indice}\n<div class="hub-secs">\n'
-        '<section class="hub-sec" id="texto" aria-labelledby="t-texto">'
-        '<div class="hub-sec-cab"><h2 id="t-texto">{t_texto}</h2>'
+        '<section class="hub-sec" id="texto" aria-label="{t_texto}">'
+        '<div class="hub-sec-cab"><h2>{cab_sutta}</h2>'
         '<a class="hub-leer" href="{cap_url}#s{n}">{leer}</a></div>\n'
         '<div class="hub-sutta">{texto}</div>\n'
         '<p class="hub-nota">{sin_notas}</p></section>\n'
@@ -554,7 +556,7 @@ def pagina(n, lengua, s, conc_s, info, prev, sig, citas_html, hubs, kanda_nombre
     ).format(
         migas=migas, pasos=pasos, n=n, pali=e(pali), trad=traduccion,
         capde=t["cap_de"].format(n=info["num"]), numeros=t["numeros"],
-        chips="".join(chips), indice=indice, t_texto=t["texto"], cap_url=cap_url,
+        chips="".join(chips), indice=indice, t_texto=e(t["texto"]), cab_sutta=cab_sutta, cap_url=cap_url,
         leer=t["leer"], texto=texto, sin_notas=t["sin_notas"],
         citado=('<section class="hub-sec hub-sec-plana" id="citado" aria-labelledby="t-cit">'
                 '<h2 id="t-cit">{0}</h2>{1}</section>\n'.format(t["citado"], citas_html)

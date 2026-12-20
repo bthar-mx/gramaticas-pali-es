@@ -1397,7 +1397,7 @@ Ye saddā aniddiṭṭhalakkhaṇā[^32] akkhara-pada-byañjanato, itthi-puma-na
 
 Esas \[palabras\] no mencionadas[^34] se realizan por medio de este \[sutta\].
 
-Aquellas palabras cuyos aforismos no han sido mostrados –(1) por medio de letras, palabras y consonantes; (2) por medio de género femenino, masculino y neutro; (3) por medio de nombres, prefijos y partículas; (4) por medio de compuestos adverbiales (abyayībhāva-samāsa), derivados secundarios (taddhita) y verbos (ākhyāta); (5) por medio de enumeración (gaṇana), número (saṅkhyā), tiempo (kāla), caso (kāraka), ejemplo (payoga) y denominación (saññā); (6) por medio de sandhi, forma natural (pakati), fortalecimiento (vuddhi), elisión (lopa), inserción (āgama), cambio (vikāra) e inversión (viparīta); (7) y por medio de la división de las inflexiones–, esas se realizan por medio de este sutta (nipātana).
+Aquellas palabras cuyos aforismos no han sido mostrados –(1) por medio de letras, palabras y consonantes; (2) por medio de género femenino, masculino y neutro; (3) por medio de nombres, prefijos y partículas; (4) por medio de compuestos adverbiales (abyayībhāva-samāsa), derivados secundarios (taddhita) y verbos (ākhyāta); (5) por medio de enumeración (gaṇana), número (saṅkhyā), tiempo (kāla), caso (kāraka), ejemplo (payoga) y denominación (saññā); (6) por medio de sandhi, forma natural (pakati), fortalecimiento (vuddhi), elisión (lopa), inserción (āgama), cambio (vikāra) y transformación (viparīta); (7) y por medio de la división de las inflexiones–, esas se realizan por medio de este sutta (nipātana).
 
 ---
 
@@ -1784,9 +1784,9 @@ Tesu ādi-majjh’-uttaresu yathājinavacanānuparodhena[^48] kvaci vuddhi hoti,
 
 ---
 
-Y en esos \[lugares hay\] fortalecimiento, elisión, inserción, cambio, inversión y sustitución.
+Y en esos \[lugares hay\] fortalecimiento, elisión, inserción, cambio, transformación y sustitución.
 
-En esos \[tres lugares\] –inicial, medio y final–, sin contradecir la palabra del Victorioso, a veces hay fortalecimiento (vuddhi), a veces elisión (lopa), a veces inserción (āgama), a veces cambio (vikāra), a veces inversión (viparīta) y a veces sustitución (ādesa).
+En esos \[tres lugares\] –inicial, medio y final–, sin contradecir la palabra del Victorioso, a veces hay fortalecimiento (vuddhi), a veces elisión (lopa), a veces inserción (āgama), a veces cambio (vikāra), a veces transformación (viparīta) y a veces sustitución (ādesa).
 
 Primero, **fortalecimiento inicial**: **Ābhidhammiko**, **Venateyyo**, etcétera.
 
@@ -1812,11 +1812,11 @@ Primero, **fortalecimiento inicial**: **Ābhidhammiko**, **Venateyyo**, etcéter
 
 **Cambio final**: **yāni** (esos), **tāni** (esos), **sukhāni** (felicidades), etcétera.
 
-**Inversión inicial**: uggate sūriye **uggacchati** (cuando el sol ha salido: sale), etcétera.
+**Transformación inicial**: uggate sūriye **uggacchati** (cuando el sol ha salido: sale), etcétera.
 
-**Inversión media**: **samuggacchati**, samuggate sūriye, etcétera.
+**Transformación media**: **samuggacchati**, samuggate sūriye, etcétera.
 
-**Inversión final**: **digu**, **diguṇaṃ** (de dos capas), etcétera.
+**Transformación final**: **digu**, **diguṇaṃ** (de dos capas), etcétera.
 
 **Sustitución inicial**: **yūnaṃ** (de ‘i’ y ‘u’), etcétera.
 

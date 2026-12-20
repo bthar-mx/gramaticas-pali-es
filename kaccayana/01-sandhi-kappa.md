@@ -209,9 +209,9 @@ Aquí, quien desea realizar la combinación eufónica \[sandhi\] debe, haciendo 
 
 Assaraṃ kho byañjanaṃ adhoṭhitaṃ parakkharaṃ naye yutte.
 
-Tatrābhiratim iccheyya (Khu. i, 29).
+Tatrābhiratim iccheyya (Khu. i, 26).
 
-**Yutte** ti kasmā? Akkocchi maṃ avadhi maṃ, ajini maṃ ahāsi me (Khu. i, 26). Ettha pana yuttaṃ na hoti.
+**Yutte** ti kasmā? Akkocchi maṃ avadhi maṃ, ajini maṃ ahāsi me (Khu. i, 13). Ettha pana yuttaṃ na hoti.
 
 ---
 

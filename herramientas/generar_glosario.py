@@ -128,6 +128,12 @@ def leer_normativo(ruta):
                 refs = [r.strip() for r in tras.split(" · ") if r.strip()]
             else:
                 fijado = fijado + " — " + tras
+        # Los términos fijados para la traducción de Saddanīti están en
+        # comun/glosario.md pero no se publican antes que ella: nada de Saddanīti
+        # sale al sitio antes del 1-1-2027 (saddaniti/CLAUDE.md, «Derechos»).
+        # Al publicar Saddanīti, se quita esta condición.
+        if fijado.startswith("Saddanīti, IEBH 2026-12"):
+            continue
         entradas.append({
             "pali": limpio,
             "es": es_limpio,

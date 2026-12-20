@@ -1397,7 +1397,7 @@ Ye saddā aniddiṭṭhalakkhaṇā[^32] akkhara-pada-byañjanato, itthi-puma-na
 
 Those [words] not mentioned[^34] are accomplished by means of this [sutta].
 
-Those words whose aphorisms have not been shown –(1) by way of letters, words and consonants; (2) by way of feminine, masculine and neuter gender; (3) by way of nouns, prefixes and particles; (4) by way of adverbial compounds (abyayībhāva-samāsa), secondary derivatives (taddhita) and verbs (ākhyāta); (5) by way of enumeration (gaṇana), number (saṅkhyā), time (kāla), case (kāraka), example (payoga) and denomination (saññā); (6) by way of sandhi, natural form (pakati), strengthening (vuddhi), elision (lopa), insertion (āgama), change (vikāra) and reversal (viparīta); (7) and by way of the division of the inflections–, those are accomplished by means of this sutta (nipātana).
+Those words whose aphorisms have not been shown –(1) by way of letters, words and consonants; (2) by way of feminine, masculine and neuter gender; (3) by way of nouns, prefixes and particles; (4) by way of adverbial compounds (abyayībhāva-samāsa), secondary derivatives (taddhita) and verbs (ākhyāta); (5) by way of enumeration (gaṇana), number (saṅkhyā), time (kāla), case (kāraka), example (payoga) and denomination (saññā); (6) by way of sandhi, natural form (pakati), strengthening (vuddhi), elision (lopa), insertion (āgama), change (vikāra) and transformation (viparīta); (7) and by way of the division of the inflections–, those are accomplished by means of this sutta (nipātana).
 
 ---
 
@@ -1784,9 +1784,9 @@ Tesu ādi-majjh’-uttaresu yathājinavacanānuparodhena[^48] kvaci vuddhi hoti,
 
 ---
 
-And in those [places there are] strengthening, elision, insertion, change, reversal and substitution.
+And in those [places there are] strengthening, elision, insertion, change, transformation and substitution.
 
-In those [three places] –initial, middle and final–, without contradicting the Word of the Victorious One, sometimes there is strengthening (vuddhi), sometimes elision (lopa), sometimes insertion (āgama), sometimes change (vikāra), sometimes reversal (viparīta) and sometimes substitution (ādesa).
+In those [three places] –initial, middle and final–, without contradicting the Word of the Victorious One, sometimes there is strengthening (vuddhi), sometimes elision (lopa), sometimes insertion (āgama), sometimes change (vikāra), sometimes transformation (viparīta) and sometimes substitution (ādesa).
 
 First, **initial strengthening**: **Ābhidhammiko**, **Venateyyo**, etc.
 
@@ -1812,11 +1812,11 @@ First, **initial strengthening**: **Ābhidhammiko**, **Venateyyo**, etc.
 
 **Final change**: **yāni** (those), **tāni** (those), **sukhāni** (happinesses), etc.
 
-**Initial reversal**: uggate sūriye **uggacchati** (when the sun has risen: it rises), etc.
+**Initial transformation**: uggate sūriye **uggacchati** (when the sun has risen: it rises), etc.
 
-**Middle reversal**: **samuggacchati**, samuggate sūriye, etc.
+**Middle transformation**: **samuggacchati**, samuggate sūriye, etc.
 
-**Final reversal**: **digu**, **diguṇaṃ** (two layers), etc.
+**Final transformation**: **digu**, **diguṇaṃ** (two layers), etc.
 
 **Initial substitution**: **yūnaṃ** (of ‘i’ and ‘u’), etc.
 

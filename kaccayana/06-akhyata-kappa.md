@@ -2718,9 +2718,9 @@ Jāyati (Khu. i, 23), kareyya (Khu. vii, 334), jāniyā, siyā (M. i, 62), kare 
 
 ---
 
-Y a veces \[hay\] alargamiento, inversión, sustitución, elisión e inserción de las raíces, de las inflexiones y de los sufijos.
+Y a veces \[hay\] alargamiento, transformación, sustitución, elisión e inserción de las raíces, de las inflexiones y de los sufijos.
 
-Aquí, en el \[capítulo del\] verbo, en las formaciones que no se han mostrado, a veces deben hacerse estas operaciones a las raíces, a las inflexiones y a los sufijos –alargamiento, inversión, sustitución, elisión e inserción–, conforme a la Palabra del Victorioso.
+Aquí, en el \[capítulo del\] verbo, en las formaciones que no se han mostrado, a veces deben hacerse estas operaciones a las raíces, a las inflexiones y a los sufijos –alargamiento, transformación, sustitución, elisión e inserción–, conforme a la Palabra del Victorioso.
 
 ---
 

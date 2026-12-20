@@ -1190,7 +1190,8 @@ a.ini-rec:hover { background: var(--accent-bg); border-color: var(--accent-mid);
 }
 .hub-obra { font-size: 13px; color: var(--text2); }
 .hub-titulo-fila { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.4rem; }
-.hub-n { font: 700 clamp(44px, 7vw, 64px)/1 var(--display); color: var(--accent); }
+/* el número, del mismo tamaño que el sutta (IEBH, 2026-12-20) */
+.hub-n { font: 700 clamp(30px, 5vw, 44px)/1.1 var(--display); color: var(--accent); }
 .hub-titulo h1 { font: 700 clamp(30px, 5vw, 44px)/1.1 var(--display); letter-spacing: -.01em; }
 .hub-trad { font: 400 19px/1.5 var(--serif); color: var(--text2); max-width: 52rem; }
 .hub-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; }
@@ -1220,8 +1221,8 @@ a.ini-rec:hover { background: var(--accent-bg); border-color: var(--accent-mid);
 .hub-sec h2 { font: 700 24px/1.2 var(--display); margin-bottom: .8rem; }
 .hub-sec-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; }
 .hub-leer { font-size: 14px; font-weight: 500; color: var(--accent); }
-.hub-ref { font: 400 13px/1.5 var(--mono); color: var(--text3); margin-bottom: .2rem; }
-.hub-ref .sutta-pali-title { font: 700 18px/1.4 var(--serif); color: var(--text); }
+.hub-ref, .hub-sec-cab .sutta-ref-num { font: 400 14px/1.5 var(--mono); color: var(--text3); }
+.hub-sec-cab h2 { flex: 1 1 18rem; }
 .hub-sutta .sutta-breakdown { margin: 0 0 .9rem; }
 .hub-sutta .pali-block, .hub-sutta .gloss, .hub-sutta .vutti { margin-bottom: .8rem; }
 .hub-resto { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--border); }

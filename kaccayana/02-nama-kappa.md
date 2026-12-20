@@ -4014,7 +4014,9 @@ Ejemplos:
 
 Tasmā **sakha**to ca **yo**naṃ **āyo**-**no**-ādesā honti. 
 
-Sakhāyo, sakhino. **Yonam** iti kimatthaṃ? Sakhā.
+Sakhāyo, sakhino.
+
+**Yonam** iti kimatthaṃ? Sakhā.
 
 ---
 
@@ -4734,7 +4736,9 @@ Ejemplos:
 
 Sabbesaṃ **yo**naṃ **ni** hoti vā napuṃsakehi liṅgehi. 
 
-Aṭṭhīni, aṭṭhī; āyūni, āyū. **Napuṃsakehī** ti kimatthaṃ? Itthiyo.
+Aṭṭhīni, aṭṭhī; āyūni, āyū.
+
+**Napuṃsakehī** ti kimatthaṃ? Itthiyo.
 
 ---
 

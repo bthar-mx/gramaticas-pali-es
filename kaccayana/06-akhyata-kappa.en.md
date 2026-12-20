@@ -2714,9 +2714,9 @@ Jāyati (Khu. i, 23), kareyya (Khu. vii, 334), jāniyā, siyā (M. i, 62), kare 
 
 ---
 
-And sometimes \[there are\] lengthening, reversal, substitution, elision and insertion of the roots, of the inflections and of the suffixes.
+And sometimes \[there are\] lengthening, transformation, substitution, elision and insertion of the roots, of the inflections and of the suffixes.
 
-Here, in the \[chapter of the\] verb, in the formations that have not been shown, sometimes these operations are to be done to the roots, to the inflections and to the suffixes –lengthening, reversal, substitution, elision and insertion–, according to the Word of the Victorious One.
+Here, in the \[chapter of the\] verb, in the formations that have not been shown, sometimes these operations are to be done to the roots, to the inflections and to the suffixes –lengthening, transformation, substitution, elision and insertion–, according to the Word of the Victorious One.
 
 ---
 
