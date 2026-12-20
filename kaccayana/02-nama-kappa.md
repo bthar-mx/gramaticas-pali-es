@@ -76,7 +76,7 @@ Aquí el género \[y la forma final\] debe establecerse de tal manera que no con
 
 Ālapanatthe **si gas**añño hoti. 
 
-Bhoti ayye (Vin. ii, 280); bhoti kaññe; bhoti Kharādiye (Khu. v, 4). 
+Bhoti ayye; bhoti kaññe; bhoti Kharādiye (Khu. v, 4). 
 
 **Ālapane** ti kimatthaṃ? Sā ayyā (Vin. ii, 307). 
 
@@ -380,7 +380,7 @@ Ejemplos:
 
 **Pa** icc etasmā **smiṃ smā** icc etesaṃ **aṃ-ā** ādesā honti vā yathāsaṅkhyaṃ. 
 
-Matyaṃ, matiyaṃ, matyā (Khu. vi, 39), matiyā. Nikatyaṃ, nikatiyaṃ (Khu. vi, 39), nikatyā (Khu. v, 9), nikatiyā. Vikatyaṃ, vikatiyaṃ, vikatyā, vikatiyā. Viratyaṃ, viratiyaṃ, viratyā, viratiyā. Ratyaṃ, ratiyaṃ, ratyā (Khu. vi, 315), ratiyā. Puthabyaṃ, puthaviyaṃ, puthabyā, puthaviyā. Pavatyaṃ, pavatyā, pavattiyaṃ, pavattiyā.
+Matyaṃ, matiyaṃ, matyā, matiyā. Nikatyaṃ, nikatiyaṃ, nikatyā (Khu. v, 9), nikatiyā. Vikatyaṃ, vikatiyaṃ, vikatyā, vikatiyā. Viratyaṃ, viratiyaṃ, viratyā, viratiyā. Ratyaṃ, ratiyaṃ, ratyā (Khu. vi, 315), ratiyā. Puthabyaṃ, puthaviyaṃ, puthabyā, puthaviyā. Pavatyaṃ, pavatyā, pavattiyaṃ, pavattiyā.
 
 ---
 
@@ -393,7 +393,7 @@ Opcionalmente, después de ‘pa’, ‘smiṃ’ y ‘smā’ se sustituyen por
 Ejemplos:
 
 1. **Matyaṃ** \= mati \+ smiṃ (‘i’ de “mati” recibe el nombre ‘pa’ (§59); ‘smiṃ’ se sustituye por ‘aṃ’ (§68); ‘i’ de “mati” se sustituye por ‘y’ (§72)).  
-2. **Matyā** \= mati \+ smā (‘i’ de “mati” recibe el nombre ‘pa’ (§59); ‘smā’ se sustituye por ‘ā’ (§68); ‘i’ de “mati” se sustituye por ‘y’ (§72)).  
+2. **Matyā** \= mati \+ smā (‘i’ de “mati” recibe el nombre ‘pa’ (§59); ‘smā’ se sustituye por ‘ā’ (§68); ‘i’ de “mati” se sustituye por ‘y’ (§72)).[^11]  
 3. El procedimiento de formación del resto de los ejemplos es similar al anterior.
 
 ---
@@ -451,7 +451,7 @@ Vā ti vikappanatthaṃ? Ikārassa ayādeso hoti. Vatthuttayaṃ.
 
 Cuando una vocal sigue, opcionalmente, \[hay\] ‘iya’ y ‘uva’ de ‘jha’ y ‘la’.
 
-Opcionalmente, cuando sigue una vocal, ‘jha’ y ‘la’ se sustituyen por ‘iya’ y ‘uva’  respectivamente.[^11]
+Opcionalmente, cuando sigue una vocal, ‘jha’ y ‘la’ se sustituyen por ‘iya’ y ‘uva’  respectivamente.[^12]
 
 ---
 
@@ -491,7 +491,7 @@ Ejemplos:
 2. **Svāgataṃ** \= su \+ āgataṃ (‘u’ recibe el nombre de ‘la’ (§58); ‘u’ se sustituye por ‘va’ (§71); ‘a’ de ‘va’ se elide (§83)).  
 3. El procedimiento de formación del resto de los ejemplos es similar al anterior.
 
-“Ca” se usa en el sentido de adición (*sampiṇḍana*).[^12]
+“Ca” se usa en el sentido de adición (*sampiṇḍana*).[^13]
 
 ---
 
@@ -499,7 +499,7 @@ Ejemplos:
 
 **Pa**saññassa ca **i**vaṇṇassa vibhattādese sare pare **ya**kārādeso hoti. 
 
-Puthabyā; ratyā (Khu. vi, 315); matyā (Khu. vi, 39). 
+Puthabyā; ratyā (Khu. vi, 315); matyā. 
 
 **Sare** ti kimatthaṃ? Puthaviyaṃ.
 
@@ -552,7 +552,7 @@ Gāvena, gāvā, gāve, gāvesu.
 
 ---
 
-Y cuando siguen \[alguno de los tres\][^13] ‘yo’.
+Y cuando siguen \[alguno de los tres\][^14] ‘yo’.
 
 Cuando \[alguno de los tres\] ‘yo’ siguen, ‘o’ de “go” se sustituye por ‘āva’.
 
@@ -719,13 +719,13 @@ Uggate sūriye; uggacchati; uggahetvā.
 
 Y cuando \[‘ava’\] es el miembro precedente (*upapada*) y sigue una consonante, \[hay\] transformación de eso.
 
-Cuando la palabra ‘ava’ es el miembro precedente (*upapada*) y sigue una consonante, ‘o’ de ‘ava’ se transforma \[en ‘u’\].[^14]
+Cuando la palabra ‘ava’ es el miembro precedente (*upapada*) y sigue una consonante, ‘o’ de ‘ava’ se transforma \[en ‘u’\].[^15]
 
 ---
 
 Ejemplo:
 
-1. **Uggate** \= ava \+ gate (‘ava’ se sustituye por ‘o’ (§50); luego ‘o’ se convierte en ‘u’ (§79); ‘g’ de “gate” se duplica (§20)).[^15]
+1. **Uggate** \= ava \+ gate (‘ava’ se sustituye por ‘o’ (§50); luego ‘o’ se convierte en ‘u’ (§79); ‘g’ de “gate” se duplica (§20)).[^16]
 
 “Ca” es para \[delimitar la aplicación de\] esta regla, \[que no se aplica en\] avasāne, avakiraṇe, avakirati.
 
@@ -825,7 +825,7 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “después de ‘jha’, ‘la’ y ‘pa’”? \[Este sutta no se aplica cuando no hay ‘jha’, ‘la’ ni ‘pa’, como en\] sukhaṃ, dukkhaṃ.
 
-Tomando de nuevo “jha-la-pehi” sirve para impedir que siga “vā” hasta aquí.[^16] Ejemplos: aggiṃ, paṭuṃ, buddhiṃ, vadhuṃ.
+Tomando de nuevo “jha-la-pehi” sirve para impedir que siga “vā” hasta aquí.[^17] Ejemplos: aggiṃ, paṭuṃ, buddhiṃ, vadhuṃ.
 
 ---
 
@@ -848,7 +848,7 @@ Purisaṃ, purise, pāpaṃ, pāpe, pāpiyo, pāpiṭṭho.
 
 Cuando siguen ‘aṃ’, una sustitución, un sufijo, etc., \[hay\] elisión de la vocal; cuando hay elisión de la vocal, \[la vocal restante permanece\] natural.
 
-Cuando siguen \[la inflexión\] ‘aṃ’, una sustitución, un sufijo, etc., hay elisión de la vocal; y cuando hay elisión de la vocal, \[la vocal restante\] permanece natural.[^17][^18]
+Cuando siguen \[la inflexión\] ‘aṃ’, una sustitución, un sufijo, etc., hay elisión de la vocal; y cuando hay elisión de la vocal, \[la vocal restante\] permanece natural.[^18][^19]
 
 ---
 
@@ -857,7 +857,7 @@ Ejemplos:
 1. **Purisaṃ** \= purisa \+ aṃ (por ‘aṃ’, hay elisión de la vocal ‘a’ de “purisa” (§83); ‘a’ de ‘aṃ’ no cambia (§83)).  
 2. **Pāpiyo** \= pāpa \+ iya (‘a’ de “pāpa” se elide (§83); ‘i’ de ‘iya’ no cambia (§83)).
 
-¿Cuál es la finalidad de decir “cuando \[siguen\] ‘aṃ’, una sustitución, un sufijo, etc.”? \[Este sutta no se aplica cuando eso no ocurre, como en\] “Appamādo amataṃ padaṃ”.[^19]
+¿Cuál es la finalidad de decir “cuando \[siguen\] ‘aṃ’, una sustitución, un sufijo, etc.”? \[Este sutta no se aplica cuando eso no ocurre, como en\] “Appamādo amataṃ padaṃ”.[^20]
 
 ¿Cuál es la finalidad de decir “cuando hay elisión de la vocal”? \[Este sutta no se aplica cuando no hay vocal que elidir, como en\] purisassa, daṇḍinaṃ.
 
@@ -868,7 +868,7 @@ Ejemplos:
 1. **Bhikkhunī** \= bhikkhu \+ inī (aquí ‘i’ de ‘inī’ se elide (§13)).  
 2. **Gahapatānī** \= gahapati \+ inī (‘i’ de ‘pati’ se sustituye por ‘a’ (§91); ‘i’ de ‘inī’ se elide (§13); ‘a’ se convierte en ‘ā’ (§16)).
 
-Tomando de nuevo “pakati”, también hay combinación eufónica: seyyo, seṭṭho, jeyyo, jeṭṭho.[^20]
+Tomando de nuevo “pakati”, también hay combinación eufónica: seyyo, seṭṭho, jeyyo, jeṭṭho.[^21]
 
 ---
 
@@ -936,7 +936,7 @@ Ejemplos:
 
 1. **Itthī** \= itthī \+ si (‘ī’ no se acorta; ‘si’ se elide (§220)).
 
-¿Cuál es la finalidad de decir “cuando \[sigue\] ‘si’”? \[Este sutta no se aplica cuando no sigue ‘si’, como en\] “bhoti itthi”, etc.[^21]
+¿Cuál es la finalidad de decir “cuando \[sigue\] ‘si’”? \[Este sutta no se aplica cuando no sigue ‘si’, como en\] “bhoti itthi”, etc.[^22]
 
 Ejemplo:
 
@@ -971,7 +971,7 @@ Ejemplos:
 1. **Ubhinnaṃ** \= ubha \+ naṃ (‘naṃ’ se sustituye por ‘innaṃ’ (§86); ‘a’ de “ubha” se elide (§83)).  
 2. **Duvinnaṃ** \= dvi \+ naṃ (‘naṃ’ se sustituye por ‘innaṃ’ (§86); por “ca” (§132) “dvi” se sustituye por “duvi”; ‘i’ de “duvi” se elide (§83)).
 
-¿Cuál es la finalidad de decir “después de ‘ubha’ y otros”? \[Este sutta no se aplica cuando no hay “ubha” y otros, como en\] ubhayesaṃ.[^22]
+¿Cuál es la finalidad de decir “después de ‘ubha’ y otros”? \[Este sutta no se aplica cuando no hay “ubha” y otros, como en\] ubhayesaṃ.[^23]
 
 ---
 
@@ -1096,7 +1096,7 @@ Ejemplo:
 Ejemplo:
 
 1. **Catassannaṃ** \= catu \+ naṃ (se inserta ‘ssa’; ‘u’ se convierte en ‘a’ (§90)).  
-2. **Tissannaṃ** \= ti \+ naṃ (se inserta ‘ssa’ (§90); ‘n’ se duplica (§28)).[^23]
+2. **Tissannaṃ** \= ti \+ naṃ (se inserta ‘ssa’ (§90); ‘n’ se duplica (§28)).[^24]
 
 ---
 
@@ -1252,7 +1252,7 @@ Aggayo, munayo, isayo (Khu. ii, 88), gahapatayo (Khu. vi, 423).
 
 Cuando sigue ‘yo’, ‘jha’ no acortada \[se convierte en ‘a’\].
 
-Cuando sigue ‘yo’, ‘jha’, que no ha sido acortada,[^24] se convierte en ‘a’.
+Cuando sigue ‘yo’, ‘jha’, que no ha sido acortada,[^25] se convierte en ‘a’.
 
 ---
 
@@ -1386,7 +1386,7 @@ Cuando “ta” e “ima” se convierten en ‘a’, ‘smā’ y ‘smiṃ’ 
 Ejemplos:
 
 1. **Asmā** \= ta \+ smā (‘ta’ se convierte en ‘a’ (§176); ‘smā’ no se convierte en ‘mhā’ (§100)).  
-2. **Asmiṃ** \= ta \+ smiṃ (‘ta’ se convierte en ‘a’ (§176); ‘smiṃ’ no se convierte en ‘mhi’ (§100)).[^25]
+2. **Asmiṃ** \= ta \+ smiṃ (‘ta’ se convierte en ‘a’ (§176); ‘smiṃ’ no se convierte en ‘mhi’ (§100)).[^26]
 
 Ejemplos:
 
@@ -1457,7 +1457,7 @@ Ejemplo:
 
 **Sabbe** \= sabba \+ yo (aquí ‘a’ no se convierte en ‘e’, sino que ‘yo’ se convierte en ‘e’ por §164).
 
-“Ca” es para arrastre.[^26]
+“Ca” es para arrastre.[^27]
 
 ---
 
@@ -1668,15 +1668,15 @@ Por la inclusión de ‘tu’, también hay sustitución por ‘atthaṃ’.
 
 Ejemplo:
 
-1. **Atthatthaṃ**[^27] \= attha \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).  
-2. **Hitatthaṃ**[^28] \= hita \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).  
-3. **Sukhatthaṃ**[^29] \= sukha \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).
+1. **Atthatthaṃ**[^28] \= attha \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).  
+2. **Hitatthaṃ**[^29] \= hita \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).  
+3. **Sukhatthaṃ**[^30] \= sukha \+ sa (por ‘tu’ de este sutta, ‘sa’ se sustituye por ‘atthaṃ’ (§109); ‘a’ se elide (§83)).
 
 ---
 
 **110\. 201\. Tayo n’ eva ca sabbanāmehi (281).** \[Tayo \+ na \+ eva \+ ca \+ sabbanāmehi, 5\]
 
-Tehi sabbanāmehi akārantehi smā smiṃ sa icc etesaṃ[^30] tayo ā-e-āyādesā n’ eva honti. 
+Tehi sabbanāmehi akārantehi smā smiṃ sa icc etesaṃ[^31] tayo ā-e-āyādesā n’ eva honti. 
 
 Sabbasmā, sabbasmiṃ, sabbassa. Yasmā, yasmiṃ, yassa. Tasmā, tasmiṃ, tassa. Kasmā, kasmiṃ, kassa. Imasmā, imasmiṃ, imassa. 
 
@@ -2275,7 +2275,7 @@ Ejemplo:
 
 Un número que es femenino, masculino y neutro.
 
-“Un número que es femenino, masculino y neutro”, esto se debe entender como aforismo regulativo (adhikāra-sutta).[^31] 
+“Un número que es femenino, masculino y neutro”, esto se debe entender como aforismo regulativo (adhikāra-sutta).[^32] 
 
 ---
 
@@ -2355,7 +2355,7 @@ Pañca, pañca; cha, cha; satta, satta; aṭṭha, aṭṭha; nava, nava; dasa, 
 
 La letra ‘a’ de “pañca”, etc.
 
-Cuando sigue ‘yo’, la vocal final junto con la inflexión, de los numerales “pañca”, etc., que son femeninos, masculinos y neutros, se sustituye por la letra ‘a’.[^32]
+Cuando sigue ‘yo’, la vocal final junto con la inflexión, de los numerales “pañca”, etc., que son femeninos, masculinos y neutros, se sustituye por la letra ‘a’.[^33]
 
 ---
 
@@ -2616,7 +2616,7 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “ocasionalmente”? \[Para excluir los casos en que no se aplica esta regla, como en\] taṃ, maṃ passati.
 
-“Ca” es para arrastre.[^33]
+“Ca” es para arrastre.[^34]
 
 ---
 
@@ -2689,7 +2689,7 @@ Tuṭṭho ’smi vo bhikkhave pakatiyā (Khu. vi, 89); satthā no Bhagavā anup
 
 Después de una palabra, cuando siguen la segunda, cuarta y sexta \[inflexiones\], “vo” y “no”.
 
-Ocasionalmente, cuando siguen la segunda, cuarta y sexta inflexiones en plural, toda la palabra “tumha” y “amha”, cuando están después de una palabra, junto con las inflexiones, se sustituyen por “vo” y “no” respectivamente.[^34]
+Ocasionalmente, cuando siguen la segunda, cuarta y sexta inflexiones en plural, toda la palabra “tumha” y “amha”, cuando están después de una palabra, junto con las inflexiones, se sustituyen por “vo” y “no” respectivamente.[^35]
 
 ---
 
@@ -2998,7 +2998,7 @@ Ejemplo:
 
 1. **Pumānehi** \= puma \+ hi (‘a’ de “puma” se sustituye por ‘āne’ (§157)).
 
-¿Cuál es la finalidad de tomar “vibhatti” de nuevo? Para impedir la inclusión de “savibhatti”[^35] en este sutta. Ejemplo: pumānehi.
+¿Cuál es la finalidad de tomar “vibhatti” de nuevo? Para impedir la inclusión de “savibhatti”[^36] en este sutta. Ejemplo: pumānehi.
 
 Por la inclusión de “ca”, cuando siguen las inflexiones ‘si’, ‘yo’, ‘aṃ’ y ‘yo’, la vocal final de “maghava”, “yuva”, etc., se sustituye por ‘āna’. Y cuando siguen las inflexiones ‘sa’ y ‘smā’, la vocal \[final\] de “puma”, “kamma” y “thāma” se sustituye por la letra ‘u’.
 
@@ -3032,7 +3032,7 @@ Opcionalmente, cuando sigue la inflexión ‘su’, la vocal final de “puma”
 Ejemplo:
 
 1. **Pumāsu** \= puma \+ su (‘a’ de “puma” se sustituye por ‘ā’ (§158)).  
-2. **Pumesu[^36]** \= puma \+ su (‘a’ de “puma” se sustituye por ‘e’ (§101)).
+2. **Pumesu[^37]** \= puma \+ su (‘a’ de “puma” se sustituye por ‘e’ (§101)).
 
 ---
 
@@ -3057,7 +3057,7 @@ Ejemplos:
 1. **Pumānā** \= puma \+ nā (‘a’ de “puma” se sustituye por ‘ā’ (§159)).  
 2. **Pumunā** \= puma \+ nā (‘a’ de “puma” se sustituye por ‘u’ (§159)).
 
-La inclusión de “ca” es para el arrastre.[^37]
+La inclusión de “ca” es para el arrastre.[^38]
 
 ---
 
@@ -3783,7 +3783,7 @@ Cuando hay elisión, \[hay\] ‘o’ de estos.
 
 Cuando la inflexión se elide, la \[vocal\] final del grupo “mano” y otros se convierte en ‘o’.
 
-Este ejemplo se dará en el Capítulo 5.[^38]
+Este ejemplo se dará en el Capítulo 5.[^39]
 
 ¿Cuál es la finalidad de tomar “ādi”? La \[vocal\] final de otras palabras se convierte en ‘o’. Āposamena, vāyosamena.
 
@@ -3817,7 +3817,7 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “opcionalmente”? \[Para permitir excepciones a este sutta, como en:\] Manena, tejena, yasena.
 
-¿Cuál es la finalidad de decir “cuando hay una vocal”? \[Este sutta no se aplica cuando no ocurre la sustitución vocálica de la inflexión, como en:\] Mano, tejo, yaso.[^39]
+¿Cuál es la finalidad de decir “cuando hay una vocal”? \[Este sutta no se aplica cuando no ocurre la sustitución vocálica de la inflexión, como en:\] Mano, tejo, yaso.[^40]
 
 Tomando “ādi” de nuevo, también cuando siguen otros sufijos, se inserta ‘s’. Mānasikaṃ, vācasikaṃ.
 
@@ -3839,7 +3839,7 @@ Atho sarīram pi jaraṃ upeti,
 Satañ ca dhammo na jaraṃ upeti,   
 Santo have sabbhi pavedayanti (Khu. i, 36).
 
-Envejecen los bien decorados carruajes de los reyes, también el cuerpo llega a la vejez. Pero el Dhamma de los santos no envejece; esto los santos proclaman entre los santos.[^40]
+Envejecen los bien decorados carruajes de los reyes, también el cuerpo llega a la vejez. Pero el Dhamma de los santos no envejece; esto los santos proclaman entre los santos.[^41]
 
 Sabbhūto (siendo santo), sabbhāvo (estado/condición de santo). 
 
@@ -3861,7 +3861,7 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “cuando sigue ‘bh’”? \[Este sutta no se aplica cuando no sigue ‘bh’, como en:\] Santehi pūjito Bhagavā.
 
-Tomar “ca” es, a veces, para que se realice la sustitución por ‘sa’.[^41] Sakkāro, sakkato.
+Tomar “ca” es, a veces, para que se realice la sustitución por ‘sa’.[^42] Sakkāro, sakkato.
 
 ---
 
@@ -4010,7 +4010,7 @@ Ejemplos:
 
 ---
 
-**191\. 130\. Sakhato[^42] c’ āyo no (394).** \[Sakhato \+ ca \+ āyo-no, 3\]
+**191\. 130\. Sakhato[^43] c’ āyo no (394).** \[Sakhato \+ ca \+ āyo-no, 3\]
 
 Tasmā **sakha**to ca **yo**naṃ **āyo**-**no**-ādesā honti. 
 
@@ -4059,7 +4059,7 @@ Ejemplos:
 
 Tasmā **brahma**to **ga**ssa ca **e**kāro hoti. 
 
-He brahme.[^43]
+He brahme.[^44]
 
 ---
 
@@ -4184,7 +4184,7 @@ Tassa **brahma** saddassa anto **u**ttam āpajjate **sa nā** icc etesu.
 
 Brahmuno, brahmunā. 
 
-**Sa-nāsv** iti kimatthaṃ? Brahmā.[^44]
+**Sa-nāsv** iti kimatthaṃ? Brahmā.[^45]
 
 ---
 
@@ -4237,7 +4237,7 @@ Ejemplos:
 
 Satthāraṃ, pitaraṃ, mātaraṃ, bhātaraṃ, kattāraṃ, satthārehi, pitarehi, mātarehi, bhātarehi, kattārehi. 
 
-**Aññesv** iti kimatthaṃ? Satthā, pitā, mātā, bhātā, kattā.[^45]
+**Aññesv** iti kimatthaṃ? Satthā, pitā, mātā, bhātā, kattā.[^46]
 
 ---
 
@@ -4390,7 +4390,7 @@ Ejemplos:
   * **Gantu** \= gantu \+ sa (‘u’ de “gantu” se convierte en ‘u’ (§204); ‘sa’ se elide (§204)).  
   * **Dātu** \= dātu \+ sa (‘u’ de “dātu” se convierte en ‘u’ (§204); ‘sa’ se elide (§204)).
 
-¿Cuál es la finalidad de la repetición de este sutta? Para fijar el cambio de ‘u’ a ‘u’.[^46] Sakkamandhātu.
+¿Cuál es la finalidad de la repetición de este sutta? Para fijar el cambio de ‘u’ a ‘u’.[^47] Sakkamandhātu.
 
 El tomar “ca” es para la inclusión del segundo \[significado\].
 
@@ -4421,7 +4421,7 @@ Ejemplos:
 5. **Kattāro** \= kattu \+ yo (‘u’ de “kattu” se convierte en ‘āra’ (§200); ‘yo’ se sustituye por ‘o’ (§205); ‘a’ se elide (§83)).  
 6. **Vattāro** \= vattu \+ yo (‘u’ de “vattu” se convierte en ‘āra’ (§200); ‘yo’ se sustituye por ‘o’ (§205); ‘a’ se elide (§83)).
 
-Al tomar “tu”, también tras otras palabras ‘yo’ deviene ‘o’. Caturo janā, gāvo, ubho, purisā.[^47]
+Al tomar “tu”, también tras otras palabras ‘yo’ deviene ‘o’. Caturo janā, gāvo, ubho, purisā.[^48]
 
 ---
 
@@ -4605,9 +4605,9 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “la final de ‘atta’”? \[Este sutta no se aplica cuando no hay “atta”, como en:\] rājehi, rājebhi.
 
-¿Cuál es la finalidad de decir “cuando sigue ‘hi’”? \[Este sutta no se aplica cuando no sigue ‘hi’, como en:\] attano.[^48]
+¿Cuál es la finalidad de decir “cuando sigue ‘hi’”? \[Este sutta no se aplica cuando no sigue ‘hi’, como en:\] attano.[^49]
 
-Por la expresión que indica estado “anattaṃ”, la palabra “atta” se sustituye por “saka” cuando siguen todas las inflexiones. Sako, sakā, sakaṃ, sake.[^49]
+Por la expresión que indica estado “anattaṃ”, la palabra “atta” se sustituye por “saka” cuando siguen todas las inflexiones. Sako, sakā, sakaṃ, sake.[^50]
 
 ---
 
@@ -4676,7 +4676,7 @@ Ejemplos:
 
 ---
 
-**215\. 141\. Jha-lato ca (442).**[^50] \[Jha-lato \+ ca, 2\]
+**215\. 141\. Jha-lato ca (442).**[^51] \[Jha-lato \+ ca, 2\]
 
 **Jha la** icc etehi **smā**vacanassa **nā** hoti. 
 
@@ -4821,7 +4821,7 @@ Bhoti itthi, sā itthī. Bho daṇḍi, so daṇḍī. Bho sattha, so satthā. B
 
 Tras los restantes, ‘ga’ y ‘si’ también se eliden.
 
-Tras las restantes bases mostradas,[^51] ‘ga’ y ‘si’ se eliden.
+Tras las restantes bases mostradas,[^52] ‘ga’ y ‘si’ se eliden.
 
 ---
 
@@ -4864,7 +4864,7 @@ Ejemplos:
 2. **Tumhe pan’ āvuso** (¿y vosotros, amigos?)  
 3. **Padaso dhammaṃ vāceyya** (debería hacer recitar el Dhamma palabra por palabra)   
 4. **Vihāraṃ sve upagaccheyya** (debería acercarse mañana al monasterio).  
-5. **Āvuso** \= āvuso \+ si (‘si’ se elide (§221)).[^52]
+5. **Āvuso** \= āvuso \+ si (‘si’ se elide (§221)).[^53]
 
 Los veinte prefijos son los siguientes: pa, parā, ni, nī, u, du, saṃ, vi, ava, anu, pari, adhi, abhi, pati, su, ā, ati, api, apa, upa. \[Ejemplos:\] Pahāro, parābhavo, nihāro, nīhāro, uhāro, duhāro, saṃhāro, vihāro, avahāro, anuhāro, parihāro, adhihāro, abhihāro, patihāro, suhāro, āhāro, atihāro, apihāro, apahāro, upahāro. 
 
@@ -4890,7 +4890,7 @@ Pulliṅgaṃ, pumbhāvo, puṅkokilo.
 
 En los compuestos de “puma”, cuando \[la palabra\] “liṅga”, etc.
 
-En los compuestos, cuando \[las palabras\] “liṅga”, etc., son el miembro siguiente,[^53] la \[vocal\] final de “puma” se elide.
+En los compuestos, cuando \[las palabras\] “liṅga”, etc., son el miembro siguiente,[^54] la \[vocal\] final de “puma” se elide.
 
 ---
 
@@ -5029,7 +5029,7 @@ Ejemplos:
 
 Kva gato ’si tvaṃ Devānaṃpiyatissa. 
 
-**Ca**ggahaṇena a**va**paccaye pare pi **ko** ca hoti. Ko taṃ ninditum arahati (Khu. i, 47); kathaṃ bodhayituṃ dhammaṃ.[^54] 
+**Ca**ggahaṇena a**va**paccaye pare pi **ko** ca hoti. Ko taṃ ninditum arahati (Khu. i, 47); kathaṃ bodhayituṃ dhammaṃ.[^55] 
 
 **Ve** ti kimatthaṃ? Kuto āgato ’si tvaṃ.
 
@@ -5116,7 +5116,7 @@ Ejemplos:
   * **Kaṃ** \= kiṃ \+ aṃ (“kiṃ” se sustituye por “ka” (§229); ‘a’ se elide (§83)).  
   * **Kathaṃ** \= kiṃ \+ thaṃ (“kiṃ” se sustituye por “ka” (§229)).
 
-El tomar “ca” es para el arrastre.[^55]
+El tomar “ca” es para el arrastre.[^56]
 
 ---
 
@@ -5142,7 +5142,7 @@ Ejemplos:
 2. **Kuto** \= kiṃ \+ to (“kiṃ” se sustituye por “ku” (§230)).  
 3. **Kuttha** \= kiṃ \+ tha (“kiṃ” se sustituye por “ku” (§230); ‘t’ se duplica (§28)).
 
-El tomar “ca” es para el arrastre.[^56]
+El tomar “ca” es para el arrastre.[^57]
 
 ---
 
@@ -5189,7 +5189,7 @@ Ejemplos:
 
 ---
 
-**233\. 264\. E to-thesu ca.**[^57] \[E \+ to-thesu \+ ca, 3\]
+**233\. 264\. E to-thesu ca.**[^58] \[E \+ to-thesu \+ ca, 3\]
 
 Sabbassa **eta**saddassa **e**kāro hoti vā **to tha** icc etesu. 
 
@@ -5216,7 +5216,7 @@ Ejemplos:
 
 **Ima**saddassa sabbass’ eva **i**kāro hoti **thaṃ dāni ha to dha** icc etesu. 
 
-Itthaṃ, idāni, iha, ito, idha.[^58]
+Itthaṃ, idāni, iha, ito, idha.[^59]
 
 ---
 
@@ -5308,13 +5308,13 @@ Ejemplos:
 
 **Nadā**dito vā a**nadā**dito vā itthiyaṃ vattamānāya **ī-**paccayo hoti. 
 
-Nadī, mahī, kumārī, taruṇī, sakhī, itthī.[^59]
+Nadī, mahī, kumārī, taruṇī, sakhī, itthī.[^60]
 
 ---
 
 Opcionalmente, tras “nada”, etc., \[hay\] ‘ī’.
 
-Opcionalmente, en el femenino, tras “nada”, etc., y tras las palabras que no son “nadādi”,[^60] hay el sufijo ‘ī’.
+Opcionalmente, en el femenino, tras “nada”, etc., y tras las palabras que no son “nadādi”,[^61] hay el sufijo ‘ī’.
 
 ---
 
@@ -5331,7 +5331,7 @@ Ejemplos:
 
 **239\. 190\. Ṇava-ṇika-ṇeyya-ṇa-ntūhi (468).** \[Ṇava-ṇika-ṇeyya-ṇa-ntūhi, 1\]
 
-**Ṇava ṇika ṇeyya ṇa ntu** icc etehi[^61] itthiyaṃ vattamānehi **ī-**paccayo hoti. 
+**Ṇava ṇika ṇeyya ṇa ntu** icc etehi[^62] itthiyaṃ vattamānehi **ī-**paccayo hoti. 
 
 Māṇavī, paṇḍavī, nāvikī, venateyyī, kunteyyī, gotamī, guṇavatī, sāmāvatī.
 
@@ -5384,7 +5384,7 @@ Ejemplos:
 
 **241\. 191\. Ntussa tam īkāre** (471). \[Ntussa \+ taṃ \+ īkāre, 3\]
 
-Sabbass’ eva **ntu**paccayassa **ta**kāro[^62] hoti vā **ī**kāre pare. 
+Sabbass’ eva **ntu**paccayassa **ta**kāro[^63] hoti vā **ī**kāre pare. 
 
 Guṇavatī, guṇavantī; kulavatī, kulavantī; satimatī, satimantī; mahatī, mahantī; gottamatī, gottamantī.
 
@@ -5413,9 +5413,9 @@ Ejemplos:
 
 **242\. 192\. Bhavato bhoto** (472). \[Bhavato \+ bhoto, 2\]
 
-Sabbass’ eva **bhavanta**saddassa **bhotā**deso hoti **ī**kāre itthigate[^63] pare. 
+Sabbass’ eva **bhavanta**saddassa **bhotā**deso hoti **ī**kāre itthigate[^64] pare. 
 
-Bhoti ayye (Vin. ii, 280), bhoti kaññe, bhoti Kharādiye (Khu. v, 4).
+Bhoti ayye, bhoti kaññe, bhoti Kharādiye (Khu. v, 4).
 
 ---
 
@@ -5438,7 +5438,7 @@ Sabbass’ eva **bhavanta**saddassa **bho-**ādeso hoti **ge** pare.
 
 Bho purisa, bho aggi, bho rāja, bho sattha, bho daṇḍi, bho sayambhu. 
 
-**Ge** ti kimatthaṃ? Bhavatā, bhavaṃ.[^64] 
+**Ge** ti kimatthaṃ? Bhavatā, bhavaṃ.[^65] 
 
 **Tu**ggahaṇena aññasmim pi vacane sabbassa **bhavanta**saddassa **bhonta bhante bhonto** **bhadde bhotā bhoto** icc ete ādesā honti. Bhonta, bhante, bhonto, bhadde, bhotā, bhoto.
 
@@ -5571,7 +5571,7 @@ Ejemplos:
 9. **Tadā** \= ta \+ dā.  
 10. **Kadā** \= kiṃ \+ dā (“kiṃ” se sustituye por “ka” (“ca” en §227)).  
 11. **Idha** \= ima \+ dha (“ima” se sustituye por ‘i’ (§234)).  
-12. **Idāni** \= ima \+ dāni (“ima” se sustituye por ‘i’ (§234)).[^65]
+12. **Idāni** \= ima \+ dāni (“ima” se sustituye por ‘i’ (§234)).[^66]
 
 ---
 
@@ -5772,7 +5772,7 @@ Ejemplos:
 
 En el tiempo.
 
-Se debe entender que “kāle” tiene valor de aforismo regulativo.[^66]
+Se debe entender que “kāle” tiene valor de aforismo regulativo.[^67]
 
 ---
 
@@ -5881,7 +5881,7 @@ Bāhussaccaṃ (Khu. i, 4); paṇḍiccaṃ (Abhi. iii, 128); vepullaṃ (Abhi. 
 
 Y cuando sigue ‘ya’, ‘a’ y ‘ā’ se eliden.
 
-Cuando sigue el sufijo ‘ya’, las letras ‘a’ y ‘ā’ se eliden.[^67]
+Cuando sigue el sufijo ‘ya’, las letras ‘a’ y ‘ā’ se eliden.[^68]
 
 ---
 
@@ -5895,7 +5895,7 @@ Jeyyo, jeṭṭho (D. ii, 13).
 
 Cuando siguen ‘iya’ e ‘iṭṭha’, \[hay\] ‘jo’ de “vuḍḍha”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “vuḍḍha” se sustituye por “jo”.[^68]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “vuḍḍha” se sustituye por “jo”.[^69]
 
 ---
 
@@ -5909,7 +5909,7 @@ Seyyo (A. i, 130), seṭṭho (D. ii, 13), jeyyo, jeṭṭho (D. ii, 13).
 
 Y \[hay\] ‘sa’ de “pasattha”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “pasattha” se sustituye por “sa”, y \[hay\] también la sustitución “ja”.[^69]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “pasattha” se sustituye por “sa”, y \[hay\] también la sustitución “ja”.[^70]
 
 ---
 
@@ -5923,7 +5923,7 @@ Nediyo, nediṭṭho.
 
 “Neda” de “antika”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “antika” se sustituye por “neda”.[^70]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “antika” se sustituye por “neda”.[^71]
 
 ---
 
@@ -5937,7 +5937,7 @@ Sādhiyo, sādhiṭṭho.
 
 “Sādha” de “bāḷha”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “bāḷha” se sustituye por “sādha”.[^71]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “bāḷha” se sustituye por “sādha”.[^72]
 
 ---
 
@@ -5951,7 +5951,7 @@ Kaṇiyo, kaṇiṭṭho.
 
 “Kaṇ” de “appa”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “appa” se sustituye por “kaṇ”.[^72]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “appa” se sustituye por “kaṇ”.[^73]
 
 ---
 
@@ -5967,7 +5967,7 @@ Caggahaṇam anukaḍḍhanatthaṃ.
 
 Y de “yuva”.
 
-Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “yuva” se sustituye por “kaṇ”.[^73]
+Cuando siguen los sufijos ‘iya’ e ‘iṭṭha’, toda la palabra “yuva” se sustituye por “kaṇ”.[^74]
 
 El tomar “ca” es para el arrastre de la palabra “kaṇ”.
 
@@ -5994,7 +5994,7 @@ Ejemplos:
 3. **Satiyo** \= satimantu \+ iya \+ si (“mantu” se elide (§268); ‘i’ se elide (§83); ‘si’ se sustituye por ‘o’ (§104)).  
 4. **Satiṭṭho** \= satimantu \+ iṭṭha \+ si (“mantu” se elide (§268); ‘i’ se elide (§83); ‘si’ se sustituye por ‘o’ (§104)).  
 5. **Medhiyo** \= medhāvī \+ iya \+ si (“vī” se elide (§268); ‘ā’ se elide (§83); ‘si’ se sustituye por ‘o’ (§104)).  
-6. **Medhiṭṭho** \= medhāvī \+ iṭṭha \+ si (“vī” se elide (§268); ‘ā’ se elide (§83); ‘si’ se sustituye por ‘o’ (§104)).[^74]
+6. **Medhiṭṭho** \= medhāvī \+ iṭṭha \+ si (“vī” se elide (§268); ‘ā’ se elide (§83); ‘si’ se sustituye por ‘o’ (§104)).[^75]
 
 ---
 
@@ -6029,9 +6029,9 @@ Ejemplos:
 
 ¿Cuál es la finalidad de decir “las letras ‘t’, ‘l’, ‘ṇ’ y ‘d’”? \[Este sutta no se aplica cuando no hay estas letras, como en:\] Ālasyaṃ, ārogyaṃ.
 
-¿Cuál es la finalidad de decir “consonantes”?[^75] \[Este sutta no se aplica cuando no hay consonantes, como en:\] Maccunā.
+¿Cuál es la finalidad de decir “consonantes”?[^76] \[Este sutta no se aplica cuando no hay consonantes, como en:\] Maccunā.
 
-¿Cuál es la finalidad de tomar ‘kāra’? Para dar a conocer la sustitución de la letra ‘ya’ por la letra ‘ma’, como en: Opammaṃ.[^76]
+¿Cuál es la finalidad de tomar ‘kāra’? Para dar a conocer la sustitución de la letra ‘ya’ por la letra ‘ma’, como en: Opammaṃ.[^77]
 
 ---
 
@@ -6085,7 +6085,7 @@ Ejemplos:
 
 [^5]:  La partícula “ca” en el sutta indica que los verbos (ākhyāta) también deben formarse en conformidad con la palabra del Victorioso. La diferencia entre este sutta y el §53 es que por el §53 la base debe establecerse en conformidad con la palabra del Victorioso, mientras que por este sutta la forma completa debe establecerse en conformidad con la palabra del Victorioso. Ejemplo: según el §53, la base de la palabra “puriso” (nominativo singular) debe establecerse como “purisa” y no como “puruṣa” (como en sánscrito); cuando la palabra se forma, debe ser “puriso” y no “puruṣaḥ”.
 
-[^6]:  Tanto “bhoti” como “ayye”, etc., son ejemplos. Al formar estas palabras, se emplea la inflexión ‘si’; luego, por este sutta, ‘si’ recibe el nombre de ‘ga’, y a continuación se aplican los demás suttas para completar la palabra.
+[^6]:  Tanto “bhoti” como “ayye”, etc., son ejemplos. Al formar estas palabras, se emplea la inflexión ‘si’; luego, por este sutta, ‘si’ recibe el nombre de ‘ga’, y a continuación se aplican los demás suttas para completar la palabra. “Bhoti ayye” no se ha localizado en la edición del Sexto Concilio; la edición base remite a Vin. ii, 280, donde está “ayye” solo: “kyāhaṃ ayye…”.
 
 [^7]:  Existen dos inflexiones ‘si’: (1) ‘si’ del nominativo singular (paṭhamā) y (2) ‘si’ del vocativo singular (ālapana), a la cual este sutta da el nombre de ‘ga’. El propósito de este nombre es permitir la aplicación de los procedimientos morfológicos prescritos por los suttas pertinentes, y distinguir con precisión entre ambas inflexiones ‘si’. Esta explicación fue tomada del libro del Venerable A. Thitzana. 
 
@@ -6095,121 +6095,121 @@ Ejemplos:
 
 [^10]:  ‘Saṃ’ y ‘sā’ son sustituciones de las inflexiones ‘smiṃ y ‘sa’ respectivamente, después de pronombres nombrados ‘gha’ y ‘pa’ (véase §179). Este sutta prescribe la inserción adicional de ‘s’ antes de dichas sustituciones.
 
-[^11]:  Nota: i ī → iya; u ū → uva
+[^11]:  Nota: *Matyā*, de *mati*, no se ha localizado en el Tipiṭaka. La edición base remite a Khu. vi, 39, donde *matyā* es «por parte de madre», de *mātu*. Con el sentido de *mati* se halla *matiyā*: Khu. v, 11.
 
-[^12]:  “Ca” indica aquí *sampiṇḍana* (fusión), ya que tanto este sutta como el §70 tienen una función similar: en el §70, ‘jha’ y ‘la’ se sustituyen por ‘iya’ y ‘uva’; en este sutta, por ‘ya’ y ‘va’. El “ca” fusiona ambas operaciones como un conjunto. Ref. Ven. A. Thitzana.
+[^12]:  Nota: i ī → iya; u ū → uva
 
-[^13]:  Primera inflexión plural, segunda inflexión plural y vocativo plural.
+[^13]:  “Ca” indica aquí *sampiṇḍana* (fusión), ya que tanto este sutta como el §70 tienen una función similar: en el §70, ‘jha’ y ‘la’ se sustituyen por ‘iya’ y ‘uva’; en este sutta, por ‘ya’ y ‘va’. El “ca” fusiona ambas operaciones como un conjunto. Ref. Ven. A. Thitzana.
 
-[^14]:  ‘Ava’ es uno de los veinte prefijos (*upasagga*). El término “viparīta”–cambio, reversión; transformación– es el nombre dado a la letra ‘o’ que es la transformación del prefijo ‘ava’ y a la letra ‘u’ que es la transformación de la letra ‘o’. Ej., en “ava-gacchati”, va abajo, el prefijo ‘ava’ convierte en ‘o’ (*o-gacchati*) y después ésta se convierte en ‘u’ (*u-gacchati*); (Kac. §79, Rū. §45-46, Sad. iii §25-26).
+[^14]:  Primera inflexión plural, segunda inflexión plural y vocativo plural.
 
-[^15]:  Nota: ambos cambios, ‘ava’ → ‘o’ y ‘o’ → ‘u’, se denominan *viparīta* (transformación).
+[^15]:  ‘Ava’ es uno de los veinte prefijos (*upasagga*). El término “viparīta”–cambio, reversión; transformación– es el nombre dado a la letra ‘o’ que es la transformación del prefijo ‘ava’ y a la letra ‘u’ que es la transformación de la letra ‘o’. Ej., en “ava-gacchati”, va abajo, el prefijo ‘ava’ convierte en ‘o’ (*o-gacchati*) y después ésta se convierte en ‘u’ (*u-gacchati*); (Kac. §79, Rū. §45-46, Sad. iii §25-26).
 
-[^16]:  Para impedir la aplicación de la regla opcional (*vibhāsa-nivattana*) aquí.
+[^16]:  Nota: ambos cambios, ‘ava’ → ‘o’ y ‘o’ → ‘u’, se denominan *viparīta* (transformación).
 
-[^17]:  “Permanece natural” (*pakati*) significa que la vocal no cambia.
+[^17]:  Para impedir la aplicación de la regla opcional (*vibhāsa-nivattana*) aquí.
 
-[^18]:  Nota: “Permanece natural” (*pakati*) significa que la vocal no cambia.
+[^18]:  “Permanece natural” (*pakati*) significa que la vocal no cambia.
 
-[^19]:  Nota: Aquí ‘a’ inicial de “amataṃ” no es la inflexión ‘aṃ’, no es una sustitución ni un sufijo; por lo tanto, esta regla no opera.
+[^19]:  Nota: “Permanece natural” (*pakati*) significa que la vocal no cambia.
 
-[^20]:  El procedimiento de combinación eufónica implica sustituir ‘i’ por ‘e’y duplicación de ‘y’.
+[^20]:  Nota: Aquí ‘a’ inicial de “amataṃ” no es la inflexión ‘aṃ’, no es una sustitución ni un sufijo; por lo tanto, esta regla no opera.
 
-[^21]:  Estos ejemplos no corresponden a la primera inflexión ‘si’ sino al ‘si’ del vocativo.
+[^21]:  El procedimiento de combinación eufónica implica sustituir ‘i’ por ‘e’y duplicación de ‘y’.
 
-[^22]:  Aquí la voz es “ubhaya”.
+[^22]:  Estos ejemplos no corresponden a la primera inflexión ‘si’ sino al ‘si’ del vocativo.
 
-[^23]:  Nota: En el sutta se dice “pañcādīnam attaṃ” y no “pañcādīnam a”. “Attaṃ” \= estado de ‘a’; así “attaṃ” se denomina *bhāvaniddesa* (expresión que indica estado). La expresión que indica estado tiene el propósito de insertar ‘ssa’ y convertir ‘u’ en ‘a’.
+[^23]:  Aquí la voz es “ubhaya”.
 
-[^24]:  “Akatarasso”, lit., que no ha sido hecha corta, significa que naturalmente es corta. Este sutta aplica para la primera inflexión plural (‘yo’), para el vocativo plural (‘yo’) y para la segunda inflexión plural (‘yo’).
+[^24]:  Nota: En el sutta se dice “pañcādīnam attaṃ” y no “pañcādīnam a”. “Attaṃ” \= estado de ‘a’; así “attaṃ” se denomina *bhāvaniddesa* (expresión que indica estado). La expresión que indica estado tiene el propósito de insertar ‘ssa’ y convertir ‘u’ en ‘a’.
 
-[^25]:  Nota: “asmā” y “asmiṃ” también pueden formarse a partir de “ima”. En ese caso se aplica el §177.
+[^25]:  “Akatarasso”, lit., que no ha sido hecha corta, significa que naturalmente es corta. Este sutta aplica para la primera inflexión plural (‘yo’), para el vocativo plural (‘yo’) y para la segunda inflexión plural (‘yo’).
 
-[^26]:  Aquí “ca” trae el procedimiento de convertir ‘a’ en ‘e’ del sutta anterior.
+[^26]:  Nota: “asmā” y “asmiṃ” también pueden formarse a partir de “ima”. En ese caso se aplica el §177.
 
-[^27]:  Para el beneficio. 
+[^27]:  Aquí “ca” trae el procedimiento de convertir ‘a’ en ‘e’ del sutta anterior.
 
-[^28]:  Para el bienestar.
+[^28]:  Para el beneficio. 
 
-[^29]:  Para la felicidad.
+[^29]:  Para el bienestar.
 
-[^30]:  Smā smiṃ sa ekavacana icc etesaṃ (K).
+[^30]:  Para la felicidad.
 
-[^31]:  Este sutta se arrastra y tiene influencia sobre los tres suttas siguientes: §132-§133-§134.
+[^31]:  Smā smiṃ sa ekavacana icc etesaṃ (K).
 
-[^32]:  Este sutta sirve para impedir la operación del §107.
+[^32]:  Este sutta se arrastra y tiene influencia sobre los tres suttas siguientes: §132-§133-§134.
 
-[^33]:  Para traer la voz “aṃmhi” del sutta anterior.
+[^33]:  Este sutta sirve para impedir la operación del §107.
 
-[^34]:  “Vo” y “no” no pueden ir al comienzo de una oración.
+[^34]:  Para traer la voz “aṃmhi” del sutta anterior.
 
-[^35]:  Esto significa que, a diferencia de los suttas anteriores, en este sutta solamente se sustituye la vocal final de “puma”.
+[^35]:  “Vo” y “no” no pueden ir al comienzo de una oración.
 
-[^36]:  Ésta es la forma normal.
+[^36]:  Esto significa que, a diferencia de los suttas anteriores, en este sutta solamente se sustituye la vocal final de “puma”.
 
-[^37]:  Es para el arrastre de ‘ā’. ‘u’ es la sustitución primaria de este sutta; ‘ā’ es arrastrada del sutta anterior.
+[^37]:  Ésta es la forma normal.
 
-[^38]:  *Taddhita-Kappa*.
+[^38]:  Es para el arrastre de ‘ā’. ‘u’ es la sustitución primaria de este sutta; ‘ā’ es arrastrada del sutta anterior.
 
-[^39]:  Esto no debería estar aquí. El Nyāsa tampoco lo comenta.
+[^39]:  *Taddhita-Kappa*.
 
-[^40]:  Dh. verso 151\.
+[^40]:  Esto no debería estar aquí. El Nyāsa tampoco lo comenta.
 
-[^41]:  “Ca” es para la sustitución por ‘sa’ y no ‘b’.
+[^41]:  Dh. verso 151\.
 
-[^42]:  Sakhāto (Sī).
+[^42]:  “Ca” es para la sustitución por ‘sa’ y no ‘b’.
 
-[^43]:  Nota del traductor: En el ejemplo *he brahme*, *he* es una partícula vocativa asociada con *brahme*. Es esa función la que invoca la aplicación de ‘ga’, pues §57 (Ālapane si gasañño) se lo asigna a ‘si’ únicamente en el vocativo.
+[^43]:  Sakhāto (Sī).
 
-[^44]:  Con respecto a esto se encuentra en el manuscrito cingalés la lectura “uttam iti bhāvaniddeso katthaci abhāvaṃ dasseti, brahmassa” (‘uttaṃ’ es una expresión que indica estado \[y\] muestra que en algunos casos \[la operación\] no se produce \[como en\] brahmassa).
+[^44]:  Nota del traductor: En el ejemplo *he brahme*, *he* es una partícula vocativa asociada con *brahme*. Es esa función la que invoca la aplicación de ‘ga’, pues §57 (Ālapane si gasañño) se lo asigna a ‘si’ únicamente en el vocativo.
 
-[^45]:  Con respecto a esto se encuentra en el manuscrito cingalés la lectura “ārattaggahaṇena katthaci aniyamaṃ dasseti, satthussa, pitussa, mātussa, bhātussā” (al tomar ‘āratta’ se muestra que en algunos casos \[la aplicación\] no es fija \[como en\] satthussa, pitussa, mātussa, bhātussā).
+[^45]:  Con respecto a esto se encuentra en el manuscrito cingalés la lectura “uttam iti bhāvaniddeso katthaci abhāvaṃ dasseti, brahmassa” (‘uttaṃ’ es una expresión que indica estado \[y\] muestra que en algunos casos \[la operación\] no se produce \[como en\] brahmassa).
 
-[^46]:  Hay un solo ejemplo de “sakkamandhātu” con ‘sa’.
+[^46]:  Con respecto a esto se encuentra en el manuscrito cingalés la lectura “ārattaggahaṇena katthaci aniyamaṃ dasseti, satthussa, pitussa, mātussa, bhātussā” (al tomar ‘āratta’ se muestra que en algunos casos \[la aplicación\] no es fija \[como en\] satthussa, pitussa, mātussa, bhātussā).
 
-[^47]:  Ubho purisā, najjo (Sī).
+[^47]:  Hay un solo ejemplo de “sakkamandhātu” con ‘sa’.
 
-[^48]:  Attanā (Sī).
+[^48]:  Ubho purisā, najjo (Sī).
 
-[^49]:  Sakārādeso (K).
+[^49]:  Attanā (Sī).
 
-[^50]:  Caggahaṇaṃ kvaci nivattanatthaṃ (Rū.), caggahaṇaṃ tadanukaḍḍhanatthaṃ (Nyā.) (El tomar “ca” es para excluir “kvaci” (Rū.); el tomar “ca” es para el arrastre de eso (Nyā.)).
+[^50]:  Sakārādeso (K).
 
-[^51]:  Los que están mostrados por los suttas “Si ’ṃ” (§219), “S’ o” (§104), “Sy ā ca” (§189), “Sakhato gass’ e vā” (§113) y “Ghat’ e ca” (§114) se llaman aquí “sesa” \[restantes\].
+[^51]:  Caggahaṇaṃ kvaci nivattanatthaṃ (Rū.), caggahaṇaṃ tadanukaḍḍhanatthaṃ (Nyā.) (El tomar “ca” es para excluir “kvaci” (Rū.); el tomar “ca” es para el arrastre de eso (Nyā.)).
 
-[^52]:  Nota: Esta regla se debe emplear tras los veinte prefijos, ‘pa’, etc., y las partículas, ‘yathā’, etc.
+[^52]:  Los que están mostrados por los suttas “Si ’ṃ” (§219), “S’ o” (§104), “Sy ā ca” (§189), “Sakhato gass’ e vā” (§113) y “Ghat’ e ca” (§114) se llaman aquí “sesa” \[restantes\].
 
-[^53]:  Parapadesu pi.
+[^53]:  Nota: Esta regla se debe emplear tras los veinte prefijos, ‘pa’, etc., y las partículas, ‘yathā’, etc.
 
-[^54]:  Bodhesi tvaṃ (Sī).
+[^54]:  Parapadesu pi.
 
-[^55]:  Es para el arrastre de “ka”.
+[^55]:  Bodhesi tvaṃ (Sī).
 
-[^56]:  Es para el arrastre de “kissa” y “ku”.
+[^56]:  Es para el arrastre de “ka”.
 
-[^57]:  Etothesu vā (Sī).
+[^57]:  Es para el arrastre de “kissa” y “ku”.
 
-[^58]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇ’ ānukaḍḍhanatthan” ti vuttaṃ. (Con respecto a esto, en el libro cingalés aparece la lectura “el tomar la palabra ‘ca’ es para restringir”. Pero en la ṭīkā del Padarūpasiddhi se dice “el tomar ‘ca’ es para el arrastre del tomar ‘sabba’”.)
+[^58]:  Etothesu vā (Sī).
 
-[^59]:  Ito paraṃ “hatthī” ti udāharaṇaṃ katthaci dissati, taṃ na yuttaṃ itthiyaṃ “hatthinī” ti padass’ eva diṭṭhattā. (Con respecto a esto, en algunos lugares aparece el ejemplo “hatthī”; no es apropiado, porque en el femenino sólo se encuentra la palabra “hatthinī”.)
+[^59]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇ’ ānukaḍḍhanatthan” ti vuttaṃ. (Con respecto a esto, en el libro cingalés aparece la lectura “el tomar la palabra ‘ca’ es para restringir”. Pero en la ṭīkā del Padarūpasiddhi se dice “el tomar ‘ca’ es para el arrastre del tomar ‘sabba’”.)
 
-[^60]:  “Nadādi” son las palabras terminadas en ‘a’, como “nada”; “anadādi” son las palabras terminadas en ‘u’ y ‘o’ que no pertenecen a “nadādi”.
+[^60]:  Ito paraṃ “hatthī” ti udāharaṇaṃ katthaci dissati, taṃ na yuttaṃ itthiyaṃ “hatthinī” ti padass’ eva diṭṭhattā. (Con respecto a esto, en algunos lugares aparece el ejemplo “hatthī”; no es apropiado, porque en el femenino sólo se encuentra la palabra “hatthinī”.)
 
-[^61]:  Ṇavaṇikaṇeyyaṇantupaccayantehi (Rū).
+[^61]:  “Nadādi” son las palabras terminadas en ‘a’, como “nada”; “anadādi” son las palabras terminadas en ‘u’ y ‘o’ que no pertenecen a “nadādi”.
 
-[^62]:  To ādeso (K).
+[^62]:  Ṇavaṇikaṇeyyaṇantupaccayantehi (Rū).
 
-[^63]:  Itthiyaṃ kate (Sī).
+[^63]:  To ādeso (K).
 
-[^64]:  Bhavato (Sī).
+[^64]:  Itthiyaṃ kate (Sī).
 
-[^65]:  Nota: Conforme a este sutta, estos sufijos se deben considerar inflexiones.
+[^65]:  Bhavato (Sī).
 
-[^66]:  Este adhikāra sutta tiene influencia desde §257 hasta §259.
+[^66]:  Nota: Conforme a este sutta, estos sufijos se deben considerar inflexiones.
 
-[^67]:  Nota: Los ejemplos aquí son del sufijo taddhita ‘ṇya’. Véase §269.
+[^67]:  Este adhikāra sutta tiene influencia desde §257 hasta §259.
 
-[^68]:  Nota: Los ejemplos aquí son de los sufijos taddhita ‘iya’ e ‘iṭṭha’.
+[^68]:  Nota: Los ejemplos aquí son del sufijo taddhita ‘ṇya’. Véase §269.
 
 [^69]:  Nota: Los ejemplos aquí son de los sufijos taddhita ‘iya’ e ‘iṭṭha’.
 
@@ -6223,6 +6223,8 @@ Ejemplos:
 
 [^74]:  Nota: Los ejemplos aquí son de los sufijos taddhita ‘iya’ e ‘iṭṭha’.
 
-[^75]:  Hay aquí dos explicaciones, una del Nyāsa y otra del Rūpasiddhi. El Nyāsa dice que tras “musa pāṇacāge” hay el sufijo ‘tyu’. Por §638 se eliden la final de la raíz, ‘sa’, y ‘u’ de ‘mu’.
+[^75]:  Nota: Los ejemplos aquí son de los sufijos taddhita ‘iya’ e ‘iṭṭha’.
 
-[^76]:  Nota del traductor (Ven. A. Thitzana): Estas formas son nombres abstractos formados con el sufijo taddhita ṇya, «el estado de ser X», y su derivación completa se reparte entre este capítulo y el de taddhita. Tómese paṇḍiccaṃ como modelo. (1) A la base se le añade ṇya (sutta 360 de Thitzana): paṇḍita \+ ṇya. (2) ‘ṇ’ del sufijo se elide (su sutta 396): paṇḍita \+ ya. (3) La vocal final de la base se elide ante ‘ya’ (§261): paṇḍit \+ ya. (4) La consonante, junto con ‘y’, se convierte en la que corresponde según este sutta —‘t’ en ‘c’, ‘l’ en ‘l’, ‘ṇ’ en ‘ñ’, ‘d’ en ‘j’—: paṇḍic°. (5) La consonante resultante se duplica (§28): paṇḍicca. (6) La vocal de la base recibe vuddhi (su sutta 400): ‘u’ deviene ‘o’ en kosallaṃ y sohajjaṃ; ‘i’ deviene ‘e’ en vepullaṃ y nepuññaṃ; ‘a’ se alarga en kāruññaṃ y sāmaññaṃ (en bāhussaccaṃ, en cambio, ‘u’ de “suta” deviene ‘a’; Nandisena cita §404). (7) Por último, al ser neutros, ‘si’ se sustituye por ‘aṃ’ (§219) y ‘a’ final se elide (§83): paṇḍiccaṃ. Las bases de los ocho ejemplos: bāhussuta → bāhussaccaṃ; paṇḍita → paṇḍiccaṃ; vipula → vepullaṃ; karuṇā → kāruññaṃ; kusala → kosallaṃ; nipuṇa → nepuññaṃ; samaṇa —o samāna— → sāmaññaṃ; suhada → sohajjaṃ. En opammaṃ (upamā \+ ṇya) ‘y’ se sustituye por ‘m’, conforme al cuarto kimatthaṃ de este sutta, con ‘u’ devenida ‘o’.
+[^76]:  Hay aquí dos explicaciones, una del Nyāsa y otra del Rūpasiddhi. El Nyāsa dice que tras “musa pāṇacāge” hay el sufijo ‘tyu’. Por §638 se eliden la final de la raíz, ‘sa’, y ‘u’ de ‘mu’.
+
+[^77]:  Nota del traductor (Ven. A. Thitzana): Estas formas son nombres abstractos formados con el sufijo taddhita ṇya, «el estado de ser X», y su derivación completa se reparte entre este capítulo y el de taddhita. Tómese paṇḍiccaṃ como modelo. (1) A la base se le añade ṇya (sutta 360 de Thitzana): paṇḍita \+ ṇya. (2) ‘ṇ’ del sufijo se elide (su sutta 396): paṇḍita \+ ya. (3) La vocal final de la base se elide ante ‘ya’ (§261): paṇḍit \+ ya. (4) La consonante, junto con ‘y’, se convierte en la que corresponde según este sutta —‘t’ en ‘c’, ‘l’ en ‘l’, ‘ṇ’ en ‘ñ’, ‘d’ en ‘j’—: paṇḍic°. (5) La consonante resultante se duplica (§28): paṇḍicca. (6) La vocal de la base recibe vuddhi (su sutta 400): ‘u’ deviene ‘o’ en kosallaṃ y sohajjaṃ; ‘i’ deviene ‘e’ en vepullaṃ y nepuññaṃ; ‘a’ se alarga en kāruññaṃ y sāmaññaṃ (en bāhussaccaṃ, en cambio, ‘u’ de “suta” deviene ‘a’; Nandisena cita §404). (7) Por último, al ser neutros, ‘si’ se sustituye por ‘aṃ’ (§219) y ‘a’ final se elide (§83): paṇḍiccaṃ. Las bases de los ocho ejemplos: bāhussuta → bāhussaccaṃ; paṇḍita → paṇḍiccaṃ; vipula → vepullaṃ; karuṇā → kāruññaṃ; kusala → kosallaṃ; nipuṇa → nepuññaṃ; samaṇa —o samāna— → sāmaññaṃ; suhada → sohajjaṃ. En opammaṃ (upamā \+ ṇya) ‘y’ se sustituye por ‘m’, conforme al cuarto kimatthaṃ de este sutta, con ‘u’ devenida ‘o’.
