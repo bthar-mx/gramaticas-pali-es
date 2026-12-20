@@ -2076,9 +2076,9 @@ Vulhati, vuyhati (Khu. vii, 3).
 
 ---
 
-There is reversal of ‘ha’ and optionally \[there is\] ‘la’.
+There is transposition of ‘ha’ and optionally \[there is\] ‘la’.
 
-When the suffix ‘ya’ follows, there is reversal of the letter ‘h’, and optionally there is ‘la’ of the suffix ‘ya’.
+When the suffix ‘ya’ follows, there is transposition of the letter ‘h’, and optionally there is ‘la’ of the suffix ‘ya’.
 
 ---
 

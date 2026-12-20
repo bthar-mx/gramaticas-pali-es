@@ -226,7 +226,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *lopa* | elisión | Del juego de §404; «elision» en N-EN. | Taddhita, IEBH 2026-09-13 — Kacc. §391, §404 |
 | *āgama* | inserción | Del juego de §404; «insertion» en N-EN; coherente con ikārāgama, sāgama, etc. | Taddhita, IEBH 2026-09-13 — Kacc. §391, §404 |
 | *vikāra* | cambio | Del juego de §404; «change» en N-EN. | Taddhita, IEBH 2026-09-13 — Kacc. §391, §404 |
-| *viparīta* | inversión | Del juego de §404; «reversing» en N-EN. La inversión es fonética (uggate sūriye), no semántica. | Taddhita, IEBH 2026-09-13 — Kacc. §391, §404 |
+| *viparīta* | transformación | Del juego de §404; «reversing» en N-EN. Es fonética (uggate sūriye), no semántica. Antes «inversión»; corregido por el IEBH el 2026-12-20. | Taddhita, IEBH 2026-12-20 — Kacc. §79, §391, §404, §517 |
 | *ādesa* | sustitución | Del juego de §404; «substitution» en N-EN; coherente con ādesa-sandhi. | Taddhita, IEBH 2026-09-13 — Kacc. §391, §404 |
 
 | *kattu / kattā* | caso del sujeto; agente | Nombre del kāraka. IEBH 2026-10-08: sin el caso entre paréntesis; un kāraka no equivale a un caso: el kattā va en la primera inflexión en la activa y en la tercera en la pasiva (§288 «Kattari ca»). «Sujeto» y «agente» valen los dos. En el capítulo 3 y en la clasificación (IEBH 2026-10-01) se usa el papel, sin «caso»: «agente (kattā)»; Nandisena dice «sujeto» (nota del traductor 42, reescrita como nota nuestra). | Kāraka, IEBH 2026-09-28 — Kacc. §281 · Rū. §294 |
@@ -275,7 +275,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *abbhāsa* | sin traducir; la sílaba anterior (reduplicada) | «La \[sílaba\] anterior de la raíz reduplicada recibe el nombre “abbhāsa”». | Ākhyāta, IEBH 2026-10-12 — Kacc. §459 · Kacc. §460–§467 |
 | *byañjananta* | consonante final \[de la raíz\] |  | Ākhyāta, IEBH 2026-10-12 — Kacc. §472 · Kacc. §473 |
 | *niccaṃ* | siempre | Extremo obligatorio de la escala kvaci / vā / navā / vibhāsā. | Ākhyāta, IEBH 2026-10-12 — Kacc. §481 |
-| *vipariyaya* | inversión | Sinónimo de *viparīta* (inversión). | Ākhyāta, IEBH 2026-10-12 — Kacc. §488 |
+| *vipariyaya* | transposición | Cambio del orden de las letras. *Viparīta* es «transformación». Antes «inversión»; cambiado por el IEBH el 2026-12-20, como en Saddanīti §154. | Ākhyāta, IEBH 2026-10-12 y 2026-12-20 — Kacc. §488 |
 | *yogavibhāga* | división del sutta | Cf. *suttavibhāga* (§20 del Sandhi). | Ākhyāta, IEBH 2026-10-12 — Kacc. §515 |
 | *anekasara* | que tiene varias vocales |  | Ākhyāta, IEBH 2026-10-12 — Kacc. §521 |
 | *sāsana* | la Dispensación | Verso final del capítulo. | Ākhyāta, IEBH 2026-10-12 — Kacc. §523 |
@@ -320,6 +320,64 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *viggaha* | resolución (de un compuesto) | Nandisena: «resolución (viggaha, vākya)»; para *kita* y *taddhita*, «definición etimológica» (Thitzana: *Etymological Definition*). | Compuestos, IEBH 2026-10-17 — Rū. §331; Mogg-p-ṭ. |
 | *vutti* | forma compuesta o derivada (frente a *vākya*, la frase) | En la teoría del compuesto. No confundir con la *vutti* (glosa en prosa) de un sutta. | Compuestos, IEBH 2026-10-17 — Rū. §351; Nir. |
 | *gamakatta* | capacidad de transmitir el significado | «sāpekkhatte sati pi gamakattā samāso». | Compuestos, IEBH 2026-10-17 — Kacc. §328 |
+| *vaṇṇa* | sin traducir; equivalencia «fonema» en la primera aparición | Nombre de los cuarenta y un sonidos en Saddanīti; *akkhara* sigue siendo «letra». En *avaṇṇa*, *ivaṇṇa*, *uvaṇṇa* se mantiene «letra(s)», como en Kaccāyana (§21, §244). | Saddanīti, IEBH 2026-12-19 — Sadd. §1 |
+| *payojana* | utilidad / beneficio | «*Vaṇṇa*saññāya kiṃ payojanaṃ»: «¿Cuál es la utilidad del nombre “vaṇṇa”?». Cf. *kvattho*. En Sadd. §278–§279, «finalidad» (aquello para lo que se hace algo); también «propósito», según el contexto (IEBH, 2026-12-20). | Saddanīti, IEBH 2026-12-19 — Sadd. §1 |
+| *sadda* (lo que llega a ser *vaṇṇa*) | sonido | En otros pasajes, «voz» o «palabra», según el contexto. | Saddanīti, IEBH 2026-12-19 — Sadd. §1 |
+| *kiccasiddhi* | realización de la operación | | Saddanīti, IEBH 2026-12-19 — Sadd. §1 |
+| *muddha* (lugar de articulación) | lo alto del paladar | Niruttidīpanī: «mukhabbhantaramuddhamhi». El Abhidhāna da «punta de la lengua». | Saddanīti, IEBH 2026-12-19 — Sadd., preámbulo del cap. XX |
+| *upādiṇṇaka* | producido por el kamma | Opuesto a *cittaja*, «originado por la mente». | Saddanīti, IEBH 2026-12-19 — Sadd., preámbulo del cap. XX |
+| *ñeyyapatha* | ámbito de lo cognoscible | Son cinco: *saṅkhāra*, *vikāra*, *lakkhaṇa*, *nibbāna*, *paññatti*. Nissaya de U Budh, p. 7: «ñeyya akyaung». | Saddanīti, IEBH 2026-12-19 — Sadd. §2 |
+| *paññatti* (entre los *ñeyyapatha*) | concepto | | Saddanīti, IEBH 2026-12-19 — Sadd. §2 |
+| *neruttika* | gramático | Sentido general. Nissaya de U Budh, p. 8: «maestro de gramática» (သဒ္ဒါဆရာ). | Saddanīti, IEBH 2026-12-19 — Sadd. §3 |
+| *mattā* | mora | *ekamattā*, una mora (cortas); *dvimattā*, dos (largas); *aḍḍhamattā*, media (consonantes). Así en el Glosario de Nandisena y en el Conspectus. *lahumattā* (Kacc. §4) sigue siendo «de medida leve». | Saddanīti, IEBH 2026-12-19 — Sadd. §4 |
+| *saṇṭhāna* | forma | Figura física, visible: las letras no la tienen. Alternativa: «figura». Nissaya de U Budh, Suttamālā, vol. 1, p. 9; AbhiA. iii, 80. | Saddanīti, IEBH 2026-12-19 — Sadd. §5 |
+| *saddhammaneruttika* | gramático del buen Dhamma | Nissaya de U Budh (Suttamālā, vol. 1, p. 10): «maestros de gramática que conocen el Dhamma de los buenos». Conspectus, p. 1132: los primeros gramáticos pāḷi. | Saddanīti, IEBH 2026-12-19 — Sadd. §6 |
+| *karaṇa* (articulación) | instrumento de articulación | Glosario de Nandisena, *karaṇa* 2 (Rū. §2). No es el *karaṇa* de los kāraka, «instrumento». En Sadd. §8A designa el lugar de articulación (*ṭhāna*). | Saddanīti, IEBH 2026-12-19 — Sadd. §8 |
+| *avivaṭa* | no completamente abierta (la boca) | Glosario de Nandisena. Al pronunciar el *niggahīta*. | Saddanīti, IEBH 2026-12-20 — Sadd. §8 |
+| *saññāvidhāna* | asignación de términos | Glosario de Nandisena. | Saddanīti, IEBH 2026-12-20 — Sadd. preámbulo del cap. XX |
+| *padaccheda* | separación de palabras | El Glosario de Nandisena da «contracción; elisión de una palabra», que en Sadd. §20 diría lo contrario; nissaya de U Budh, p. 15. | Saddanīti, IEBH 2026-12-20 — Sadd. §20 |
+| *jivhopagga* | la parte próxima a la punta de la lengua | Según el nissaya de U Budh, p. 17. El Glosario de Nandisena da «el arco de la lengua». | Saddanīti, IEBH 2026-12-20 — Sadd. §23 |
+| *phuṭṭha / aphuṭṭha* (Sadd. §16) | con contacto / sin contacto | En los demás tratados (Rū. §2, Nirutti. p. 3) *phuṭṭha* = las 25 consonantes de los grupos, «oclusivo» (Glosario de Nandisena). En Sadd. §16 las no aspiradas son *aphuṭṭha*, aunque oclusivas. | Saddanīti, IEBH 2026-12-20 — Sadd. §16 |
+| *vimutta* (pronunciación) | suelto | Opuesto de *niggahīta*. Conspectus: «en estado suelto». | Saddanīti, IEBH 2026-12-20 — Sadd. §21 |
+| *viparīta* (Sadd. §24–§26) | transformación | Una letra que pasa a ser otra; el cambio de orden es *vipariyāya*. Como en Kacc. §79, §391, §404 y §517. | Saddanīti, IEBH 2026-12-20 — Sadd. §24 |
+| *savaṇṇa* / *asavaṇṇa* | con letra similar / sin letra similar | Glosario de Nandisena. En pāḷi, con la glosa en la primera aparición. En Sadd., por el lugar de articulación. | Saddanīti, IEBH 2026-12-20 — Sadd. §8A |
+| *sarūpa* / *asarūpa* | similar / disímil | Glosario de Nandisena; Kacc. §13, «disímil». En Sadd., por el sonido (*suti*). | Saddanīti, IEBH 2026-12-20 — Sadd. §8A |
+| *suti* | sonido | Glosario de Nandisena: «sonoridad; sonido; evento acústico». En Sadd. §8A se explica como audición (*savaṇa*); con el pāḷi al lado, para distinguirlo de *sadda*. | Saddanīti, IEBH 2026-12-20 — Sadd. §8A |
+| *garu* (vocal o sílaba) | fuerte | Glosario de Nandisena. Literalmente, «pesada». No es el *garū* de los maestros. | Saddanīti, IEBH 2026-12-20 — Sadd. §9 |
+| *saṃyoga* / *saññoga* | consonante conjunta | Glosario de Nandisena. | Saddanīti, IEBH 2026-12-20 — Sadd. §10 |
+| *dvitta* / *dvebhāva* / *dvibhāva* (de una consonante, en Sadd.) | duplicación | Glosario de Nandisena, p. 15. «Reduplicación» se reserva para la raíz (Kacc. §458). | Saddanīti, IEBH 2026-12-20 — Sadd. §67 |
+| *sabhāga* / *visabhāga* (de letras) | homogénea / heterogénea | Según el nissaya de U Budh, pp. 74–75. *Sarūpa* es «similar». | Saddanīti, IEBH 2026-12-20 — Sadd. §124 |
+| *nīti* | método | Padamālā: «yuttāyuttivicāraṇā nītī ti vuttā», el examen de lo apropiado y lo inapropiado. «Tratado» es *pakaraṇa*. *Saddhammanīti*: «el método del buen Dhamma». El título *Saddanīti* no se traduce. | Saddanīti, IEBH 2026-12-20 — Sadd. §125 y preámbulo del cap. XX |
+| *dvisandhitisaṅkhepa* | dos junturas y tres partes | Tres palabras con dos junturas entre ellas: *paṇḍitā iti amhā* → *paṇḍitā ty amhā*. Conspectus, p. 1108: «combinación eufónica de segundo grado». | Saddanīti, IEBH 2026-12-20 — Sadd. §48 |
+| *ekatta* (de dos vocales) | unificación | *Ā* + *iti* → *eti*. La edición birmana lee *ettaṃ*, «el estado de ‘e’». | Saddanīti, IEBH 2026-12-20 — Sadd. §61 |
+| *vutti* (en *vuttirakkhaṇa*, Sadd.) | ritmo | La regulación de las sílabas fuertes y leves (*garulahuniyamo*); *chanda* es la regulación de las sílabas. Conspectus, p. 1108. No es la *vutti* que explica el aforismo. | Saddanīti, IEBH 2026-12-20 — Sadd. §157 |
+| *saṃkanti* (*akkharasaṃkanti*, *padasaṃkanti*) | encabalgamiento (de la letra, de la palabra) | De una línea de la estrofa a la siguiente. Conspectus. Aggavaṃsa dice que no existe en el Pāḷi. | Saddanīti, IEBH 2026-12-20 — Sadd. §149 |
+| *vipariyāya* (de letras) | transposición | Las letras cambian de lugar. *Viparīta* es «transformación». | Saddanīti, IEBH 2026-12-20 — Sadd. §154 |
+| *avibhattika* / *savibhattika* | sin inflexión nominal / con inflexión nominal | *Avibhattiko niddeso*: «indicación sin inflexión nominal». | Saddanīti, IEBH 2026-12-20 — Sadd. §163 |
+| *pariyāyena* / *nippariyāyena* | en sentido figurado / en sentido literal | Glosario de Nandisena: *pariyāya*, «lenguaje figurado». | Saddanīti, IEBH 2026-12-20 — Sadd. §163 |
+| *suddhassara* | vocal sola | Sin consonante que dependa de ella (nissaya de U Budh, p. 110). Glosario de Nandisena: «vocal libre; vocal separada». | Saddanīti, IEBH 2026-12-20 — Sadd. §189 |
+| *lokopacāra* | uso figurado del mundo | Así se dice que el Buddha «protege» el metro o el ritmo. | Saddanīti, IEBH 2026-12-20 — Sadd. §191 |
+| *chanda* (Sadd.) | metro | La regulación de las sílabas; *vutti*, «ritmo», la de las fuertes y las leves. Conspectus, p. 1108. | Saddanīti, IEBH 2026-12-20 — Sadd. §157 |
+| *vatta* (de la recitación) | modo de recitación | VinA. iv, 46. | Saddanīti, IEBH 2026-12-20 — Sadd. §159 |
+| *tassīla* | hábito | Sentido del sufijo *ū* en *kālaññū*, etc. | Saddanīti, IEBH 2026-12-20 — Sadd. §160 |
+| *upapada* (fuera del compuesto) | palabra precedente | En el compuesto, «miembro precedente» (Nāma, §79). | Saddanīti, IEBH 2026-12-20 — Sadd. §190 |
+| *adhippāya* | intención |  | Saddanīti, IEBH 2026-12-20 — Sadd. §191 |
+| *saṃhitāpada* | palabra unida | Unida por sandhi. | Saddanīti, IEBH 2026-12-20 — Sadd. §191 |
+| *visada* / *avisada* (de la palabra) | nítida / no nítida | Carácter de la palabra en su paradigma, que define el género. Conspectus, p. 1114: «paradigma nítido» / «paradigma confuso». | Saddanīti, IEBH 2026-12-20 — Sadd. §193 |
+| *nipphanna* (palabra, liṅga) | producida | Como en la traducción del Abhidhammattha-saṅgaha del IEBH. *Nipphannaliṅga*, «liṅga producido»: la forma final, ya con inflexión. Conspectus, pp. 1131 y 1135: «vocabulario ya hecho»; *nipphannapāṭipadika*, «derivable». | Saddanīti, IEBH 2026-12-20 — Sadd. §192 |
+| *līnaṅga* | parte oculta | La base, sin inflexión nominal; explica la palabra *liṅga* (Rū. §283). | Saddanīti, IEBH 2026-12-20 — Sadd. §202 |
+| *rūḷhisadda* | palabra fijada por el uso | Glosario de Nandisena, *rūḷhi*: «usanza; uso corriente; significado convencional, popular». | Saddanīti, IEBH 2026-12-20 — Sadd. §203 |
+| *anukaraṇasadda* | palabra imitativa | La que repite otra para nombrarla: *karotissa*, *patissa*. Conspectus, p. 1111: *anukaraṇanāma*, «imitativo». | Saddanīti, IEBH 2026-12-20 — Sadd. §203 |
+| *āmantaṇa* / *āmantana* | llamada | El sentido del vocativo; Kaccāyana dice *ālapana*, «vocativo». | Saddanīti, IEBH 2026-12-20 — Sadd. §204 |
+| *rahā* | la mala acción | Base *raha*; el sentido, según el nissaya de U Budh (p. 172). | Saddanīti, IEBH 2026-12-20 — Sadd. §390 |
+| *daḷhadhammā* | el de arco firme | Base *daḷhadhamma*. | Saddanīti, IEBH 2026-12-20 — Sadd. §390 |
+| *Vattahā* | Sakka | Nombre de Sakka; no se ha localizado en el canon. | Saddanīti, IEBH 2026-12-20 — Sadd. §397 |
+| *vyāsa* / *byāsa* | palabras sueltas | Lo contrario de *samāsa*, «compuesto». | Saddanīti, IEBH 2026-12-20 — Sadd. §448 |
+| *asaṃkhyāsadda* | palabra sin número | La invariable. | Saddanīti, IEBH 2026-12-20 — Sadd. §448 |
+| *āhacca bhāsite* | en lo dicho literalmente \[por el Buddha\] | El nissaya da tres análisis (p. 206). | Saddanīti, IEBH 2026-12-20 — Sadd. §507 |
+| *peyyāla* | abreviación | *Peyyālanaya*, «método de abreviación»; en inglés, «method of abbreviation» (IEBH, 2026-12-20). De tres clases: con *iti*, con *ādi* y con *sabba*. Otros sentidos posibles: «sistema de abreviación» (Smith, Conspectus); Aggavaṃsa lo glosa con *vitthāranaya*, «método extendido» (Smith p. 684,12), como la ṭīkā del Visuddhimagga (*peyyālamukhena* = *desitavitthāranayena*); «el método de *peyyāla*» (nissaya de U Budh, p. 210); «término usado para indicar que un pasaje ha sido omitido» (Nandisena, Glosario); en inglés, «abbreviation», «abridgement», «a recurring passage» (Cone, DOP, que cita Sadd. 684–685), «elided repetition» (DPD), «repetition, formula» (PED). | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
+| *vitthāranaya* | método extendido | *Naya*, «método». También «forma extendida», según el contexto. Glosa de *peyyālanaya*. | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
+| *paṭisandhipaññā* | sabiduría de reconexión | Como *paṭisandhiviññāṇa*, «conciencia de reconexión». | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
 
 ## En discusión
 

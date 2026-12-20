@@ -566,6 +566,7 @@ Built by line substitution over `tramo4-482-502.es.md`: every heading, Pāḷi b
 - §496 (div. 6): N's "Who are you Sir?" kept as "(who are you, Sir?)" — the Spanish keeps «señor»; the divergencia leaves *mārisa* ("friend", Thitzana) to the IEBH.
 - §499–§500 (div. 7): grouping by person kept as N and the Spanish: "(I give) … (\[he\] should give)". The Pāḷi order is "dajjāmi, dajjeyya; dadāmi, dadeyya"; Thitzana treats *dadāmi/dadeyya* as counter-examples of *vā*.
 - **§486 (div. 2) NOT applied — see (b).**
+- §488 (the IEBH, 2026-12-20): *vipariyaya* "transposition" in the gloss and the vutti (N "reversion"; earlier "reversal"), as in Saddanīti §24 and §154; Spanish «transposición» (earlier «inversión»).
 
 **Follows the Spanish (expansion or correction of N):**
 - §482 gloss: "\[there is\]" bracketed (Spanish «\[hay\]»).
