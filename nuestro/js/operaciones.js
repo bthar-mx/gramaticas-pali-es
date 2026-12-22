@@ -567,6 +567,141 @@ function _cadena38(a, b, F, segunda) {
 function op3812(a, b, F) { return _cadena38(a, b, F, 12); }
 function op3813(a, b, F) { return _cadena38(a, b, F, 13); }
 
+
+// ── Cadenas del propio capítulo que faltaban (2026-12-22) ───────────────
+// Cada una copia una secuencia firmada del Sandhi-kappa o del banco del
+// Venerable, y se restringe a la voz que esa secuencia nombra. Espejo exacto
+// de operaciones.py.
+
+function op41ca(a, b, F) {
+    // «Agyāgāraṃ: aggi āgāraṃ; aggy āgāraṃ (§21); agy āgāraṃ ("ca" en §41)».
+    // De tres consonantes juntas, una de las dos iguales se elide.
+    const s = sep10(a, b);
+    if (!s || !b || !VOCALES.includes(b[0]) || !"iī".includes(s[1])) return null;
+    const raiz = s[0], n = raiz.length;
+    if (n < 3 || raiz[n - 1] !== raiz[n - 2]) return null;
+    return cierre([`${a} ${b}`, `${raiz}y ${b} (§21)`,
+                   `${raiz.slice(0, -1)}y ${b} (por "ca" en §41)`],
+                  raiz.slice(0, -1) + "y" + b, F);
+}
+
+function op49anta(a, b, F) {
+    // «Manuññaṃ: mano aññaṃ; man o aññaṃ (§10); man u aññaṃ ("anta" en
+    // §49); man u ññaṃ (§13)».
+    if (a !== "mano" || !b || !VOCALES.includes(b[0]) || b.length < 2)
+        return null;
+    return cierre([`${a} ${b}`, `man o ${b} (§10)`,
+                   `man u ${b} (por "anta" en §49)`,
+                   `man u ${b.slice(1)} (§13)`], "manu" + b.slice(1), F);
+}
+
+function op1248(a, b, F) {
+    // «Paṭaggi: pati aggi; pat i aggi (§10); pat aggi (§12); paṭ aggi (§48)».
+    if (a !== "pati" || !b || !VOCALES.includes(b[0])) return null;
+    return cierre([`${a} ${b}`, `pat i ${b} (§10)`, `pat ${b} (§12)`,
+                   `paṭ ${b} (§48)`], "paṭ" + b, F);
+}
+
+function op3925(a, b, F) {
+    // «Sārāgo: saṃ rāgo; sa rāgo (§39); sā rāgo (§25)». Sólo «saṃ» ante «r».
+    if (a !== "saṃ" || !b || b[0] !== "r") return null;
+    return cierre([`${a} ${b}`, `sa ${b} (§39)`, `sā ${b} (§25)`],
+                  "sā" + b, F);
+}
+
+function op1228(a, b, F) {
+    // «Appekacce: api ekacce; ap i ekacce (§10); ap ekacce (§12); app
+    // ekacce (§28)». Sólo «api».
+    if (a !== "api" || !b || !VOCALES.includes(b[0])) return null;
+    return cierre([`${a} ${b}`, `ap i ${b} (§10)`, `ap ${b} (§12)`,
+                   `app ${b} (§28)`], "app" + b, F);
+}
+
+function op1851(a, b, F) {
+    // «Bavhābādho: bah u ābādho (§10); bah v ābādho (§18); bavhābādho
+    // (§51)». La transposición es de la «h» con la «v»: voces en «-hu».
+    if (!a.endsWith("hu") || a.length < 4 || !b || !VOCALES.includes(b[0]))
+        return null;
+    const raiz = a.slice(0, -1), base = a.slice(0, -2);
+    return cierre([`${a} ${b}`, `${raiz} u ${b} (§10)`,
+                   `${raiz} v ${b} (§18)`, `${base}vh ${b} (§51)`],
+                  base + "vh" + b, F);
+}
+
+function op3551(a, b, F) {
+    // «Pariyudāhāsi; payirudāhāsi (§51)», con la «y» que §35 inserta.
+    if (a !== "pari" || !b || !VOCALES.includes(b[0])) return null;
+    return cierre([`${a} ${b}`, `pari y ${b} (§35)`, `payir ${b} (§51)`],
+                  "payir" + b, F);
+}
+
+function op2120ca(a, b, F) {
+    // «Byaggaṃ: vi aggaṃ; v i aggaṃ (§10); v y aggaṃ (§21); b y aggaṃ ("ca"
+    // en §20)»; y con §25, como en «my āyaṃ», si la vocal se alarga.
+    if (a !== "vi" || !b || !VOCALES.includes(b[0])) return null;
+    const pasos = [`${a} ${b}`, `v i ${b} (§10)`, `v y ${b} (§21)`,
+                   `b y ${b} (por "ca" en §20)`];
+    const r = cierre(pasos.slice(), "by" + b, F);
+    if (r || !(b[0] in LARGA)) return r;
+    const largo = LARGA[b[0]] + b.slice(1);
+    return cierre(pasos.concat([`b y ${largo} (§25)`]), "by" + largo, F);
+}
+
+function op2820ca(a, b, F) {
+    // §20, «Kho kassa: nikkhamati», «Pho passa: nipphatti», después de la
+    // duplicación de §28 («Nikkamo: ni kamo; ni kkamo (§28)»). Sólo «ni».
+    const asp = { k: "kh", p: "ph" };
+    if (a !== "ni" || !b || !(b[0] in asp) || b[1] === "h") return null;
+    const c = b[0], nuevo = c + asp[c] + b.slice(1);
+    return cierre([`${a} ${b}`, `ni ${c}${b} (§28)`,
+                   `ni ${nuevo} (por "ca" en §20)`], "ni" + nuevo, F);
+}
+
+function op3135ca(a, b, F) {
+    // «Cirappavāsiṃ: ciraṃ pavāsiṃ; ciram pavāsiṃ (§31); cirap pavāsiṃ (por
+    // "ca" en §35)». Sólo ante «p».
+    if (!a.endsWith("ṃ") || a.length < 3 || !b || b[0] !== "p") return null;
+    const sin = a.slice(0, -1);
+    return cierre([`${a} ${b}`, `${sin}m ${b} (§31)`,
+                   `${sin}p ${b} (por "ca" en §35)`], sin + "p" + b, F);
+}
+
+function op352820(a, b, F) {
+    // «Dubbuttaṃ: du uttaṃ; du v uttaṃ (§35); du vv uttaṃ (§28); du bb uttaṃ
+    // ("ca" en §20)». Sólo «du».
+    if (a !== "du" || !b || !VOCALES.includes(b[0])) return null;
+    return cierre([`${a} ${b}`, `du v ${b} (§35)`, `du vv ${b} (§28)`,
+                   `du bb ${b} (por "ca" en §20)`], "dubb" + b, F);
+}
+
+function op3525(a, b, F) {
+    // «Duvūpasantaṃ: du upasantaṃ; du v upasantaṃ (§35); du v ūpasantaṃ
+    // (§25)». Sólo «du» y «su», ante «u».
+    if (!["du", "su"].includes(a) || !b || b[0] !== "u") return null;
+    const largo = "ū" + b.slice(1);
+    return cierre([`${a} ${b}`, `${a} v ${b} (§35)`, `${a} v ${largo} (§25)`],
+                  a + "v" + largo, F);
+}
+
+function op1235ca(a, b, F) {
+    // «Sadatthapasuto: saka atthapasuto; sak a … (§10); sak … (§12); sad …
+    // ("ca" en §35)». Sólo «saka».
+    if (a !== "saka" || !b || b[0] !== "a") return null;
+    return cierre([`${a} ${b}`, `sak a ${b} (§10)`, `sak ${b} (§12)`,
+                   `sad ${b} (por "ca" en §35)`], "sad" + b, F);
+}
+
+function op2628(a, b, F) {
+    // «Parakkamo: parā kamo; par ā kamo (§10); par a kamo (§26); para kkamo
+    // (§28)». Los dos upasagga en «ā»: «parā» y «ā».
+    if (!["parā", "ā"].includes(a) || !b || VOCALES.includes(b[0])) return null;
+    const corto = a.slice(0, -1) + "a", ini = primeraLetra(b);
+    const doble = (SEGUNDA_CUARTA[ini] || b[0]) + b;
+    return cierre([`${a} ${b}`, `${corto} ${b} (§26)`,
+                   `${corto} ${doble} (${ini in SEGUNDA_CUARTA ? "§29" : "§28"})`],
+                  corto + doble, F);
+}
+
 // Claves como en el Python: números para los aforismos, cadenas para las
 // combinaciones. Un Map admite las dos sin coerción.
 const TODAS = new Map([
@@ -580,9 +715,71 @@ const TODAS = new Map([
     ["31vā", op31L], ["35nota9", op35L],
     // «S49» y no 49: el 49 de este motor es el de KACCĀYANA y está tomado.
     ["S49", opS49],
+    // Las cadenas del 2026-12-22.
+    ["21+41ca", op41ca], ["49anta+13", op49anta], ["12+48", op1248],
+    ["39+25", op3925], ["12+28", op1228], ["18+51", op1851],
+    ["35+51", op3551], ["21+20ca", op2120ca], ["28+20ca", op2820ca],
+    ["31+35ca", op3135ca], ["35+28+20ca", op352820], ["35+25", op3525],
+    ["12+35ca", op1235ca], ["26+28", op2628],
 ]);
 
-module.exports = {
+// La grafía de la forma «EM» de las entradas guardadas, según la regla del
+// IEBH (2026-12-22): apóstrofo donde se pierde una vocal; guiones a los dos
+// lados de una consonante insertada; todo junto cuando la vocal siguiente se
+// alarga o cambia. Va aquí y no en `recursos/sandhi/`, que es transcripción y está
+// congelado en `banco.sha256`. Clave: el último paso guardado. Donde ese paso
+// es §11 y no había «EM», se añade; si no, se sustituye.
+const GRAFIA = {
+    "puthag eva (EM)": "putha-g-eva",  // consonante insertada
+    "pag eva (EM)": "pa-g-eva",
+    "tiyantaṃ (§11)": "ti-y-antaṃ",
+    "tiyaddhaṃ (§11)": "ti-y-addhaṃ",
+    "appassut' āyaṃ (EM)": "appassutāyaṃ",  // vocal alargada
+    "my āyaṃ (EM)": "myāyaṃ",
+    "ty āhaṃ (EM)": "tyāhaṃ",
+    "saddh’ īdha (EM)": "saddhīdha",
+    "n' opeti (EM)": "nopeti",  // la vocal cambia (§14)
+    "n’ opeti (EM)": "nopeti",
+    "pivaṃ bhāgirath’ odakaṃ (EM)": "pivaṃ bhāgirathodakaṃ",
+    "lokassāti (§11)": "lokassā ti",  // excepción del IEBH: como «sādhū ti»
+    "gacchāmīti (§11)": "gacchāmī ti",
+    "vijjūva (§11)": "vijjū ’va",
+    "cattāro 'me (EM)": "cattāro ’me",  // sólo el signo
+    "pañc' indriyāni (EM)": "pañc’ indriyāni",
+    "idh' eva (EM)": "idh’ eva",
+};
+
+// Erratas de la transcripción que se corrigen al cargarla, las mismas de la
+// página de sandhi (IEBH, 2026-12-22): «chayā» por «chāyā» (Dhp. 13).
+const ERRATAS = [["chayā", "chāyā"], ["chay ā", "chāy ā"]];
+const sinErrata = t => ERRATAS.reduce(
+    (x, [mal, bien]) => x.split(mal).join(bien), t.normalize("NFC"));
+
+// La entrada guardada, con su forma «EM» en la grafía de la regla. Devuelve
+// una copia: lo leído del archivo no se toca.
+function conGrafia(dato) {
+    const n = t => (t || "").normalize("NFC");
+    if ("s" in dato) {                                 // reglas.json
+        if (sinErrata(dato.comp) !== n(dato.comp))
+            dato = { ...dato, f: sinErrata(dato.f), comp: sinErrata(dato.comp),
+                     s: (dato.s || []).map(sinErrata) };
+        const s = dato.s || [];
+        const ult = s.length ? s[s.length - 1] : "";
+        const em = GRAFIA[n(ult)];
+        if (!em) return dato;
+        const base = ult.endsWith("(§11)") ? s : s.slice(0, -1);
+        const d = { ...dato, s: [...base, `${em} (EM)`] };
+        if (`${n(d.f)} (EM)` === n(ult)) d.f = em;
+        return d;
+    }
+    const em = GRAFIA[`${n(dato.em)} (EM)`];           // las Tablas
+    if (!em) return dato;
+    const pasos = dato.pasos.slice();
+    pasos[pasos.length - 1] = { ...pasos[pasos.length - 1], texto: em };
+    return { ...dato, em, pasos };
+}
+
+module.exports = { conGrafia,
     VOCALES, LARGA, CORTA, VAGGA, SEGUNDA_CUARTA, CONJUNTAS, GRUPO_MANA,
     VOCAL_SUST, LETRA_SUST, TODAS,
     primeraLetra, licenciaSustitucion, licenciaElisionSiguiente, cierre, sep10, cot,

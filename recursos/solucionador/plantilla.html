@@ -279,7 +279,11 @@ return /^en\b/i.test(n)?'en':'es';}</script>
   <div class="i-es">
   <p><strong>Cómo leer una secuencia.</strong> §10 separa la consonante de su vocal; §11
   vuelve a unirlas. Entre esos dos pasos ocurre la operación propiamente dicha.
-  «EM» es la forma de la edición moderna, con apóstrofo. En amarillo, lo que
+  «EM» es la forma de la edición moderna: apóstrofo donde se pierde una vocal
+  (yass’ indriyāni), guiones a los dos lados de una consonante insertada
+  (na-y-imassa) y todo junto cuando la vocal siguiente se alarga o cambia
+  (tatrāyaṃ, nopeti).
+  Las lecturas que propone el motor acaban en la forma unida. En amarillo, lo que
   cambia en cada paso. Cada §N enlaza al aforismo en el
   <a href="../../kaccayana/sandhi/">Sandhi-Kappa</a>; la referencia completa de
   reglas y formas está en <a href="../sandhi/">Sandhi — referencia interactiva</a>.</p>
@@ -288,9 +292,9 @@ return /^en\b/i.test(n)?'en':'es';}</script>
   detección—, nunca como autoridad ni fuente del análisis mostrado. Donde su
   influencia se ve, se nombra.</p>
   <p><strong>Las cifras, a la vista.</strong> Sobre las 251 formas medibles del banco de
-  referencia, el motor reencuentra el análisis firmado en <strong>218</strong> (87 %).
+  referencia, el motor reencuentra el análisis firmado en <strong>229</strong> (91 %).
   Cotejado con una partición independiente de la Therīgāthā y su comentario, el punto
-  de corte coincide en el <strong>90,7 %</strong> de los versos y el <strong>92,5 %</strong>
+  de corte coincide en el <strong>90,8 %</strong> de los versos y el <strong>92,7 %</strong>
   de la prosa. La señal que marca voces en un pasaje es deliberadamente prudente: entre
   el nivel alto —<em>sandhi adjudicado</em> (banco firmado o caso adjudicado: la
   respuesta de la tradición, no una predicción) y <em>predicción firme</em> (los patrones
@@ -312,7 +316,11 @@ return /^en\b/i.test(n)?'en':'es';}</script>
   <div class="i-en">
   <p><strong>How to read a sequence.</strong> §10 separates the consonant from its vowel;
   §11 joins them again. The operation proper happens between those two steps.
-  “EM” is the modern edition's writing, with the apostrophe. What changes at each
+  “EM” is the modern edition's writing: an apostrophe where a vowel is lost
+  (yass’ indriyāni), hyphens on both sides of an inserted consonant
+  (na-y-imassa), and joined when the following vowel is lengthened or
+  changed (tatrāyaṃ, nopeti).
+  The readings the engine proposes end in the joined form. What changes at each
   step is highlighted. Every §N links to the rule in the
   <a href="../../kaccayana/sandhi/">Sandhi-Kappa</a>; the full reference of rules
   and forms is at <a href="../sandhi/">Sandhi — interactive reference</a>. The
@@ -322,9 +330,9 @@ return /^en\b/i.test(n)?'en':'es';}</script>
   the detection signal — never as authority or source of the analysis shown.
   Wherever its influence is visible, it is named.</p>
   <p><strong>The numbers, in plain sight.</strong> Over the 251 measurable forms of the
-  reference bank, the engine recovers the signed analysis in <strong>218</strong> (87%).
+  reference bank, the engine recovers the signed analysis in <strong>229</strong> (91 %).
   Checked against an independent partition of the Therīgāthā and its commentary, the cut
-  point agrees in <strong>90.7%</strong> of the verses and <strong>92.5%</strong> of the
+  point agrees in <strong>90.8%</strong> of the verses and <strong>92.7%</strong> of the
   prose. The signal that marks words in a passage is deliberately prudent: between the
   high tier —<em>adjudicated sandhi</em> (signed bank or adjudicated case: the tradition's
   own answer, not a prediction) and <em>firm prediction</em> (the adjudicated patterns)—
@@ -490,6 +498,7 @@ const TXT = {
           recompone${n > 1 ? 'n' : ''}, sin firma ni adjudicación`,
     verlas: n => `ver las ${n} lecturas — el orden es de verosimilitud, no
           de certeza`,
+    cola: (a, c) => `«${a}» no aparece suelta en la edición; sí aparece «${c}»`,
     cargando: 'cargando el léxico del canon…', analizando: 'analizando…',
     t_ir: 'Ver el análisis de esta voz',
     esc_iebh: 'secuencia escrita por el IEBH — el motor no la deriva ni la ha verificado',
@@ -566,6 +575,7 @@ const TXT = {
           recompose${n > 1 ? '' : 's'}, neither signed nor adjudicated`,
     verlas: n => `see the ${n} readings — the order is plausibility, not
           certainty`,
+    cola: (a, c) => `“${a}” does not occur on its own in the edition; “${c}” does`,
     cargando: 'loading the canon lexicon…', analizando: 'analysing…',
     t_ir: 'See the analysis of this word',
     esc_iebh: 'sequence written by the IEBH — the engine neither derives nor verifies it',
@@ -695,6 +705,7 @@ function pieLectura(l){
   if(l.patron) partes.push(`patrón adjudicado · ${esc(l.patron)}`);
   if(l.referencia) partes.push(`Referencia: <b>${esc(String(l.referencia))}</b>`);
   partes.push(esc(l.procedencia || ''));
+  if(l.cola_atestiguada) partes.push(esc(tr('cola')(l.componentes[0], l.cola_atestiguada)));
   const clase = (l.procedencia === 'firmada' || l.adjudicada || l.patron)
     ? 'parcial verif' : 'cita';
   return `<p class="${clase}" style="margin:6px 0 0">${partes.join(' · ')}</p>`;
@@ -883,6 +894,7 @@ function textoVoz(voz, r){
       if(l.patron) pie.push('patrón adjudicado · ' + l.patron);
       if(l.referencia) pie.push('Referencia: ' + l.referencia);
       if(l.procedencia) pie.push(l.procedencia);
+      if(l.cola_atestiguada) pie.push(tr('cola')(l.componentes[0], l.cola_atestiguada));
       if(pie.length) L.push('    ' + pie.join(' · '));
     };
     escribir(lect[0], tr('c_lectura'));

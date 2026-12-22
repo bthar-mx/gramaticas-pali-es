@@ -18,7 +18,7 @@ Sugocaraṃ yaṃ vadato suṇātha me.
 
 Habiendo rendido homenaje al Perfectamente Iluminado, que posee \[un conocimiento de\] esfera infinita y que tiene un buen objeto (Nibbāna), escuchadme completamente que voy a exponer esta vasta \[gramática de los\] verbos, provista de una variedad de formaciones.
 
-(G) Adhikāre maṅgale c’ eva, nipphanne c’ āvadhāraṇe.   
+(G) Adhikāre maṅgale c’ eva, nipphanne cāvadhāraṇe.   
 Anantare c’ apādāne, athasaddo pavattati.
 
 La palabra “atha” se emplea \[en estos significados\]: (i) continuación (adhikāra), (ii) bendición (maṅgala), (iii) compleción (nipphanna), (iv) limitación (avadhāraṇa), (v) inmediatez (anantara) y (vi) separación (apādāna).
@@ -731,7 +731,7 @@ Así deben formarse también los demás.
 
 ---
 
-**436\. 537\. Īy’ ūpamānā ca (912).** \[Īya \+ upamānā \+ ca, 3\]
+**436\. 537\. Īyūpamānā ca (912).** \[Īya \+ upamānā \+ ca, 3\]
 
 Nāmato upamānā ācāratthe ca **īya**paccayo hoti.
 

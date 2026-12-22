@@ -637,7 +637,7 @@ What is the purpose of saying “when ‘aṃ’ follows”? \[This sutta does n
 
 ---
 
-**77\. 175\. Tato naṃ aṃ patimh’ ālutte ca samāse (227-8).** \[Tato \+ naṃ \+ aṃ \+ patimhi \+ ālutte \+ ca \+ samāse, 7\]
+**77\. 175\. Tato naṃ aṃ patimhālutte ca samāse (227-8).** \[Tato \+ naṃ \+ aṃ \+ patimhi \+ ālutte \+ ca \+ samāse, 7\]
 
 Tato gosaddato naṃvacanassa aṃādeso hoti, go icc etassa okārassa avādeso hoti **pati**mhi pare ālutte ca samāse. 
 
@@ -3827,7 +3827,7 @@ By taking “ādi” again, ‘s’ is also inserted when other suffixes follow.
 
 Sabbassa **santa**saddassa **sa**kārādeso hoti **bh**akāre pare, ante ca **b**akārāgamo hoti.
 
-Sabbhir eva samāsetha,   
+Sabbhi-r-eva samāsetha,   
 Sabbhi kubbetha santhavaṃ,   
 Sataṃ saddhammam aññāya,  
 Seyyo hoti na pāpiyo (S. i, 16). 
@@ -6192,7 +6192,7 @@ What is the purpose of saying “after these”? \[This sutta does not apply whe
 
 [^58]:  Etothesu vā (Sī).
 
-[^59]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇ’ ānukaḍḍhanatthan” ti vuttaṃ. (With respect to this, in the Sinhalese book the reading appears “the taking of the word ‘ca’ is for restricting”. But in the ṭīkā of the Padarūpasiddhi it is said “the taking of ‘ca’ is for the dragging of the taking of ‘sabba’”.)
+[^59]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇānukaḍḍhanatthan” ti vuttaṃ. (With respect to this, in the Sinhalese book the reading appears “the taking of the word ‘ca’ is for restricting”. But in the ṭīkā of the Padarūpasiddhi it is said “the taking of ‘ca’ is for the dragging of the taking of ‘sabba’”.)
 
 [^60]:  Ito paraṃ “hatthī” ti udāharaṇaṃ katthaci dissati, taṃ na yuttaṃ itthiyaṃ “hatthinī” ti padass’ eva diṭṭhattā. (With respect to this, in some places the example “hatthī” appears; it is not appropriate, because in the feminine only the word “hatthinī” is found.)
 

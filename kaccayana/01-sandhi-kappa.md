@@ -365,11 +365,11 @@ Secuencia:
 
 ---
 
-**14\. 16\. Kvac’ āsavaṇṇaṃ lutte (34).** \[Kvaci \+ a-savaṇṇaṃ \+ lutte, 3\]
+**14\. 16\. Kvacāsavaṇṇaṃ lutte (34).** \[Kvaci \+ a-savaṇṇaṃ \+ lutte, 3\]
 
 Saro kho paro pubbasare lutte {kvaci|a veces} asavaṇṇaṃ pappoti.
 
-Saṅkyaṃ n’ opeti vedagū (S. 408), bandhusseva samāgamo.
+Saṅkyaṃ nopeti vedagū (S. 408), bandhusseva samāgamo.
 
 **Kvacī** ti kasmā? Yass’ indriyāni (Khu. i, 27, 358), tathūpamaṃ dhammavaraṃ adesayi (Khu. i, 7, 314).
 
@@ -379,13 +379,13 @@ A veces, cuando \[la vocal anterior\] ha sido elidida  \[la vocal siguiente se v
 
 Cuando la vocal anterior ha sido elidida, a veces, la vocal siguiente se vuelve disímil.
 
-Ejemplos: “Saṅkyaṃ n’ opeti vedagū”, “bandhusseva samāgamo”.
+Ejemplos: “Saṅkyaṃ nopeti vedagū”, “bandhusseva samāgamo”.
 
 ---
 
 Ejemplos \[con secuencia de formación\]:
 
-**N’ opeti**
+**Nopeti**
 
 Secuencia:
 
@@ -394,7 +394,7 @@ Secuencia:
 3. n upeti (§12)  
 4. n opeti (§14)   
 5. nopeti (§11)  
-6.  n' opeti (EM)
+6.  nopeti (EM)
 
 **Bandhusseva**
 
@@ -438,7 +438,7 @@ Secuencia:
 
 Saro kho paro pubbasare lutte {kvaci|a veces} {dīghaṃ|largo / se alarga} pappoti.
 
-Saddh’ īdha vittaṃ purisassa seṭṭhaṃ (Khu. i, 306), anāgārehi c’ ūbhayaṃ (Khu. i, 71, 376).
+Saddhīdha vittaṃ purisassa seṭṭhaṃ (Khu. i, 306), anāgārehi cūbhayaṃ (Khu. i, 71, 376).
 
 **Kvacī** ti kasmā? Pañcah’ Upāli aṅgehi samannāgato (Vin. v, 342), natth’ aññaṃ kiñci.
 
@@ -448,13 +448,13 @@ Larga.
 
 Cuando la vocal anterior ha sido elidida, a veces, la vocal siguiente se vuelve larga.
 
-Ejemplos: “Saddh’ īdha vittaṃ purisassa seṭṭhaṃ”, “anāgārehi c’ ūbhayaṃ”.
+Ejemplos: “Saddhīdha vittaṃ purisassa seṭṭhaṃ”, “anāgārehi cūbhayaṃ”.
 
 ---
 
 Ejemplos \[con secuencia de formación\]:
 
-**Saddh’ īdha**
+**Saddhīdha**
 
 Secuencia:
 
@@ -463,9 +463,9 @@ Secuencia:
 3. saddh idha (§12)   
 4. saddh īdha (§15)   
 5. saddhīdha (§11)   
-6. saddh’ īdha (EM)
+6. saddhīdha (EM)
 
-**C’ ūbhayaṃ**
+**Cūbhayaṃ**
 
 Secuencia:
 
@@ -474,7 +474,7 @@ Secuencia:
 3. c ubhayaṃ (§12)   
 4. c ūbhayaṃ (§15)   
 5. cūbhayaṃ (§11)   
-6. c’ ūbhayaṃ (EM)
+6. cūbhayaṃ (EM)
 
 ---
 
@@ -572,7 +572,7 @@ Secuencia:
 
 **E**kārassa antabhūtassa sare pare {kvaci|a veces} **ya**kārādeso hoti.
 
-Adhigato kho my āyaṃ dhammo (Vin. iii, 5), ty āhaṃ evaṃ vadeyyaṃ (M. i, 16), ty āssa (A. i, 153) pahīnā honti.
+Adhigato kho myāyaṃ dhammo (Vin. iii, 5), tyāhaṃ evaṃ vadeyyaṃ (M. i, 16), tyāssa (A. i, 153) pahīnā honti.
 
 **Kvacī** ti kasmā? ne ’nāgatā, iti n’ ettha.
 
@@ -582,13 +582,13 @@ Adhigato kho my āyaṃ dhammo (Vin. iii, 5), ty āhaṃ evaṃ vadeyyaṃ (M. i
 
 Cuando sigue una vocal, la letra ‘e’ que está al final, a veces, es sustituida por ‘y’.
 
-Ejemplos: “Adhigato kho my āyaṃ dhammo”, “ty āhaṃ evaṃ vadeyyaṃ”, “ty āssa pahīnā honti”.
+Ejemplos: “Adhigato kho myāyaṃ dhammo”, “tyāhaṃ evaṃ vadeyyaṃ”, “tyāssa pahīnā honti”.
 
 ---
 
 Ejemplos \[con secuencia de formación\]:
 
-**My āyaṃ**
+**Myāyaṃ**
 
 Secuencia:
 
@@ -597,9 +597,9 @@ Secuencia:
 3. m y ayaṃ (§17)  
 4. m y āyaṃ (§25)  
 5. myāyaṃ (§11)  
-6. my āyaṃ (EM)
+6. myāyaṃ (EM)
 
-**Ty āhaṃ**
+**Tyāhaṃ**
 
 Secuencia:
 
@@ -608,7 +608,7 @@ Secuencia:
 3. t y ahaṃ (§17)   
 4. t y āhaṃ (§25)   
 5. tyāhaṃ (§11)   
-6. ty āhaṃ (EM)
+6. tyāhaṃ (EM)
 
 ---
 
@@ -886,7 +886,7 @@ Secuencia:
 
 **Extensión por división del sutta (Suttavibhāgena):**
 
-Suttavibhāgena bahudhā siyā: To dassa, yathā? Sugato (Vin. i, 1). Ṭo tassa, yathā? Dukkaṭaṃ (Vin. v, 262). Dho tassa, yathā? Gandhabbo (M. i, 332). Tro ttassa, yathā? Atrajo (Vin. iii, 428). Ko gassa, yathā? Kulūpako (Vin. i, 192). Lo rassa, yathā? Mahāsālo (D. ii, 121). Jo yassa, yathā? Gavajo (Khu. v, 283). Bbo vvassa, yathā? Kubbato (Khu. v, 95). Ko yassa, yathā? Sake (Khu. vi, 325). Yo jassa, yathā? Niyaṃ puttaṃ (Khu. i, 11, 301). Ko tassa, yathā? Niyako. Cco ttassa, yathā? Bhacco. Pho passa, yathā? Nipphatti. Kho kassa, yathā? Nikkhamati. Icc evamādī yojetabbā.
+Suttavibhāgena bahudhā siyā: To dassa, yathā? Sugato (Vin. i, 1). Ṭo tassa, yathā? Dukkaṭaṃ (Vin. v, 262). Dho tassa, yathā? Gandhabbo (M. i, 332). Tro ttassa, yathā? Atrajo (Vin. iii, 428). Ko gassa, yathā? Kulūpako (Vin. i, 192). Lo rassa, yathā? Mahāsālo (D. ii, 121). Jo yassa, yathā? Gavajo (Khu. vi, 283). Bbo vvassa, yathā? Kubbato (Khu. v, 95). Ko yassa, yathā? Sake (Khu. vi, 325). Yo jassa, yathā? Niyaṃ puttaṃ (Khu. i, 11, 301). Ko tassa, yathā? Niyako. Cco ttassa, yathā? Bhacco. Pho passa, yathā? Nipphatti. Kho kassa, yathā? Nikkhamati. Icc evamādī yojetabbā.
 
 Dividiendo el sutta \[en reglas similares\], podría haber numerosas aplicaciones: ‘d’ cambia a ‘t’, como en “Sugato” (Sugado → Sugato); ‘t’ a ‘ṭ’, como en “dukkaṭaṃ” (dukkataṃ → dukkaṭaṃ); ‘t’ a ‘dh’, como en “gandhabbo” (gantabbo → gandhabbo); ‘tt’ a ‘tr’, como en “atrajo” (attajo → atrajo); ‘g’ a ‘k’, como en “kulūpako” (kulūpago → kulūpako); ‘r’ a ‘l’, como en “mahāsālo” (mahāsāro → mahāsālo); ‘y’ a ‘j’, como en “gavajo” (gavayo → gavajo); ‘vv’ a ‘bb’, como en “kubbato” (kuvvato → kubbato); ‘y’ a ‘k’, como en “sake” (saye → sake); ‘j’ a ‘y’, como en “niyaṃ” (nijaṃ → niyaṃ); ‘t’ a ‘k’, como en “niyako” (niyato → niyako); ‘tt’ a ‘cc’, como en “bhacco” (bhatto → bhacco); ‘p’ a ‘ph’, como en “nipphatti” (nippatti → nipphatti); ‘k’ a ‘kh’, como en “nikkhamati” (nikkamati → nikkhamati). Deben formarse otros ejemplos similares a estos.
 
@@ -896,7 +896,7 @@ Dividiendo el sutta \[en reglas similares\], podría haber numerosas aplicacione
 
 Pubbo **i**vaṇṇo sare pare **ya**kāraṃ pappoti navā.
 
-Paṭisanthāravuty assa (Khu. i, 67), sabbā vity ānubhūyate.
+Paṭisanthāravuty assa (Khu. i, 67), sabbā vityānubhūyate.
 
 **Navā** ti kasmā? Pañcah' aṅgehi samannāgato (Vin. v, 343), muttacāgī anuddhato.
 
@@ -906,7 +906,7 @@ Ocasionalmente, la letra ‘i’, \[se vuelve\] ‘y’.
 
 Cuando sigue una vocal, la letra anterior ‘i’ (o ‘ī’), ocasionalmente, se vuelve ‘y’.
 
-Ejemplos: “Paṭisanthāravuty assa”, “sabbā vity ānubhūyate”.
+Ejemplos: “Paṭisanthāravuty assa”, “sabbā vityānubhūyate”.
 
 ---
 
@@ -923,7 +923,7 @@ Secuencia:
 5. paṭisanthāravutyassa (§11)  
 6. paṭisanthāravuty assa (EM)
 
-**Vity ānubhūyate**
+**Vityānubhūyate**
 
 Secuencia:
 
@@ -933,7 +933,7 @@ Secuencia:
 4. vit y anubhūyate (por "ca" en §41)   
 5. vit y ānubhūyate (§25)  
 6. vityānubhūyate (§11)  
-7. vity ānubhūyate (EM)
+7. vityānubhūyate (EM)
 
 ---
 
@@ -1042,7 +1042,7 @@ Sarā kho sare pare {kvaci|a veces} pakatirūpāni honti.
 
 Ko imaṃ pathaviṃ vicessati (Khu. i, 19).
 
-Kvacī ti kasmā? Appassut’ āyaṃ puriso (Khu. i, 36).
+Kvacī ti kasmā? Appassutāyaṃ puriso (Khu. i, 36).
 
 ---
 
@@ -1058,13 +1058,13 @@ Ejemplo: “Ko imaṃ pathaviṃ vicessati”.
 
 ---
 
-¿Por qué se dice “a veces”? \[Para evitar la aplicación de esta regla en el siguiente ejemplo\] “Appassut’ āyaṃ puriso”.
+¿Por qué se dice “a veces”? \[Para evitar la aplicación de esta regla en el siguiente ejemplo\] “Appassutāyaṃ puriso”.
 
 ---
 
 Contraejemplo:
 
-**Appassut’ āyaṃ**
+**Appassutāyaṃ**
 
 Secuencia:
 
@@ -1073,7 +1073,7 @@ Secuencia:
 3. appassut ayaṃ (§12)   
 4. appassut āyaṃ (§15)   
 5. appassutāyaṃ (§11)   
-6. appassut' āyaṃ (EM)
+6. appassutāyaṃ (EM)
 
 ---
 
@@ -1917,7 +1917,7 @@ Contraejemplos:
 
 **Putha** icc etassa ante sare pare {kvaci|a veces} **ga**kārāgamo hoti.
 
-Puthag eva.
+Putha-g-eva.
 
 ---
 
@@ -1925,13 +1925,13 @@ A veces, inserción de ‘g’ \[al final\] de “putha”, cuando una vocal sig
 
 Al final de “putha”, cuando una vocal sigue, a veces, hay inserción de la letra ‘g’.
 
-Ejemplo: “Puthag eva”.
+Ejemplo: “Putha-g-eva”.
 
 ---
 
 Ejemplo \[con secuencia de formación\]:
 
-**Puthag eva**: putha eva; putha g eva (§42); puthageva (§11); puthag eva (EM).
+**Putha-g-eva**: putha eva; putha g eva (§42); puthageva (§11); putha-g-eva (EM).
 
 ---
 
@@ -1939,7 +1939,7 @@ Ejemplo \[con secuencia de formación\]:
 
 **Pā** icc etassa ante sare pare {kvaci|a veces} **ga**kārāgamo hoti, anto ca saro rasso hoti.
 
-Pag eva (Khu. v, 111) vutyassa.
+Pa-g-eva (Khu. v, 111) vutyassa.
 
 **Kvacī** ti kasmā? Pā eva (Vin. iv, 476) vutyassa.
 
@@ -1949,13 +1949,13 @@ Y al final de ‘pā’, \[inserción de ‘g’,\] corta.
 
 Al final de ‘pā’, cuando una vocal sigue, a veces, hay inserción de la letra ‘g’, y la vocal final se vuelve corta.
 
-Ejemplo: “Pag eva”.
+Ejemplo: “Pa-g-eva”.
 
 ---
 
 Ejemplo \[con secuencia de formación\]:
 
-**Pag eva**: pā eva; pā g eva, pa g eva (§43); pageva (§11); pag eva (EM).
+**Pa-g-eva**: pā eva; pā g eva, pa g eva (§43); pageva (§11); pa-g-eva (EM).
 
 ---
 

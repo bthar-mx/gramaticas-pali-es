@@ -80,6 +80,7 @@ pierde: sólo cambia el orden en que se leen.
 import argparse
 import hashlib
 import json
+import math
 import os
 import sys
 import re
@@ -138,12 +139,14 @@ def cargar():
     _cache["reglas"] = {(r["sec"], str(r["n"])): r for r in d["rules"]}
     banco = {}
     for i, c in enumerate(d["ce"]):
+        c = OP.con_grafia(c)
         banco.setdefault(cotejo(c["f"]), []).append(
             (c, "recursos/sandhi/reglas.json", "ce[{0}]".format(i)))
     if os.path.exists(TABLAS):
         t = json.load(open(TABLAS, encoding="utf-8"))
         for i, fila in enumerate(t["filas"]):
             for j, s in enumerate(fila.get("secuencias", [])):
+                s = OP.con_grafia(s)
                 f = s.get("em") or s.get("forma_final")
                 if f:
                     banco.setdefault(cotejo(f), []).append(
@@ -254,9 +257,12 @@ def cargar():
                            & _cache["lexico"]) | _cache["lexico_banco"]
 
     _cache["nipata"] = set()
+    _cache["upasagga"] = set()
     if os.path.exists(LISTAS):
         _cache["nipata"] = {cotejo(x) for x in
                             json.load(open(LISTAS, encoding="utf-8"))["nipata"]}
+        _cache["upasagga"] = {cotejo(x) for x in json.load(
+            open(LISTAS, encoding="utf-8")).get("upasagga", [])}
     # ── Los casos adjudicados por lectores ──────────────────────────────
     # Decisión del Venerable (briefing 30 §3.5): cada fallo reportado, un
     # caso de prueba permanente. No es heurística: es adjudicación con
@@ -360,6 +366,12 @@ import operaciones as OP                                            # noqa: E402
 NASALES = "ṅñṇnm"
 
 
+# El prefijo que dejan, ya cambiado, las voces con cadena propia.
+ANTES_DE = {"paṭ": ["pati"], "sā": ["saṃ"], "app": ["api"], "payir": ["pari"],
+            "by": ["vi"], "dubb": ["du"], "sad": ["saka"], "man": ["mano"],
+            "manu": ["mano"]}
+
+
 def _vecinos_a(pre):
     """Voces que podrían haber dado este prefijo."""
     v = {pre}
@@ -403,6 +415,22 @@ def _vecinos_a(pre):
         # el de una letra en medio—, que son los que las tres formas del banco
         # atestiguan. Sin esto, de «anabhineyya» nunca se propone «na», que es
         # la privativa, y el propio banco del Venerable la explica con §51.
+        # Las cadenas del 2026-12-22 (operaciones.py).
+        v.update(ANTES_DE.get(pre, []))
+        if pre[-1] == "ṃ":
+            v.add(pre[:-1])                   # §37
+        if pre[-1] == "p":
+            v.add(pre[:-1] + "ṃ")             # §31 y «ca» de §35
+        if pre.endswith("vh"):
+            v.add(pre[:-2] + "hu")            # §18 y §51
+        if pre[-1] == "y" and len(pre) > 2 and pre[-2] not in VOCALES:
+            v.add(pre[:-1] + pre[-2] + "i")   # §21 y «ca» de §41
+            v.add(pre[:-1] + pre[-2] + "ī")
+        for conj, nueva in OP.CONJUNTAS.items():
+            if pre.endswith(nueva[0] + nueva):    # §269
+                base = pre[:-1 - len(nueva)] + conj[:-1]
+                v.add(base + "i")
+                v.add(base + "ī")
         for i, ch in enumerate(pre):
             if ch not in "rhn":
                 continue
@@ -438,6 +466,8 @@ def _vecinos_b(suf):
             v.add("y" + suf[1:])              # §33: la «y» que se volvió «ñ»
         if suf.startswith("riva"):
             v.add("eva" + suf[4:])            # §22: la «e» de «eva» dio «ri»
+        if suf.startswith(("kkh", "pph")):
+            v.add(suf[0] + suf[3:])           # §28 y «ca» de §20: nikkhamati
         for dig, simple in OP.SEGUNDA_CUARTA.items():
             if suf.startswith(simple + dig):
                 v.add(suf[len(simple):])      # §29
@@ -501,7 +531,10 @@ def _letra_ajena(n, pasos):
     for paso in pasos:
         if not paso.rstrip().endswith(marca):
             continue
-        solas = [x for x in sin_anotacion(paso).split() if x in ("y", "v")]
+        # La penúltima ficha es la que sustituye; la primera puede ser una «v»
+        # que es de la voz («vi añjanaṃ»: «v y añjanaṃ»).
+        solas = [x for x in sin_anotacion(paso).split()[1:]
+                 if x in ("y", "v")]
         if solas and solas != [letra]:
             return True
     return False
@@ -545,7 +578,10 @@ def _forward(n, a, b, F):
 ORDEN = [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 25, 26, 27, 28, 29,
          31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 44, 45, 48, 49, 50, 51,
          79, 183, 269, "17+25", "18+25", "21+25", "35+26", "38+12", "38+13",
-         "31vā", "35nota9", "S49"]
+         "31vā", "35nota9", "S49",
+         "21+41ca", "49anta+13", "12+48", "39+25", "12+28", "18+51", "35+51",
+         "21+20ca", "28+20ca", "31+35ca", "35+28+20ca", "35+25", "12+35ca",
+         "26+28"]
 
 
 def proponer_en_frase(escrita):
@@ -747,9 +783,210 @@ def proponer_en_marca(voz):
                             "reconstruida": F, "recompone": True,
                             "procedencia": "propuesta automática",
                             "corte_declarado": True})
-    nip = cargar()["nipata"]
-    out.sort(key=lambda x: (0 if cotejo(x["componentes"][-1]) in nip else 1,
-                            str(x["sutta"]), x["componentes"]))
+    ordenar(F, out)
+    return out
+
+
+# ── El orden de las lecturas (2026-12-22) ───────────────────────────────
+# El orden anterior miraba tres cosas: si las dos voces están en el
+# diccionario, si la segunda es nipāta y el número del aforismo. No miraba
+# cuántas veces trae la edición cada voz, y por eso «honta + iti» (0 veces)
+# salía antes que «honti + iti» (9.505). Ahora cada división recibe un
+# número: la suma de lo que se ve en las dos voces y del aforismo que las
+# une. Los pesos se ajustaron con la mitad de las junturas ya resueltas por
+# el IEBH y se midieron con la otra mitad. ORDENA Y NADA MÁS: ninguna lectura
+# se añade ni se quita por él, y ser la primera no la hace lectura del canon.
+#   frecA, frecB, frecMenor   ln(1 + veces en la edición) de cada voz
+#   sinFrecA, sinFrecB        la edición no trae la voz suelta
+#   dicA, dicB                la voz figura en el diccionario
+#   noSuelta, frecCola        primera voz admitida sólo por su cola
+#   unaLetra, dosLetras       primera voz de una letra; segunda de dos
+#   itiBreve                  «iti» tras vocal que quedó breve («gacchati»)
+#   otraClase                 «iti», «api»: la vocal escrita no es la de la voz
+#   finA … finO               vocal final que §12, §14 o §15 hacen desaparecer
+#   largaIgual                §15 con vocales de la misma clase
+#   tema                      frecuencia del tema en «a» por sus otras formas
+#   ss269, dup                §269 con «ss»; §28 y §29 sin upasagga delante
+#   cadenaB                   la segunda voz ya son dos («ceva», «evāyaṃ»)
+#   inser35, otra35           consonante de §35 que el aforismo muestra, o no
+PESO_RASGO = {
+    "frecA": 0.21, "frecB": 0.36, "sinFrecA": -0.6, "sinFrecB": 1.11,
+    "dicA": 2.66, "dicB": 0.58, "nipata": 4.16, "upasagga": 2.24,
+    "noSuelta": -0.41, "frecCola": 0.39, "unaLetra": -0.27,
+    "dosLetras": -3.37, "frecMenor": 0.37, "itiBreve": -3.29,
+    "otraClase": -2.46, "finA": -0.78, "finI": -0.76, "finU": -0.46,
+    "finE": -2.23, "finO": -2.22, "largaIgual": 2.02, "tema": 0.27,
+    "ss269": -1.58, "dup": -0.94, "cadenaB": 3.72, "inser35": 5.04,
+    "otra35": -3.02,
+}
+PESO_SUTTA = {
+    "12": 0, "13": -1.03, "14": -0.91, "15": -1.32, "16": -1.95,
+    "17": 0.87, "18": 0.87, "19": 0.29, "20": 0.29, "21": 0.87, "22": 0.29,
+    "25": -4.52, "26": -4.48, "27": -1.07, "28": 0.39, "29": 0.39,
+    "31": 1.77, "32": 1.77, "33": 1.77, "34": 1.26, "35": -1.6,
+    "36": -3.69, "37": -1.28, "38": -3.01, "39": -5.45, "40": -0.01,
+    "41": -0.01, "44": 0.29, "45": 0.29, "48": -1.23, "49": 0, "50": -0.83,
+    "51": -3.2, "79": -1.38, "183": 2.08, "269": 1.59, "17+25": 0.2,
+    "18+25": 0.2, "21+25": 0.2, "31vā": 0, "35+26": -4.39, "35nota9": 0,
+    "38+12": -3.01, "38+13": -3.01, "S49": 0.38, "21+41ca": -1.41,
+    "49anta+13": -1.41, "12+48": -1.41, "39+25": -1.41, "12+28": -1.41,
+    "18+51": -1.41, "35+51": -1.41, "21+20ca": -1.41, "28+20ca": -1.41,
+    "31+35ca": -1.41, "35+28+20ca": -1.41, "35+25": -1.41,
+    "12+35ca": -1.41, "26+28": -1.41,
+}
+CLASE_ORDEN = {"a": "a", "ā": "a", "i": "i", "ī": "i", "u": "u", "ū": "u",
+               "e": "e", "o": "o"}
+FIN_ORDEN = {"ā": "finA", "i": "finI", "ī": "finI", "u": "finU", "ū": "finU",
+             "e": "finE", "o": "finO"}
+
+
+# La consonante que §35 inserta tras cada voz, según los ejemplos del propio
+# aforismo y las secuencias del banco («puna-r-eti», «tasmā-t-iha»…).
+INSERCION_35 = {
+    "na": "y", "yathā": "y", "bhantā": "v", "lahu": "m", "garu": "m",
+    "kasā": "m", "sammā": "d", "manasā": "d", "atta": "d", "ciraṃ": "n",
+    "ito": "n", "yasmā": "t", "tasmā": "t", "ajja": "t", "sabbhi": "r",
+    "āragge": "r", "sāsapo": "r", "cha": "ḷ", "sa": "ḷ", "catu": "r",
+    "du": "rv", "su": "v", "puna": "r", "saki": "d", "so": "y", "u": "d",
+    "ni": "r", "vi": "y", "pari": "y", "ava": "y", "ti": "v",
+}
+# Segundas voces que ya son dos: «ca + eva», «eva + ayaṃ».
+CADENA_B = ["ceva", "evāyaṃ", "cāyaṃ", "neva", "yeva", "evetaṃ", "cetaṃ", "evassa",
+    "cassa"]
+
+
+def _puntaje(F, a, b, suttas, cola):
+    """El número de una división, en millonésimas y entero, para que el Python
+    y el JS ordenen igual."""
+    c = cargar()
+    P, dic, frec = PESO_RASGO, c.get("dpd") or set(), c["frecuencia"]
+    la = math.log(1 + frec.get(a, 0))
+    lb = math.log(1 + frec.get(b, 0))
+    t = P["frecA"] * la + P["frecB"] * lb + P["frecMenor"] * min(la, lb)
+    if lb == 0:
+        t += P["sinFrecB"]
+    if cola:
+        t += P["noSuelta"] + P["frecCola"] * math.log(1 + frec.get(cola, 0))
+    elif la == 0:
+        t += P["sinFrecA"]
+    if a in dic:
+        t += P["dicA"]
+    if b in dic:
+        t += P["dicB"]
+    if b in c["nipata"]:
+        t += P["nipata"]
+    if a in c["upasagga"]:
+        t += P["upasagga"]
+    if len(a) <= 1:
+        t += P["unaLetra"]
+    if len(b) <= 2:
+        t += P["dosLetras"]
+    ult, escrita = a[-1:], F[-3:-2]
+    if b == "iti" and F.endswith("ti") and escrita in ("a", "i", "u"):
+        t += P["itiBreve"]
+    if (b in ("iti", "api") and CLASE_ORDEN.get(escrita)
+            and CLASE_ORDEN.get(ult)
+            and CLASE_ORDEN[escrita] != CLASE_ORDEN[ult]):
+        t += P["otraClase"]
+    if any(n in (12, 14, 15) for n in suttas) and ult in FIN_ORDEN:
+        t += P[FIN_ORDEN[ult]]
+    if 15 in suttas and CLASE_ORDEN.get(ult) == CLASE_ORDEN.get(b[0]):
+        t += P["largaIgual"]
+    if len(a) > 2 and ult == "a":
+        # Un tema en «a» casi no aparece suelto: se mira cuánto aparecen su
+        # nominativo y su acusativo.
+        lt = math.log(1 + max(frec.get(a[:-1] + "o", 0),
+                              frec.get(a[:-1] + "aṃ", 0)))
+        t += P["tema"] * max(0, lt - la)
+    n0 = len(a)
+    if (all(n == 269 for n in suttas)
+            and "ss" in F[max(0, n0 - 3):n0 + 1]):
+        t += P["ss269"]
+    if all(n in (28, 29) for n in suttas) and a not in c["upasagga"]:
+        t += P["dup"]
+    if b in CADENA_B:
+        t += P["cadenaB"]
+    if 35 in suttas or "35+26" in suttas:
+        letra = F[n0:n0 + 1]
+        if letra and letra in INSERCION_35.get(a, ""):
+            t += P["inser35"]
+        elif all(n == 35 for n in suttas) and letra not in "yv":
+            t += P["otra35"]
+    t += max(PESO_SUTTA[str(n)] for n in suttas)
+    return math.floor(t * 1e6 + 0.5)
+
+
+def ordenar(F, lecturas, antes=lambda x: 0):
+    """De mayor a menor puntaje; las lecturas de una misma división van
+    juntas, y dentro de ella primero el aforismo de más peso."""
+    grupos = {}
+    for x in lecturas:
+        g = grupos.setdefault(tuple(cotejo(y) for y in x["componentes"]),
+                              {"suttas": [], "cola": None})
+        g["suttas"].append(x["sutta"])
+        if x.get("cola_atestiguada"):
+            g["cola"] = x["cola_atestiguada"]
+    for (a, b), g in grupos.items():
+        g["puntos"] = _puntaje(F, a, b, g["suttas"], g["cola"])
+    lecturas.sort(key=lambda x: (
+        antes(x),
+        -grupos[tuple(cotejo(y) for y in x["componentes"])]["puntos"],
+        x["componentes"], -PESO_SUTTA[str(x["sutta"])], str(x["sutta"])))
+    return lecturas
+
+
+# Las partículas que se pegan a cualquier voz. Con ellas, y sólo con ellas, se
+# admite una primera voz que la edición no trae suelta: un compuesto largo del
+# comentario, con la cola atestiguada («kāyānupassanākārassa», por
+# «kārassa»).
+ENCLITICAS = ["iti", "api", "eva", "ca", "iva"]
+
+
+def _cola_atestiguada(a):
+    """La cola más larga de la voz que el léxico trae, con seis letras o más y
+    dejando delante tres como mínimo; o None."""
+    lex = cargar()["lexico"]
+    for i in range(3, len(a) - 5):
+        if a[i:] in lex:
+            return a[i:]
+    return None
+
+
+def _proponer_enclitica(F):
+    c = cargar()
+    lex, dic = c["lexico"], c.get("dpd") or set()
+    if not dic or F in dic or len(F) < 11:
+        return []
+    vistas, out = set(), []
+    for i in range(len(F) - 5, len(F)):
+        B = _vecinos_b(F[i:])
+        for b in ENCLITICAS:
+            if b not in B:
+                continue
+            for a in _vecinos_a(F[:i]):
+                # «…ñca» y «…mpi» ya son dos voces: «…ṃ + ceva» es la división.
+                if a.endswith(("ñca", "mpi")):
+                    continue
+                if len(a) < 9 or a in lex or a[-1] not in VOCALES + "ṃ":
+                    continue
+                cola = _cola_atestiguada(a)
+                if not cola or cotejo(a) + b == F:
+                    continue
+                for n in ORDEN:
+                    k = (a, b, n)
+                    if k in vistas:
+                        continue
+                    vistas.add(k)
+                    if n in RUIDOSAS:
+                        continue
+                    pasos = _forward(n, a, b, F)
+                    if not pasos or not bien_formada(pasos):
+                        continue
+                    out.append({"componentes": [a, b], "sutta": n,
+                                "pasos": pasos, "reconstruida": F,
+                                "recompone": True,
+                                "procedencia": "propuesta automática",
+                                "cola_atestiguada": cola})
     return out
 
 
@@ -807,6 +1044,8 @@ def proponer(F, una_voz=True, compuestos=False):
                                 "pasos": pasos, "reconstruida": F,
                                 "recompone": True,
                                 "procedencia": "propuesta automática"})
+    if una_voz:
+        out.extend(_proponer_enclitica(F))
     # **Primero lo que el DPD también descompone así.** No es preferencia
     # nuestra: es coincidir con un segundo testigo. Medido sobre la Therīgāthā,
     # de 493 formas que el DPD descompone, las 493 coinciden con el corte del
@@ -823,19 +1062,8 @@ def proponer(F, una_voz=True, compuestos=False):
         for i in range(len(d) - 1):
             dpd.add((cotejo(d[i]), cotejo(d[i + 1])))
         dpd.add((cotejo(d[0]), cotejo("".join(d[1:]))))
-    nip = c["nipata"]
-    # Con el DPD de testigo silencioso, una lectura cuyas DOS piezas figuran
-    # en el diccionario va antes que una con piezas que sólo el corpus
-    # atestigua: `na + atthi` antes que `natti + hi`. Es ordenación, no
-    # análisis: ninguna lectura se pierde. Medido antes de adoptarse (el
-    # número, en el commit que lo trae).
-    dic = c.get("dpd") or set()
-    out.sort(key=lambda x: (
-        0 if tuple(cotejo(y) for y in x["componentes"]) in dpd else 1,
-        (0 if all(cotejo(y) in dic for y in x["componentes"]) else 1)
-        if dic else 0,
-        0 if cotejo(x["componentes"][-1]) in nip else 1,
-        str(x["sutta"]), x["componentes"]))
+    ordenar(F, out, lambda x: 0 if tuple(
+        cotejo(y) for y in x["componentes"]) in dpd else 1)
     for x in out:
         if tuple(cotejo(y) for y in x["componentes"]) in dpd:
             x["dpd"] = True
@@ -1134,7 +1362,8 @@ def _aplicar_caso(r):
 # lecturas verificadas sobre flexiones corrientes —de «gacchā + ti» sale
 # «gacchati»—. Una lectura así sigue siendo válida y se publica; lo que no
 # hace es, por sí sola, encender la señal.
-RUIDOSAS = {25, 26, 28, 29, 35, 37, "35+26", "35nota9"}
+RUIDOSAS = {25, 26, 28, 29, 35, 37, "35+26", "35nota9",
+            "28+20ca", "31+35ca", "26+28"}
 
 
 def _ascender_senal(r):
@@ -1994,7 +2223,7 @@ def _acierta_sin_las_del_banco(medibles):
 def cobertura():
     c = cargar()
     d = json.load(open(REGLAS, encoding="utf-8"))
-    ce = d["ce"]
+    ce = [OP.con_grafia(c) for c in d["ce"]]
     from collections import Counter
 
     filas = []

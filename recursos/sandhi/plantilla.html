@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <title>Sandhi · Combinación eufónica en pāḷi</title>
-<meta name="version" content="3.8">
-<meta name="version-date" content="2026-08-18">
+<meta name="version" content="4.0">
+<meta name="version-date" content="2026-12-22">
 <meta name="description" content="Referencia interactiva de las reglas de sandhi del pāḷi, según Kaccāyana, Rūpasiddhi y Saddanīti.">
 <style>
 /* La paleta, la letra, el bloque del título, el índice lateral, la barra
@@ -152,8 +152,31 @@ tbody tr:hover{background:var(--hover)}
   details.form>div.fbody{display:block!important}
   a{color:#000;text-decoration:none}
   .lad{background:#fafafa}
+  .cond details>p{display:block!important}
 }
 .parcial.verif{color:var(--accent)}
+
+/* ---------- cuándo se aplica: notas y excepciones ---------- */
+.card>div{min-width:0}
+.bar .count{white-space:normal}
+.cond,.t20{overflow-wrap:break-word}
+.cond{margin:15px 0 0;padding:11px 15px 12px;background:var(--bg2);border:1px solid var(--border);
+  border-radius:2px;font-size:15.5px;line-height:1.55;max-width:78ch}
+.cond .lbl{margin:0 0 5px}
+.cond p{margin:7px 0 0}
+.cond .lbl+p{margin-top:0}
+.cond details{margin:8px 0 0}
+.cond summary{cursor:pointer;color:var(--accent);padding:5px 0;list-style-position:outside;margin-left:1.1em}
+.cond summary:hover{color:var(--haritala)}
+.cond summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cond details p{margin:4px 0 4px 1.1em}
+.nn{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--text2);margin-right:.5em}
+.t20{max-width:78ch}
+.t20 td.c{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.t20 td.c b{color:var(--haritala)}
+.t20 .pali{font-weight:400}
+.t20 .cita{display:block}
+@media (max-width:640px){.t20 th,.t20 td{padding:7px 6px 7px 0}}
 .revision{margin:20px 0 0;max-width:104ch;font-size:13.5px;line-height:1.55;
   color:var(--text2);border-left:2px solid var(--haritala);padding-left:13px}
 .revision>summary{cursor:pointer;list-style:none}
@@ -163,6 +186,10 @@ tbody tr:hover{background:var(--hover)}
 .revision>summary:hover{color:var(--text)}
 .revision>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .revision>p{margin:9px 0 0}
+.i-en{display:none}
+body.en .i-en{display:inline}
+body.en .i-es{display:none}
+body.en div.i-en{display:block}
 </style>
 </head>
 <body>
@@ -180,18 +207,18 @@ tbody tr:hover{background:var(--hover)}
 <rc-titulo>
   <rc-ceja>Kaccāyana · Rūpasiddhi · Saddanīti</rc-ceja>
   <rc-h1>Sandh<span class="dia">i</span></rc-h1>
-  <rc-desc>Las reglas de combinación eufónica del pāḷi, con su secuencia.</rc-desc>
-  <rc-insignias><span class="version-badge" id="vbadge"></span></rc-insignias>
+  <rc-desc><span class="i-es">Las reglas de combinación eufónica del pāḷi, con su secuencia.</span><span class="i-en">The rules of euphonic combination in Pāḷi, with their sequence.</span></rc-desc>
+  <rc-insignias><span class="borrador i-en">draft</span><span class="version-badge" id="vbadge"></span></rc-insignias>
   <rc-lado><div class="hero" id="hero" aria-hidden="true"></div></rc-lado>
   <rc-debajo>
     <details class="revision">
-      <summary>Reglas y formas transcritas del documento de Bhikkhu Nandisena · las 266
+      <summary><span class="i-es">Reglas y formas transcritas del documento de Bhikkhu Nandisena · las 266
       formas llevan ya su secuencia · la correspondencia regla ↔ aforismo §N está pendiente
-      de revisión</summary>
-      <p>De las 266 formas, 49 llevan la secuencia tal como está en la traducción del
+      de revisión</span><span class="i-en">The English of this page is a draft, not yet reviewed by IEBH · rules and forms transcribed from Bhikkhu Nandisena’s document · the 266 forms already have their sequence · the correspondence rule ↔ sutta §N is pending review</span></summary>
+      <p><span class="i-es">De las 266 formas, 49 llevan la secuencia tal como está en la traducción del
       Sandhi-kappa, 175 la llevan calculada según el patrón del aforismo y 42 construida
       paso a paso con los aforismos del capítulo. Todas se comprueban contra la forma
-      atestiguada: si los pasos no la reproducen, la forma se queda sin secuencia.</p>
+      atestiguada: si los pasos no la reproducen, la forma se queda sin secuencia.</span><span class="i-en">Of the 266 forms, 49 have the sequence as it stands in the translation of the Sandhi-kappa, 175 have it calculated after the pattern of the sutta, and 42 have it built step by step with the suttas of the chapter. All are checked against the attested form: if the steps do not reproduce it, the form is left without a sequence.</span></p>
     </details>
   </rc-debajo>
 </rc-titulo>
@@ -202,16 +229,17 @@ tbody tr:hover{background:var(--hover)}
       aria-expanded="true">☰</button>
     <input type="search" id="q" placeholder="Buscar regla, aforismo o forma — «tathupamam», «niggahita», «elide»…" aria-label="Buscar">
     <div class="tabs" role="tablist">
-      <button role="tab" id="t-reglas"   aria-selected="true"  data-v="reglas">Clases<i></i></button>
-      <button role="tab" id="t-aforismos" aria-selected="false" data-v="aforismos">Aforismos<i></i></button>
-      <button role="tab" id="t-formas"   aria-selected="false" data-v="formas">Formas<i></i></button>
-      <button role="tab" id="t-conc"     aria-selected="false" data-v="conc">Concordancia</button>
+      <button role="tab" id="t-reglas"   aria-selected="true"  data-v="reglas"><span class="i-es">Clases</span><span class="i-en">Classes</span><i></i></button>
+      <button role="tab" id="t-aforismos" aria-selected="false" data-v="aforismos"><span class="i-es">Aforismos</span><span class="i-en">Suttas</span><i></i></button>
+      <button role="tab" id="t-formas"   aria-selected="false" data-v="formas"><span class="i-es">Formas</span><span class="i-en">Forms</span><i></i></button>
+      <button role="tab" id="t-conc"     aria-selected="false" data-v="conc"><span class="i-es">Concordancia</span><span class="i-en">Concordance</span></button>
     </div>
+    <button class="icon-btn" id="en-btn" aria-pressed="false" aria-label="English">EN</button>
     <button class="icon-btn" id="theme" aria-label="Cambiar tema" title="Claro / oscuro">◐</button>
     <span class="filtros" id="filtros" hidden>
-      <button data-src="all" aria-pressed="true">Todas</button>
+      <button data-src="all" aria-pressed="true"><span class="i-es">Todas</span><span class="i-en">All</span></button>
       <button data-src="kac" aria-pressed="false">Kaccāyana</button>
-      <button data-src="ce"  aria-pressed="false">Comb. eufónica</button>
+      <button data-src="ce"  aria-pressed="false"><span class="i-es">Comb. eufónica</span><span class="i-en">Euph. comb.</span></button>
     </span>
     <span class="count" id="count"></span>
   </div>
@@ -223,23 +251,40 @@ tbody tr:hover{background:var(--hover)}
 <button id="top-btn" aria-label="Volver al inicio" title="Volver al inicio">↑</button>
 
 <rc-pie>
-<rc-notas resumen="Notas, cifras y fuentes">
+<rc-notas><summary><span class="i-es">Notas, cifras y fuentes</span><span class="i-en">Notes, numbers and sources</span></summary>
   <p class="version-foot" id="vfoot"></p>
-  <p><strong>Fuentes.</strong> Las formas marcadas <span class="src ce">C. eufónica</span> proceden de las <em>Reglas de combinación eufónica</em> de Bhikkhu Nandisena, con su referencia canónica, tal como él las da: componentes y resultado. El documento no da los pasos intermedios. Los que aquí aparecen se calculan según el patrón del aforismo y se comprueban contra la forma atestiguada: si los pasos no la reproducen exactamente, la forma se queda sin secuencia. Nada se da por bueno sin comprobar. Las marcadas <span class="src kac">Kaccāyana</span> vienen con su secuencia tomada del propio Sandhi-kappa (51 aforismos, §1–§51), con la numeración concordante de Rūpasiddhi (RŪ) y Saddanīti Suttamālā (SAD). Las cuatro categorías y los enunciados en español siguen las <em>Reglas de combinación eufónica</em> preparadas por Bhikkhu Nandisena, Instituto de Estudios Buddhistas Hispano.</p>
+  <div class="i-es"><p><strong>Fuentes.</strong> Las formas marcadas <span class="src ce">C. eufónica</span> proceden de las <em>Reglas de combinación eufónica</em> de Bhikkhu Nandisena, con su referencia canónica, tal como él las da: componentes y resultado. El documento no da los pasos intermedios. Los que aquí aparecen se calculan según el patrón del aforismo y se comprueban contra la forma atestiguada: si los pasos no la reproducen exactamente, la forma se queda sin secuencia. Nada se da por bueno sin comprobar. Las marcadas <span class="src kac">Kaccāyana</span> vienen con su secuencia tomada del propio Sandhi-kappa (51 aforismos, §1–§51), con la numeración concordante de Rūpasiddhi (RŪ) y Saddanīti Suttamālā (SAD). Las cuatro categorías y los enunciados en español siguen las <em>Reglas de combinación eufónica</em> preparadas por Bhikkhu Nandisena, Instituto de Estudios Buddhistas Hispano.</p>
+  <p><strong>Cuándo se aplica.</strong> Las 22 notas y las excepciones son del mismo documento de Bhikkhu Nandisena, con sus referencias; el rótulo de las notas plegadas es del IEBH. Los catorce cambios de consonante de §20 proceden del Sandhi-kappa, con la referencia que da el capítulo.</p>
   <p><strong>Véase también.</strong> El capítulo completo, con el vutti, las notas del traductor y la
   pregunta <em>kimatthaṃ</em> de cada aforismo, en <a href="../../kaccayana/sandhi/">1-Sandhi-Kappa</a>.
   Las reglas y las formas proceden de las <em>Reglas de combinación eufónica</em>
   de Bhikkhu Nandisena, Instituto de Estudios Buddhistas Hispano.</p>
-  <p><strong>Cómo leer una secuencia.</strong> §10 separa la consonante de su vocal; §11 vuelve a unirlas. Entre esos dos pasos ocurre la operación propiamente dicha. «EM» es la forma de la edición moderna, con apóstrofo. En amarillo, lo que cambia en cada paso; en rojo, los contraejemplos, que muestran dónde la regla <em>no</em> se aplica.</p>
+  <p><strong>Cómo leer una secuencia.</strong> §10 separa la consonante de su vocal; §11 vuelve a unirlas. Entre esos dos pasos ocurre la operación propiamente dicha. «EM» es la forma de la edición moderna: apóstrofo donde se pierde una vocal y la otra queda como estaba (yass’ indriyāni), guiones a los dos lados de una consonante insertada (na-y-idaṃ) y todo unido cuando el sandhi alarga o cambia la vocal siguiente (tatrāyaṃ, nopeti). También lleva apóstrofo la ṃ que se pierde (buddhāna’ sāsanaṃ). Por excepción se separan lokassā ti, gacchāmī ti y vijjū ’va. En amarillo, lo que cambia en cada paso; en rojo, los contraejemplos, que muestran dónde la regla <em>no</em> se aplica.</p></div>
+  <div class="i-en"><p><strong>Sources.</strong> The forms marked <span class="src ce">Euph. comb.</span> come from Bhikkhu Nandisena’s <em>Rules of euphonic combination</em> (in Spanish, <em>Reglas de combinación eufónica</em>), with their canonical reference, just as he gives them: components and result. The document does not give the intermediate steps. Those shown here are calculated after the pattern of the sutta and checked against the attested form: if the steps do not reproduce it exactly, the form is left without a sequence. Nothing is accepted without checking. Those marked <span class="src kac">Kaccāyana</span> come with their sequence taken from the Sandhi-kappa itself (51 suttas, §1–§51), with the corresponding numbering of Rūpasiddhi (RŪ) and Saddanīti Suttamālā (SAD). The four categories and the statements follow the same document of Bhikkhu Nandisena, Instituto de Estudios Buddhistas Hispano; their English is a draft by IEBH.</p>
+  <p><strong>When it applies.</strong> The 22 notes and the exceptions are from the same document of Bhikkhu Nandisena, with their references; the headings of the folded notes are by IEBH. The fourteen consonant changes of §20 come from the Sandhi-kappa, with the reference given in the chapter.</p>
+  <p><strong>See also.</strong> The whole chapter, with the vutti, the translator’s notes and the <em>kimatthaṃ</em> question of each sutta, in <a href="../../en/kaccayana/sandhi/">1-Sandhi-Kappa</a>.</p>
+  <p><strong>How to read a sequence.</strong> §10 separates the consonant from its vowel; §11 joins them again. Between these two steps the operation itself takes place. “ME” is the form of the modern edition: an apostrophe where a vowel is lost and the other stays as it was (yass’ indriyāni), hyphens on both sides of an inserted consonant (na-y-idaṃ), and everything joined when the sandhi lengthens or changes the following vowel (tatrāyaṃ, nopeti). A lost ṃ also takes the apostrophe (buddhāna’ sāsanaṃ). By way of exception, lokassā ti, gacchāmī ti and vijjū ’va are written separately. In yellow, what changes at each step; in red, the counter-examples, which show where the rule does <em>not</em> apply.</p></div>
 </rc-notas>
-<rc-licencia>Preparado por Bhikkhu Nandisena<br>
+<rc-licencia><span class="i-es">Preparado por Bhikkhu Nandisena<br>
   Este material puede ser reproducido para uso personal y distribuido de forma gratuita.<br>
   Copyright © 2026 Instituto de Estudios Buddhistas Hispano (IEBH). Publicado bajo licencia
-  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license noopener" target="_blank">CC&nbsp;BY-NC-ND&nbsp;4.0</a>.</rc-licencia>
+  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" rel="license noopener" target="_blank">CC&nbsp;BY-NC-ND&nbsp;4.0</a>.</span><span class="i-en">Prepared by Bhikkhu Nandisena<br>
+  This material may be reproduced for personal use and distributed free of charge.<br>
+  Copyright © 2026 Instituto de Estudios Buddhistas Hispano (IEBH). Published under licence
+  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener" target="_blank">CC&nbsp;BY-NC-ND&nbsp;4.0</a>.</span></rc-licencia>
 </rc-pie>
 
 <script>
 const DATA = /*__DATOS__*/{}/*__FIN__*/;
+
+/* ---------- las dos lenguas ----------
+   El español es la fuente; el inglés (borrador) viene en DATA.en: los
+   aforismos, del capítulo inglés; las reglas y las notas, de ingles.json. */
+let EN = false;
+const tr = (es, en) => EN ? en : es;
+const L = s => EN ? (DATA.en.t[s] || (DATA.en.t[s + '.'] || s + '.').replace(/\.$/, '')) : s;
+const LS = () => EN ? DATA.en.suttas : DATA.suttas;
+const COND = () => EN ? DATA.en.cond : DATA.cond;
 
 /* ---------- utilities ---------- */
 const FOLD = {'ā':'a','ī':'i','ū':'u','ṃ':'m','ṁ':'m','ñ':'n','ṭ':'t','ḍ':'d','ṇ':'n',
@@ -269,8 +314,9 @@ function delta(a,b){
 }
 function refHTML(ref){
   if(!ref) return '';
+  if(EN) ref = ref.replace('EM', 'ME').replace(/por [«“]ca[»”] en/, 'by “ca” in');
   return '· ' + esc(ref).replace(/§(\d+)/g, (m,n) =>
-    (+n>=1 && +n<=51) ? `<a class="xref" href="#s${n}" data-goto="${n}" title="Ver aforismo §${n}">§${n}</a>` : m);
+    (+n>=1 && +n<=51) ? `<a class="xref" href="#s${n}" data-goto="${n}" title="${tr('Ver aforismo','See sutta')} §${n}">§${n}</a>` : m);
 }
 function ladder(steps, isCE){
   let out = `<div class="lad${isCE?' ce':''}">`;
@@ -290,18 +336,70 @@ function ladder(steps, isCE){
   });
   return out + '</div>';
 }
-/* ---------- indices ---------- */
-const SUTTA = {}; DATA.suttas.forEach(s => SUTTA[s.kac] = s);
-const FORMS = [];
-DATA.suttas.forEach(s => s.ex.forEach(e => FORMS.push({...e, kac:s.kac, src:'kac'})));
-(DATA.ce || []).forEach(e => FORMS.push({...e, src:'ce', ce:false}));
-FORMS.sort((a,b) => fold(a.f).localeCompare(fold(b.f),'es'));
+/* ---------- cuándo se aplica ---------- */
+/* Sólo «Kac. §N» del capítulo enlaza: Rū., Sad. y Nir. numeran otra obra. */
+function conEnlaces(html){
+  return html.replace(/Kac\. §(\d+)/g, (m,n) => SUTTA[n]
+    ? `Kac. <a class="xref" href="#s${n}" data-goto="${n}">§${n}</a>` : m);
+}
+function condHTML(r){
+  const c = COND()[r.sec + ' ' + r.n];
+  if(!c) return '';
+  const n = fold(q);
+  return `<div class="cond"><p class="lbl">${tr('Cuándo se aplica','When it applies')}</p>` + c.map(x => {
+    const num = x.n ? `<span class="nn">${tr('Nota','Note')} ${x.n}</span>` : '';
+    const t = conEnlaces(hi(x.t));
+    return x.r
+      ? `<details${n && fold(x.t).includes(n) ? ' open' : ''}><summary>${num}${esc(x.r)}</summary><p>${t}</p></details>`
+      : `<p>${num}${t}</p>`;
+  }).join('') + '</div>';
+}
+/* §20 por división del sutta: los catorce cambios de consonante */
+function tabla20(){
+  return `<table class="t20"><thead><tr>${tr('<th>Cambio</th><th>División</th><th>Ejemplo</th>','<th>Change</th><th>Division</th><th>Example</th>')}</tr></thead><tbody>`
+    + DATA.div20.map(d => `<tr><td class="c">${esc(d.de)} → <b>${esc(d.a)}</b></td>
+      <td class="pali">${hi(d.su)}</td>
+      <td>${hi(d.antes)} → <b>${hi(d.f)}</b>${d.ref ? `<span class="cita">${esc(d.ref)}</span>` : ''}</td></tr>`).join('')
+    + '</tbody></table>';
+}
+function card20(){
+  return `<article class="card" id="cambios20">
+      <div class="num">§20<em>${tr('por división del sutta','by division of the sutta')}</em></div>
+      <div>
+        <p class="title">${tr('Otros cambios de consonante: una consonante se sustituye por otra dentro de la palabra.','Other consonant changes: one consonant is substituted by another within the word.')}</p>
+        <p class="gloss"><span class="pali">Suttavibhāgena bahudhā siyā</span> — ${tr(`Dividiendo el sutta
+        <a class="xref" href="#s20" data-goto="20">§20</a> en reglas similares, podría haber numerosas aplicaciones.
+        Kaccāyana da estos catorce ejemplos y añade que deben formarse otros semejantes.`,
+        `By dividing the sutta <a class="xref" href="#s20" data-goto="20">§20</a> into similar rules, there are many applications.
+        Kaccāyana gives these fourteen examples and adds that others like them should be formed.`)}</p>
+        ${tabla20()}
+      </div></article>`;
+}
+const HAY20 = fold('otros cambios de consonante other consonant changes suttavibhagena division kac 20 '
+  + DATA.div20.map(d => [d.su, d.antes, d.f, d.ref].join(' ')).join(' '));
+const casa20 = n => !n || HAY20.includes(n);
 
-DATA.rules.forEach(r => r.hay = fold([r.rule, r.ex, r.secName, 'KAC '+r.kac.join(' ')].join(' ')));
-DATA.suttas.forEach(s => s.hay = fold([s.pali, s.es, s.gloss, s.split, 'kac '+s.kac,
-  'ru '+s.ru, 'sad '+(s.sad||''), s.ex.map(e=>e.f+' '+e.s.join(' ')).join(' ')].join(' ')));
-FORMS.forEach(f => f.hay = fold([f.f, f.comp||'', f.ref||'', f.title||'',
-  f.secName||'', f.s.join(' ')].join(' ')));
+/* ---------- indices ---------- */
+/* Se rehacen al cambiar de lengua. */
+const SUTTA = {}, FORMS = [];
+function indices(){
+  LS().forEach(s => SUTTA[s.kac] = s);
+  FORMS.length = 0;
+  LS().forEach(s => s.ex.forEach(e => FORMS.push({...e, kac:s.kac, src:'kac'})));
+  DATA.ce.forEach(e => FORMS.push({...e, src:'ce', ce:false}));
+  DATA.div20.forEach(d => FORMS.push({f:d.f, kac:20, src:'kac', ce:false, div:d,
+    ref:d.ref, comp:d.su, s:[d.antes, `${d.f} (§20)`]}));
+  FORMS.sort((a,b) => fold(a.f).localeCompare(fold(b.f),'es'));
+
+  DATA.rules.forEach(r => r.hay = fold([L(r.rule), r.ex, r.secName, 'KAC '+r.kac.join(' '),
+    ...(COND()[r.sec+' '+r.n] || []).map(x => (x.r||'')+' '+x.t)].join(' ')));
+  LS().forEach(s => s.hay = fold([s.pali, s.es, s.gloss, s.split, 'kac '+s.kac,
+    'ru '+s.ru, 'sad '+(s.sad||''), s.ex.map(e=>e.f+' '+e.s.join(' ')).join(' ')].join(' '))
+    + (s.kac === 20 ? ' ' + HAY20 : ''));
+  FORMS.forEach(f => f.hay = fold([f.f, f.comp||'', f.ref||'', f.title ? L(f.title) : '',
+    f.secName||'', f.s.join(' ')].join(' ')));
+}
+indices();
 
 /* ---------- render ---------- */
 const out = document.getElementById('out'), cnt = document.getElementById('count');
@@ -330,13 +428,21 @@ function conc(s){
        + `</div>`;
 }
 
+const secHTML = r => `<div class="sec" data-sec="${r.sec}"><h2>${esc(L(r.secName).replace(/\.$/,''))}</h2><span class="lbl">${esc(L(r.secSub))}</span><span class="rule"></span></div>`;
+
+/* Las clases que casan con la búsqueda, por secciones. Los catorce cambios
+   de §20 cierran la de las consonantes. */
 function renderReglas(rules){
-  let html = '', last = '';
-  rules.forEach(r => {
-    if(r.sec !== last){
-      last = r.sec;
-      html += `<div class="sec" data-sec="${r.sec}"><h2>${esc(r.secName)}</h2><span class="lbl">${esc(r.secSub)}</span><span class="rule"></span></div>`;
-    }
+  let html = '';
+  [...new Set(DATA.rules.map(r => r.sec))].forEach(sec => {
+    let h = rules.filter(r => r.sec === sec).map(cardRegla).join('');
+    if(sec === 'byanjana' && casa20(fold(q))) h += card20();
+    if(h) html += secHTML(DATA.rules.find(r => r.sec === sec)) + h;
+  });
+  return html;
+}
+
+function cardRegla(r){
     const s = r.kac.length ? SUTTA[r.kac[0]] : null;
     // Manda la forma que Nandisena adjuntó a ESTA regla. El ejemplo del
     // aforismo es sólo un recurso cuando la regla no tiene ninguna: puede
@@ -350,27 +456,26 @@ function renderReglas(rules){
     const ex = (!alt && !tieneSub && s) ? (s.ex.find(e => !e.ce) || s.ex[0]) : null;
     let cabecera;
     if(s)              cabecera = `<p class="gloss"><span class="pali">${esc(s.pali)}</span> <span class="lbl">· RŪ §${s.ru}${s.sad?` · SAD §${s.sad}`:''}</span></p>`;
-    else if(r.kac.length) cabecera = `<p class="gloss lbl">KAC §${r.kac.join(' · §')} — fuera del Sandhi-kappa${r.ru.length?` · RŪ §${r.ru.join(' · §')}`:''}</p>`;
+    else if(r.kac.length) cabecera = `<p class="gloss lbl">KAC §${r.kac.join(' · §')} — ${tr('fuera del Sandhi-kappa','outside the Sandhi-kappa')}${r.ru.length?` · RŪ §${r.ru.join(' · §')}`:''}</p>`;
     else if(r.sub)     cabecera = '';
-    else               cabecera = `<p class="gloss lbl">Sin aforismo correspondiente en el Sandhi-kappa</p>`;
+    else               cabecera = `<p class="gloss lbl">${tr('Sin aforismo correspondiente en el Sandhi-kappa','No corresponding sutta in the Sandhi-kappa')}</p>`;
     let cuerpo;
-    if(alt)       cuerpo = `<p class="lbl" style="margin:13px 0 0">Ejemplo · ${esc(alt.f)}</p>`
+    if(alt)       cuerpo = `<p class="lbl" style="margin:13px 0 0">${tr('Ejemplo','Example')} · ${esc(alt.f)}</p>`
                            + ladder(alt.s, false)
-                           + (alt.sin_cambio ? '<p class="parcial">Permanece sin cambios: no se elide, ni se sustituye, ni se modifica.</p>' : '');
-    else if(ex)   cuerpo = `<p class="lbl" style="margin:13px 0 0">Ejemplo del aforismo · ${esc(ex.f)}</p>` + ladder(ex.s, false);
+                           + (alt.sin_cambio ? `<p class="parcial">${tr('Permanece sin cambios: no se elide, ni se sustituye, ni se modifica.','It remains unchanged: it is not elided, substituted or modified.')}</p>` : '');
+    else if(ex)   cuerpo = `<p class="lbl" style="margin:13px 0 0">${tr('Ejemplo del aforismo','Example of the sutta')} · ${esc(ex.f)}</p>` + ladder(ex.s, false);
     else if(tieneSub)
-                  cuerpo = `<p class="lbl" style="margin:13px 0 0">Los ejemplos van en las subclases siguientes</p>`;
+                  cuerpo = `<p class="lbl" style="margin:13px 0 0">${tr('Los ejemplos van en las subclases siguientes','The examples are in the following subclasses')}</p>`;
     else if(r.ex) cuerpo = `<div class="lad"><div><span class="s">${esc(r.ex)}</span></div></div>`;
     else          cuerpo = '';
-    html += `<article class="card${r.sub ? ' subregla' : ''}">
+    return `<article class="card${r.sub ? ' subregla' : ''}">
       <div class="num">${r.n}${r.kac.length ? `<em>KAC §${r.kac.join(' · §')}</em>` : ''}</div>
       <div>
-        <p class="title">${hi(r.rule)}</p>
+        <p class="title">${hi(L(r.rule))}</p>
         ${cabecera}
         ${cuerpo}
+        ${condHTML(r)}
       </div></article>`;
-  });
-  return html;
 }
 
 function renderAforismos(list){
@@ -383,10 +488,11 @@ function renderAforismos(list){
         <p class="gloss">${hi(s.es)}</p>
         ${s.gloss && s.gloss !== s.es ? `<p class="gloss">${hi(s.gloss)}</p>` : ''}
         <p class="split">[ ${esc(s.split)} ]</p>
+        ${s.kac === 20 ? `<p class="lbl" style="margin:16px 0 0">${tr('Por división del sutta <i>(suttavibhāgena)</i> · catorce cambios','By division of the sutta <i>(suttavibhāgena)</i> · fourteen changes')}</p>` + tabla20() : ''}
         ${s.ex.slice(0,3).map(e =>
-            `<p class="lbl" style="margin:14px 0 0">${e.ce?'Contraejemplo':'Ejemplo'} · ${esc(e.f)}</p>`
+            `<p class="lbl" style="margin:14px 0 0">${e.ce?tr('Contraejemplo','Counter-example'):tr('Ejemplo','Example')} · ${esc(e.f)}</p>`
           + ladder(e.s, e.ce)).join('')}
-        ${s.ex.length > 3 ? `<p class="lbl" style="margin-top:12px">+ ${s.ex.length-3} secuencias más en «Formas»</p>` : ''}
+        ${s.ex.length > 3 ? `<p class="lbl" style="margin-top:12px">+ ${s.ex.length-3} ${tr('secuencias más en «Formas»','more sequences in “Forms”')}</p>` : ''}
       </div></article>`;
   });
   return html;
@@ -398,29 +504,31 @@ function renderFormas(list){
     const isKac = f.src === 'kac';
     const s = isKac ? SUTTA[f.kac] : null;
     const meta = isKac
-      ? `${f.ce ? 'contraejemplo · ' : ''}KAC §${f.kac}`
+      ? `${f.ce ? tr('contraejemplo · ','counter-example · ') : ''}KAC §${f.kac}`
       : `${f.secName.split('-')[0]} ${f.rule}${f.kac ? ' · KAC §' + f.kac : ''}`;
     const head = isKac
       ? `<p class="gloss" style="margin:0 0 2px"><span class="pali">${esc(s.pali)}</span> — ${esc(s.es)}</p>`
-      : `<p class="gloss" style="margin:0 0 2px">${esc(f.title)}</p>
-         <p class="cita">Componentes: ${esc(f.comp)} · Referencia: <b>${esc(f.ref)}</b>${
+      : `<p class="gloss" style="margin:0 0 2px">${esc(L(f.title))}</p>
+         <p class="cita">${tr('Componentes','Components')}: ${esc(f.comp)} · ${tr('Referencia','Reference')}: <b>${esc(f.ref)}</b>${
             f.op ? ' · ' + esc(f.op) : ''}</p>`;
     html += `<details class="form"${q && list.length<12 ? ' open':''}>
       <summary>
         <span class="fname${f.ce?' ce':''}">${hi(f.f)}</span>
-        <span class="fmeta"><span class="src ${f.src}">${isKac?'Kaccāyana':'C. eufónica'}</span> ${esc(meta)}</span>
+        <span class="fmeta"><span class="src ${f.src}">${isKac?'Kaccāyana':tr('C. eufónica','Euph. comb.')}</span> ${esc(meta)}</span>
       </summary>
       <div class="fbody">
         ${head}
         ${ladder(f.s, f.ce)}
-        ${f.verificada ? `<p class="parcial verif">Secuencia tomada de la traducción del Sandhi-kappa, <a class="xref" href="../../kaccayana/sandhi/#s${f.kac_seq}">§${f.kac_seq}</a>.</p>` : ''}
-        ${f.aforismo ? `<p class="parcial verif">Secuencia construida con los aforismos del capítulo${
-            f.kac_seq_refs ? ' (' + f.kac_seq_refs.join(', ') + ')' : ''}, y comprobada contra la forma atestiguada.</p>` : ''}
-        ${f.comp_doc ? `<p class="parcial revisar">El documento da los componentes como «${esc(f.comp_doc)}».</p>` : ''}
-        ${f.nota ? `<p class="parcial revisar">${esc(f.nota)}</p>` : ''}
-        ${f.derivada ? '<p class="parcial verif">Secuencia calculada según el patrón del aforismo en la traducción del Sandhi-kappa, y comprobada: los pasos llegan exactamente a la forma que da el documento.</p>' : ''}
-        ${f.sin_cambio ? '<p class="parcial">Pakati: la vocal o la niggahīta permanece sin cambios —no se elide, ni se sustituye, ni se modifica—. El documento da la entrada y el resultado, sin secuencia intermedia.</p>' : ''}
-        ${(!isKac && !f.full && !f.sin_cambio) ? '<p class="parcial">El documento da componentes y resultado. La secuencia de formación no consta en ninguna fuente y no se reconstruye aquí.</p>' : ''}
+        ${f.div ? `<p class="cita">${tr('Por división del sutta','By division of the sutta')}: <i>${esc(f.div.su)}</i>, ‘${esc(f.div.de)}’ ${tr('se sustituye por','is substituted by')} ‘${esc(f.div.a)}’${
+            f.ref ? ` · ${tr('Referencia','Reference')}: <b>${esc(f.ref)}</b>` : tr(' · El capítulo no da referencia',' · The chapter gives no reference')}</p>` : ''}
+        ${f.verificada ? `<p class="parcial verif">${tr('Secuencia tomada de la traducción del Sandhi-kappa','Sequence taken from the translation of the Sandhi-kappa')}, <a class="xref" href="../../${tr('','en/')}kaccayana/sandhi/#s${f.kac_seq}">§${f.kac_seq}</a>.</p>` : ''}
+        ${f.aforismo ? `<p class="parcial verif">${tr('Secuencia construida con los aforismos del capítulo','Sequence built with the suttas of the chapter')}${
+            f.kac_seq_refs ? ' (' + f.kac_seq_refs.join(', ') + ')' : ''}${tr(', y comprobada contra la forma atestiguada.',', and checked against the attested form.')}</p>` : ''}
+        ${f.comp_doc ? `<p class="parcial revisar">${tr('El documento da los componentes como','The document gives the components as')} “${esc(f.comp_doc)}”.</p>` : ''}
+        ${f.nota ? `<p class="parcial revisar">${esc(L(f.nota))}</p>` : ''}
+        ${f.derivada ? `<p class="parcial verif">${tr('Secuencia calculada según el patrón del aforismo en la traducción del Sandhi-kappa, y comprobada: los pasos llegan exactamente a la forma que da el documento.','Sequence calculated after the pattern of the sutta in the translation of the Sandhi-kappa, and checked: the steps arrive exactly at the form given in the document.')}</p>` : ''}
+        ${f.sin_cambio ? `<p class="parcial">${tr('Pakati: la vocal o la niggahīta permanece sin cambios —no se elide, ni se sustituye, ni se modifica—. El documento da la entrada y el resultado, sin secuencia intermedia.','Pakati: the vowel or the niggahita remains unchanged; it is not elided, substituted or modified. The document gives the entry and the result, without an intermediate sequence.')}</p>` : ''}
+        ${(!isKac && !f.full && !f.sin_cambio) ? `<p class="parcial">${tr('El documento da componentes y resultado. La secuencia de formación no consta en ninguna fuente y no se reconstruye aquí.','The document gives components and result. The sequence of formation is not found in any source and is not reconstructed here.')}</p>` : ''}
       </div></details>`;
   });
   return html + '</div>';
@@ -437,9 +545,9 @@ function renderConc(list){
       <td class="n q">${rs || '—'}</td><td class="n q">${
         (s.ex.length + ce) ? (s.ex.length + (ce ? ' + ' + ce : '')) : '—'}</td></tr>`;
   }).join('');
-  return `<div class="sec"><h2>Concordancia</h2><span class="lbl">Kaccāyana · Rūpasiddhi · Saddanīti · Tablas · Formas</span><span class="rule"></span></div>
-    <table><thead><tr><th>KAC</th><th>RŪ</th><th>SAD</th><th>Aforismo</th><th>Enunciado</th><th>Tabla</th><th>Formas</th></tr></thead>
-    <tbody>${rows}</tbody></table>`;
+  return `<div class="sec"><h2>${tr('Concordancia','Concordance')}</h2><span class="lbl">Kaccāyana · Rūpasiddhi · Saddanīti · ${tr('Tablas · Formas','Tables · Forms')}</span><span class="rule"></span></div>
+    <div style="overflow-x:auto"><table><thead><tr><th>KAC</th><th>RŪ</th><th>SAD</th>${tr('<th>Aforismo</th><th>Enunciado</th><th>Tabla</th><th>Formas</th>','<th>Sutta</th><th>Statement</th><th>Table</th><th>Forms</th>')}</tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
 }
 
 function render(){
@@ -447,21 +555,21 @@ function render(){
   let html, total;
   if(view === 'reglas'){
     const list = DATA.rules.filter(r => !n || r.hay.includes(n));
-    total = list.length; html = list.length ? renderReglas(list) : '';
-    cnt.textContent = `${total} / ${DATA.rules.length} clases de combinación eufónica`;
+    total = list.length; html = renderReglas(list);
+    cnt.textContent = `${total} / ${DATA.rules.length} ${tr('clases de combinación eufónica','classes of euphonic combination')}${n && casa20(n) ? tr(' · cambios de §20',' · changes of §20') : ''}`;
   } else if(view === 'aforismos'){
-    const list = DATA.suttas.filter(s => !n || s.hay.includes(n));
+    const list = LS().filter(s => !n || s.hay.includes(n));
     total = list.length; html = list.length ? renderAforismos(list) : '';
-    cnt.textContent = `${total} / ${DATA.suttas.length} aforismos de Kaccāyana`;
+    cnt.textContent = `${total} / ${DATA.suttas.length} ${tr('aforismos de Kaccāyana','suttas of Kaccāyana')}`;
   } else if(view === 'formas'){
     const list = FORMS.filter(f => (src === 'all' || f.src === src) && (!n || f.hay.includes(n)));
     total = list.length; html = list.length ? renderFormas(list) : '';
     const universe = src === 'all' ? FORMS.length : FORMS.filter(f=>f.src===src).length;
-    cnt.textContent = `${total} / ${universe} formas`;
+    cnt.textContent = `${total} / ${universe} ${tr('formas','forms')}`;
   } else {
-    const list = DATA.suttas.filter(s => !n || s.hay.includes(n));
+    const list = LS().filter(s => !n || s.hay.includes(n));
     total = list.length; html = list.length ? renderConc(list) : '';
-    cnt.textContent = `${total} / ${DATA.suttas.length} aforismos de Kaccāyana`;
+    cnt.textContent = `${total} / ${DATA.suttas.length} ${tr('aforismos de Kaccāyana','suttas of Kaccāyana')}`;
   }
   document.getElementById('filtros').hidden = (view !== 'formas');
 
@@ -470,8 +578,8 @@ function render(){
   // cuántas coincidencias tiene, y el aviso de «sin resultados» dice dónde
   // buscarla.
   const cuenta = {
-    reglas:    DATA.rules.filter(r => !n || r.hay.includes(n)).length,
-    aforismos: DATA.suttas.filter(x => !n || x.hay.includes(n)).length,
+    reglas:    DATA.rules.filter(r => !n || r.hay.includes(n)).length + (n && casa20(n) ? 1 : 0),
+    aforismos: LS().filter(x => !n || x.hay.includes(n)).length,
     formas:    FORMS.filter(f => !n || f.hay.includes(n)).length,
   };
   const totales = {reglas: DATA.rules.length, aforismos: DATA.suttas.length,
@@ -487,12 +595,12 @@ function render(){
   if(n){
     const otras = Object.keys(cuenta)
       .filter(v => v !== view && cuenta[v] > 0)
-      .map(v => `<button class="ir-a" data-v="${v}">${cuenta[v]} en ${NOMBRE[v]}</button>`);
-    if(otras.length) pista = `<p class="lbl">Sí aparece en: ${otras.join(' ')}</p>`;
+      .map(v => `<button class="ir-a" data-v="${v}">${cuenta[v]} ${tr('en','in')} ${nombre(v)}</button>`);
+    if(otras.length) pista = `<p class="lbl">${tr('Sí aparece en','It does appear in')}: ${otras.join(' ')}</p>`;
   }
-  out.innerHTML = html || `<div class="empty"><p>Sin resultados para «${esc(q)}» en ${NOMBRE[view]}.</p>
+  out.innerHTML = html || `<div class="empty"><p>${tr(`Sin resultados para «${esc(q)}» en`,`No results for “${esc(q)}” in`)} ${nombre(view)}.</p>
     ${pista}
-    <p class="lbl">Los diacríticos son opcionales: «tathupamam» encuentra «tathūpamaṃ».</p></div>`;
+    <p class="lbl">${tr('Los diacríticos son opcionales: «tathupamam» encuentra «tathūpamaṃ».','Diacritics are optional: “tathupamam” finds “tathūpamaṃ”.')}</p></div>`;
 }
 
 /* ---------- events ---------- */
@@ -573,8 +681,8 @@ function tipHTML(n){
     <p class="tp">${esc(s.pali)}</p>
     <p class="te">${esc(s.es)}</p>
     <p class="ts">[ ${esc(s.split)} ]</p>
-    ${nEx ? `<p class="tk">${nEx} secuencia${nEx>1?'s':''} · clic para abrir</p>`
-          : '<p class="tk">clic para abrir el aforismo</p>'}`;
+    ${nEx ? `<p class="tk">${nEx} ${tr('secuencia','sequence')}${nEx>1?'s':''} · ${tr('clic para abrir','click to open')}</p>`
+          : `<p class="tk">${tr('clic para abrir el aforismo','click to open the sutta')}</p>`}`;
 }
 
 function placeTip(el){
@@ -626,10 +734,12 @@ addEventListener('keydown', e => { if(e.key === 'Escape') hideTip(); });
 /* ---------- volver al punto de partida ---------- */
 const volver = document.getElementById('volver');
 let marca = null;
-const NOMBRE = {reglas:'Clases', aforismos:'Aforismos', formas:'Formas', conc:'Concordancia'};
+const NOMBRE = {reglas:['Clases','Classes'], aforismos:['Aforismos','Suttas'],
+                formas:['Formas','Forms'], conc:['Concordancia','Concordance']};
+const nombre = v => NOMBRE[v][EN ? 1 : 0];
 function marcar(){
   marca = {view, q, y: scrollY, src};
-  volver.textContent = '\u2190 Volver a ' + NOMBRE[view];
+  volver.textContent = tr('\u2190 Volver a ', '\u2190 Back to ') + nombre(view);
   volver.classList.add('on');
 }
 volver.addEventListener('click', () => {
@@ -653,20 +763,24 @@ addEventListener('scroll', () => {
 topBtn.addEventListener('click', volverArriba);
 
 /* ---------- versión ---------- */
-const VERSION = '3.9', VERSION_DATE = '2026-08-28';
-const VERSION_NOTE = 'El índice lateral se puede apartar también en pantalla ancha, como en Paradigmas y Raíces: el botón ☰ —en la barra de controles y en la esquina del propio índice— la pliega y el texto ocupa su sitio, y el mismo ☰ de la esquina, que se queda quieto, la devuelve. En pantalla estrecha el ☰ sigue sacándola por encima, como antes. Sin cambios en las reglas ni en las formas. Antes, en la versión 3.8: El árbol del IEBH aparece también en la cabecera, junto a «Kaccāyana · Rūpasiddhi · Saddanīti»: va como marca de quien publica el sitio, no como pie de esa línea. El imagotipo completo sigue en el pie. Antes, en la versión 3.7: Aparece en el pie el imagotipo del Instituto de Estudios Buddhistas Hispano, junto a la licencia, en las dos versiones del manual de marca: granate sobre claro y blanca sobre oscuro. Arriba no se pone, porque esa línea nombra a Kaccāyana, Rūpasiddhi y Saddanīti, no al instituto. El sitio estrena también icono de pestaña. Antes, en la versión 3.6: Los saltos desde la barra lateral y desde las referencias §N son ya inmediatos cuando el destino queda lejos: el desplazamiento animado recorría toda la vista y tardaba segundos. Se anima sólo dentro de dos pantallas de distancia, que es donde ayuda a situarse; igual el botón «↑». Sin cambios en las reglas ni en las formas. Antes, en la versión 3.5: Pakati 2 ilustraba la clase con «bhadro kasā-m-iva», donde lo que se ve es la ‘m’ que §35 inserta, no la vocal que persiste: en la entrada, la ‘ā’ de «kasā» va seguida de vocal, y sólo queda ante consonante después de la inserción. La clase encabeza ahora con «Manopubbaṅgamā dhammā» (Dh. 13), el ejemplo que el propio §23 da en el Sandhi-kappa, donde la vocal simplemente permanece. Se añaden también «pamādo maccuno padaṃ» (Dh. 16) y «tiṇṇo pāraṅgato ahu» (Dh. 72), los otros dos de §23. Las dos formas de Nandisena se conservan, con nota que explica en qué sentido ilustran la clase. De 263 formas se pasa a 266.';
-(function(){
-  const M=['enero','febrero','marzo','abril','mayo','junio','julio','agosto',
-           'septiembre','octubre','noviembre','diciembre'];
+const VERSION = '4.1', VERSION_DATE = '2026-12-22';
+const VERSION_NOTE_EN = 'English edition of the page, as a draft not yet reviewed by IEBH: the rules, the notes and the interface; the suttas come from the English chapter.';
+const VERSION_NOTE = 'La página tiene edición inglesa, en borrador: las reglas, las notas y los mandos; los aforismos salen del capítulo inglés. Antes, en la versión 4.0: Cada clase enseña ahora cuándo se aplica: las 22 notas del documento de Bhikkhu Nandisena, con sus excepciones; las más largas van plegadas. Se añaden los catorce cambios de consonante que §20 da por división del sutta, en las clases, en el aforismo y en las formas, con su referencia. La búsqueda mira también las notas. Se corrigen erratas de los enunciados y «chāyā ’va», que iba sin el primer diacrítico. Antes, en la versión 3.9: El índice lateral se puede apartar también en pantalla ancha, como en Paradigmas y Raíces: el botón ☰ —en la barra de controles y en la esquina del propio índice— la pliega y el texto ocupa su sitio, y el mismo ☰ de la esquina, que se queda quieto, la devuelve. En pantalla estrecha el ☰ sigue sacándola por encima, como antes. Sin cambios en las reglas ni en las formas. Antes, en la versión 3.8: El árbol del IEBH aparece también en la cabecera, junto a «Kaccāyana · Rūpasiddhi · Saddanīti»: va como marca de quien publica el sitio, no como pie de esa línea. El imagotipo completo sigue en el pie. Antes, en la versión 3.7: Aparece en el pie el imagotipo del Instituto de Estudios Buddhistas Hispano, junto a la licencia, en las dos versiones del manual de marca: granate sobre claro y blanca sobre oscuro. Arriba no se pone, porque esa línea nombra a Kaccāyana, Rūpasiddhi y Saddanīti, no al instituto. El sitio estrena también icono de pestaña. Antes, en la versión 3.6: Los saltos desde la barra lateral y desde las referencias §N son ya inmediatos cuando el destino queda lejos: el desplazamiento animado recorría toda la vista y tardaba segundos. Se anima sólo dentro de dos pantallas de distancia, que es donde ayuda a situarse; igual el botón «↑». Sin cambios en las reglas ni en las formas. Antes, en la versión 3.5: Pakati 2 ilustraba la clase con «bhadro kasā-m-iva», donde lo que se ve es la ‘m’ que §35 inserta, no la vocal que persiste: en la entrada, la ‘ā’ de «kasā» va seguida de vocal, y sólo queda ante consonante después de la inserción. La clase encabeza ahora con «Manopubbaṅgamā dhammā» (Dh. 13), el ejemplo que el propio §23 da en el Sandhi-kappa, donde la vocal simplemente permanece. Se añaden también «pamādo maccuno padaṃ» (Dh. 16) y «tiṇṇo pāraṅgato ahu» (Dh. 72), los otros dos de §23. Las dos formas de Nandisena se conservan, con nota que explica en qué sentido ilustran la clase. De 263 formas se pasa a 266. La consonante insertada va entre guiones a los dos lados (pa-g-eva, putha-g-eva) y la forma va unida cuando el sandhi alarga o cambia la vocal siguiente (tyāhaṃ, nopeti).';
+function pintarVersion(){
+  const M = tr(['enero','febrero','marzo','abril','mayo','junio','julio','agosto',
+                'septiembre','octubre','noviembre','diciembre'],
+               ['January','February','March','April','May','June','July','August',
+                'September','October','November','December']);
   const [y,m,d] = VERSION_DATE.split('-').map(Number);
-  const largo = `${d} de ${M[m-1]} de ${y}`;
-  const tip = `Versión ${VERSION} · ${largo} · ${VERSION_NOTE}`;
+  const largo = tr(`${d} de ${M[m-1]} de ${y}`, `${d} ${M[m-1]} ${y}`);
+  const nota = tr(VERSION_NOTE, VERSION_NOTE_EN), rotulo = tr('Versión', 'Version');
+  const tip = `${rotulo} ${VERSION} · ${largo} · ${nota}`;
   const b = document.getElementById('vbadge');
   b.setAttribute('data-tip', tip); b.setAttribute('aria-label', tip);
   b.innerHTML = `v${VERSION}<time datetime="${VERSION_DATE}">${VERSION_DATE}</time>`;
   document.getElementById('vfoot').innerHTML =
-    `<strong>Versión ${VERSION}</strong> — <time datetime="${VERSION_DATE}">${largo}</time>. ${esc(VERSION_NOTE)}`;
-})();
+    `<strong>${rotulo} ${VERSION}</strong> — <time datetime="${VERSION_DATE}">${largo}</time>. ${esc(nota)}`;
+}
 
 /* ---------- tema ---------- */
 const store = {
@@ -689,20 +803,21 @@ const KANDA = [[1,11,'Paṭhama-kaṇḍa'],[12,22,'Dutiya-kaṇḍa'],[23,29,'T
                [30,41,'Catuttha-kaṇḍa'],[42,51,'Pañcama-kaṇḍa']];
 const CATS = [['sara','Sara-sandhi'],['byanjana','Byañjana-sandhi'],
               ['niggahita','Niggahīta-sandhi'],['pakati','Pakati-sandhi']];
-(function(){
-  let h = '<h3>Clases</h3>';
+function pintarIndice(){
+  let h = `<h3>${tr('Clases','Classes')}</h3>`;
   CATS.forEach(([id,name]) => {
     const n = DATA.rules.filter(r => r.sec === id).length;
-    h += `<a href="#" data-go="rule:${id}"><b>${n}</b>${name}</a>`;
+    h += `<a href="#" data-go="rule:${id}"><b>${n}</b>${tr(name, name.replace('īta', 'ita'))}</a>`;
+    if(id === 'byanjana') h += `<a href="#cambios20" data-go="c20:"><b>14</b>${tr('Cambios de consonante','Consonant changes')}, §20</a>`;
   });
   KANDA.forEach(([a,b,name]) => {
     h += `<h3>${name} · §${a}–§${b}</h3>`;
-    DATA.suttas.filter(s => s.kac >= a && s.kac <= b).forEach(s => {
+    LS().filter(s => s.kac >= a && s.kac <= b).forEach(s => {
       h += `<a href="#s${s.kac}" data-go="sutta:${s.kac}"><b>§${s.kac}</b>${esc(s.pali)}</a>`;
     });
   });
   document.getElementById('sbnav').innerHTML = h;
-})();
+}
 
 const sidebar = document.getElementById('sidebar'), scrim = document.getElementById('scrim');
 const closeSb = () => { sidebar.classList.remove('open'); scrim.classList.remove('on'); };
@@ -717,8 +832,8 @@ function pintarBarra(oculta){
   document.documentElement.classList.toggle('sin-barra', oculta);
   const b = document.getElementById('burger');
   b.setAttribute('data-tip', oculta
-    ? 'Mostrar otra vez el índice al lado del texto.'
-    : 'Aparta el índice y el texto ocupa su sitio.');
+    ? tr('Mostrar otra vez el índice al lado del texto.', 'Show the index beside the text again.')
+    : tr('Aparta el índice y el texto ocupa su sitio.', 'Puts the index aside and the text takes its place.'));
   /* aria-label y aria-expanded de los tres ☰ los pone cabecera.js
      (rotularIndice), que sabe también si el cajón del teléfono está
      abierto. */
@@ -761,6 +876,9 @@ document.getElementById('sbnav').addEventListener('click', e => {
     // Por identificador, no por el texto: «byanjana» no casa con «byañjana».
     const h = document.querySelector(`.sec[data-sec="${id}"]`);
     saltarA(h || document.body, 'start');
+  } else if(kind === 'c20'){
+    setTab('reglas'); render();
+    saltarA(document.getElementById('cambios20'), 'start');
   } else {
     setTab('aforismos'); render();
     const el = document.getElementById('s' + id);
@@ -794,7 +912,37 @@ document.getElementById('sbnav').addEventListener('click', e => {
   if(window.ResizeObserver) new ResizeObserver(medir).observe(barra);
 })();
 
-render();
+/* ---------- español / inglés ----------
+   #en-btn va oculto: lo acciona la barra común del sitio (cabecera.js). La
+   preferencia se comparte con las demás páginas (clave pali_lang). */
+function idioma(v){
+  EN = v;
+  document.body.classList.toggle('en', v);
+  document.documentElement.lang = v ? 'en' : 'es';
+  document.getElementById('en-btn').setAttribute('aria-pressed', v);
+  document.title = tr('Sandhi · Combinación eufónica en pāḷi', 'Sandhi · Euphonic combination in Pāḷi');
+  const c = document.getElementById('q');
+  c.placeholder = tr('Buscar regla, aforismo o forma — «tathupamam», «niggahita», «elide»…',
+                     'Search rule, sutta or form — “tathupamam”, “niggahita”, “elided”…');
+  c.setAttribute('aria-label', tr('Buscar', 'Search'));
+  const pon = (id, a, es, en) => document.getElementById(id).setAttribute(a, tr(es, en));
+  pon('theme', 'aria-label', 'Cambiar tema', 'Change theme');
+  pon('theme', 'title', 'Claro / oscuro', 'Light / dark');
+  pon('top-btn', 'aria-label', 'Volver al inicio', 'Back to top');
+  pon('top-btn', 'title', 'Volver al inicio', 'Back to top');
+  pon('volver', 'aria-label', 'Volver', 'Back');
+  pon('volver-barra', 'data-tip', 'Mostrar otra vez el índice al lado del texto.', 'Show the index beside the text again.');
+  pon('sbclose', 'data-tip', 'Aparta el índice y el texto ocupa su sitio. El ☰ se queda en su sitio para devolverlo.',
+      'Puts the index aside and the text takes its place. The ☰ stays where it is, to bring it back.');
+  if(marca) volver.textContent = tr('\u2190 Volver a ', '\u2190 Back to ') + NOMBRE[marca.view][v ? 1 : 0];
+  pintarBarra(document.documentElement.classList.contains('sin-barra'));
+  document.querySelectorAll('#hero .ref').forEach(x => x.textContent.includes(tr('ME','EM')) && (x.textContent = tr('· EM','· ME')));
+  hideTip(); indices(); pintarIndice(); pintarVersion(); render();
+}
+document.getElementById('en-btn').onclick = () => {
+  idioma(!EN); store.set('pali_lang', EN ? 'en' : 'es');
+};
+idioma(store.get('pali_lang') === 'en');
 </script>
 </body>
 </html>

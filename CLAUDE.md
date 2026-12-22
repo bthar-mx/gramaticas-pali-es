@@ -313,11 +313,26 @@ speech), que están en su apéndice, `docs/fuentes/nandisena-apendice-sandhi-en.
 
 ## Estado de recursos/sandhi
 
-La referencia interactiva de sandhi (`/recursos/sandhi/`, v3.5) se arma con
-`herramientas/generar_sandhi.py` a partir de tres piezas:
+La referencia interactiva de sandhi (`/recursos/sandhi/`, v4.1) se arma con
+`herramientas/generar_sandhi.py` a partir de estas piezas:
 `recursos/sandhi/plantilla.html` (maquetado y lógica),
-`recursos/sandhi/reglas.json` (49 reglas y 266 formas) y
-`kaccayana/01-sandhi-kappa.md` (los 51 aforismos).
+`recursos/sandhi/reglas.json` (49 reglas y 266 formas),
+`recursos/sandhi/notas-combinacion-eufonica.json` (las 22 notas y los
+enunciados del documento de Bhikkhu Nandisena: cuándo se aplica cada regla),
+`recursos/sandhi/condiciones.json` (rótulos, erratas y grafías que se corrigen
+al generar) y `kaccayana/01-sandhi-kappa.md` (los 51 aforismos y los catorce
+cambios de §20, que se cotejan con `suttavibhaga.json`).
+
+**Edición inglesa** (borrador, 2026-12-22, sin revisar por el IEBH): los
+aforismos salen de `kaccayana/01-sandhi-kappa.en.md`; las reglas y las notas,
+de `recursos/sandhi/ingles.json`; los mandos, de la plantilla (`tr(es, en)` y
+`.i-es`/`.i-en`). El generador se detiene si a una cadena le falta el inglés:
+quien cambie una regla o una nota en español cambia también su inglés.
+
+**Las correcciones de la página van en `condiciones.json`**, no en
+`reglas.json` ni en la transcripción: `reglas.json` lo usa también el
+solucionador. Lo de Saddanīti (paso 2) es privado hasta el 1-1-2027 y está en
+`docs/privado/sandhi-pagina/`.
 
 ### Procedencia de cada secuencia
 

@@ -27,7 +27,7 @@ const NASALES = "ṅñṇnm";
 const MARCAS = "’'-";
 
 // El estado que en Python vive en `_cache`. Se llena con `iniciar()`.
-const _cache = { lexico: null, nipata: new Set(), lexicoBanco: new Set(),
+const _cache = { lexico: null, nipata: new Set(), upasagga: new Set(), lexicoBanco: new Set(),
                  banco: new Map(), canon: new Set(), huella: null };
 
 function partirComponentes(t) {
@@ -45,7 +45,7 @@ function partirComponentes(t) {
 // —`putha`, `vipali`, `ani`, `chayo`…—. Ese añadido hace circular la medida
 // del banco, y así está dicho en el informe; el número que vale es el del
 // corpus, que estas voces no tocan.
-function iniciar({ formasCanon, lexico, reglas, tablas, listas, huella,
+function iniciar({ formasCanon, cuentasCanon, lexico, reglas, tablas, listas, huella,
                    casos }) {
     // El léxico base: o una lista de formas crudas (`formasCanon`, se cotejan
     // acá), o un objeto con `.has()` sobre formas YA cotejadas — el léxico
@@ -66,12 +66,12 @@ function iniciar({ formasCanon, lexico, reglas, tablas, listas, huella,
         if (!_cache.banco.has(k)) _cache.banco.set(k, []);
         _cache.banco.get(k).push(entrada);
     };
-    reglas.ce.forEach((c, i) => meter(c.f, {
+    reglas.ce.map(OP.conGrafia).forEach((c, i) => meter(c.f, {
         dato: c, archivo: "recursos/sandhi/reglas.json",
         clave: `ce[${i}]` }));
     if (tablas) {
         tablas.filas.forEach((fila, i) => {
-            (fila.secuencias || []).forEach((s, j) => {
+            (fila.secuencias || []).map(OP.conGrafia).forEach((s, j) => {
                 // La clave es la forma RESULTANTE (em o forma_final), no la
                 // inicial: el banco se consulta por lo que el lector pega.
                 const f = s.em || s.forma_final;
@@ -112,12 +112,24 @@ function iniciar({ formasCanon, lexico, reglas, tablas, listas, huella,
     // solo-canon por decisión del Venerable (2026-08-28).
     _cache.canon = new Set();
     _cache.nipata = new Set((listas ? listas.nipata : []).map(cotejo));
+    _cache.upasagga = new Set(((listas && listas.upasagga) || []).map(cotejo));
     _cache.huella = huella === undefined ? null : huella;
     // Las cuentas del canon, si el léxico las trae (léxico fragmentado):
     // árbitro de la señal «posible» de la etapa 3. Con un Set de formas
     // (arnés de la etapa 1) no hay cuentas y la señal «posible» calla.
     _cache.frecuencia = typeof base.frecuencia === "function"
         ? q => base.frecuencia(q) : () => 0;
+    // Con una lista de formas crudas, las cuentas llegan aparte
+    // (`cuentasCanon`, forma → veces) y se suman por forma de cotejo, como
+    // en el Python: el orden de las lecturas las usa.
+    if (cuentasCanon) {
+        const suma = new Map();
+        for (const [f, n] of Object.entries(cuentasCanon)) {
+            const q = cotejo(f);
+            suma.set(q, (suma.get(q) || 0) + n);
+        }
+        _cache.frecuencia = q => suma.get(q) || 0;
+    }
     // El testigo del DPD (decisión del IEBH, 2026-08-28): sólo se enciende
     // si el léxico lo declara (`conDpd`) — con fragmentos sin la marca,
     // «no figura en el DPD» sería verdad de todo. Con un Set de formas
@@ -147,6 +159,11 @@ function descomposicion(_voz) { return []; }
 // haber producido ese prefijo y ese sufijo. No decide: enumera. Filtra el
 // léxico, y decide la recomposición.
 
+// El prefijo que dejan, ya cambiado, las voces con cadena propia.
+const ANTES_DE = { "paṭ": ["pati"], "sā": ["saṃ"], "app": ["api"],
+    payir: ["pari"], by: ["vi"], dubb: ["du"], sad: ["saka"], man: ["mano"],
+    manu: ["mano"] };
+
 function vecinosA(pre) {
     const v = new Set([pre]);
     if (pre) {
@@ -175,6 +192,20 @@ function vecinosA(pre) {
         if ("ṅñṇnml".includes(ult)) v.add(pre.slice(0, -1) + "ṃ");
         if (pre.endsWith("cc") || pre.endsWith("c"))
             v.add(pre.replace(/c+$/u, "") + "ti");  // §19: «ti» quedó en «c»
+        // Las cadenas del 2026-12-22 (operaciones.js).
+        for (const x of ANTES_DE[pre] || []) v.add(x);
+        if (ult === "ṃ") v.add(pre.slice(0, -1));          // §37
+        if (ult === "p") v.add(pre.slice(0, -1) + "ṃ");    // §31 y «ca» de §35
+        if (pre.endsWith("vh")) v.add(pre.slice(0, -2) + "hu");  // §18 y §51
+        if (ult === "y" && pre.length > 2 && !VOCALES.includes(pre.slice(-2, -1))) {
+            const c = pre.slice(-2, -1);                   // §21 y «ca» de §41
+            v.add(pre.slice(0, -1) + c + "i"); v.add(pre.slice(0, -1) + c + "ī");
+        }
+        for (const [conj, nueva] of Object.entries(OP.CONJUNTAS)) {
+            if (!pre.endsWith(nueva[0] + nueva)) continue;  // §269
+            const base = pre.slice(0, -1 - nueva.length) + conj.slice(0, -1);
+            v.add(base + "i"); v.add(base + "ī");
+        }
         // §51: transposición de r, h, n — los dos saltos que el banco
         // atestigua. Sin esto, de «anabhineyya» nunca se propone «na».
         for (let i = 0; i < pre.length; i++) {
@@ -206,6 +237,8 @@ function vecinosB(suf) {
         if (suf.length > 1
             && ["kk", "cc", "ṭṭ", "tt", "pp"].includes(suf.slice(0, 2)))
             v.add(suf.slice(1));
+        if (suf.startsWith("kkh") || suf.startsWith("pph"))
+            v.add(suf[0] + suf.slice(3));      // §28 y «ca» de §20: nikkhamati
         if ("yvmdntrlhg".includes(suf[0]))
             v.add(suf.slice(1));               // se insertó una consonante (§35)
         if (suf[0] === "ḷ")
@@ -252,7 +285,9 @@ function letraAjena(n, pasos) {
     const letra = OP.LETRA_SUST[n];
     for (const paso of pasos) {
         if (!paso.trimEnd().endsWith(marca)) continue;
-        const solas = sinAnotacion(paso).split(/\s+/u)
+        // La penúltima ficha es la que sustituye; la primera puede ser una
+        // «v» que es de la voz («vi añjanaṃ»: «v y añjanaṃ»).
+        const solas = sinAnotacion(paso).split(/\s+/u).slice(1)
             .filter(x => x === "y" || x === "v");
         if (solas.length && !(solas.length === 1 && solas[0] === letra))
             return true;
@@ -317,7 +352,10 @@ function forward(n, a, b, F) {
 const ORDEN = [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 25, 26, 27, 28, 29,
     31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 44, 45, 48, 49, 50, 51,
     79, 183, 269, "17+25", "18+25", "21+25", "35+26", "38+12", "38+13",
-    "31vā", "35nota9", "S49"];
+    "31vā", "35nota9", "S49",
+    "21+41ca", "49anta+13", "12+48", "39+25", "12+28", "18+51", "35+51",
+    "21+20ca", "28+20ca", "31+35ca", "35+28+20ca", "35+25", "12+35ca",
+    "26+28"];
 
 // ── Filtros de voces ────────────────────────────────────────────────────
 
@@ -368,6 +406,143 @@ function cmpLista(a, b) {
     return a.length - b.length;
 }
 
+// ── El orden de las lecturas (2026-12-22) ───────────────────────────────
+// El orden anterior miraba tres cosas: si las dos voces están en el
+// diccionario, si la segunda es nipāta y el número del aforismo. No miraba
+// cuántas veces trae la edición cada voz, y por eso «honta + iti» (0 veces)
+// salía antes que «honti + iti» (9.505). Ahora cada división recibe un
+// número: la suma de lo que se ve en las dos voces y del aforismo que las
+// une. Los pesos se ajustaron con la mitad de las junturas ya resueltas por
+// el IEBH y se midieron con la otra mitad. ORDENA Y NADA MÁS: ninguna lectura
+// se añade ni se quita por él, y ser la primera no la hace lectura del canon.
+//   frecA, frecB, frecMenor   ln(1 + veces en la edición) de cada voz
+//   sinFrecA, sinFrecB        la edición no trae la voz suelta
+//   dicA, dicB                la voz figura en el diccionario
+//   noSuelta, frecCola        primera voz admitida sólo por su cola
+//   unaLetra, dosLetras       primera voz de una letra; segunda de dos
+//   itiBreve                  «iti» tras vocal que quedó breve («gacchati»)
+//   otraClase                 «iti», «api»: la vocal escrita no es la de la voz
+//   finA … finO               vocal final que §12, §14 o §15 hacen desaparecer
+//   largaIgual                §15 con vocales de la misma clase
+//   tema                      frecuencia del tema en «a» por sus otras formas
+//   ss269, dup                §269 con «ss»; §28 y §29 sin upasagga delante
+//   cadenaB                   la segunda voz ya son dos («ceva», «evāyaṃ»)
+//   inser35, otra35           consonante de §35 que el aforismo muestra, o no
+const PESO_RASGO = {
+    frecA: 0.21, frecB: 0.36, sinFrecA: -0.6, sinFrecB: 1.11, dicA: 2.66,
+    dicB: 0.58, nipata: 4.16, upasagga: 2.24, noSuelta: -0.41,
+    frecCola: 0.39, unaLetra: -0.27, dosLetras: -3.37, frecMenor: 0.37,
+    itiBreve: -3.29, otraClase: -2.46, finA: -0.78, finI: -0.76,
+    finU: -0.46, finE: -2.23, finO: -2.22, largaIgual: 2.02, tema: 0.27,
+    ss269: -1.58, dup: -0.94, cadenaB: 3.72, inser35: 5.04, otra35: -3.02,
+};
+const PESO_SUTTA = {
+    "12": 0, "13": -1.03, "14": -0.91, "15": -1.32, "16": -1.95,
+    "17": 0.87, "18": 0.87, "19": 0.29, "20": 0.29, "21": 0.87, "22": 0.29,
+    "25": -4.52, "26": -4.48, "27": -1.07, "28": 0.39, "29": 0.39,
+    "31": 1.77, "32": 1.77, "33": 1.77, "34": 1.26, "35": -1.6,
+    "36": -3.69, "37": -1.28, "38": -3.01, "39": -5.45, "40": -0.01,
+    "41": -0.01, "44": 0.29, "45": 0.29, "48": -1.23, "49": 0, "50": -0.83,
+    "51": -3.2, "79": -1.38, "183": 2.08, "269": 1.59, "17+25": 0.2,
+    "18+25": 0.2, "21+25": 0.2, "31vā": 0, "35+26": -4.39, "35nota9": 0,
+    "38+12": -3.01, "38+13": -3.01, "S49": 0.38, "21+41ca": -1.41,
+    "49anta+13": -1.41, "12+48": -1.41, "39+25": -1.41, "12+28": -1.41,
+    "18+51": -1.41, "35+51": -1.41, "21+20ca": -1.41, "28+20ca": -1.41,
+    "31+35ca": -1.41, "35+28+20ca": -1.41, "35+25": -1.41,
+    "12+35ca": -1.41, "26+28": -1.41,
+};
+const CLASE_ORDEN = { a: "a", "ā": "a", i: "i", "ī": "i", u: "u", "ū": "u",
+                      e: "e", o: "o" };
+const FIN_ORDEN = { "ā": "finA", i: "finI", "ī": "finI", u: "finU", "ū": "finU",
+                    e: "finE", o: "finO" };
+
+// La consonante que §35 inserta tras cada voz, según los ejemplos del propio
+// aforismo y las secuencias del banco («puna-r-eti», «tasmā-t-iha»…).
+const INSERCION_35 = {
+    "na": "y", "yathā": "y", "bhantā": "v", "lahu": "m", "garu": "m",
+    "kasā": "m", "sammā": "d", "manasā": "d", "atta": "d", "ciraṃ": "n",
+    "ito": "n", "yasmā": "t", "tasmā": "t", "ajja": "t", "sabbhi": "r",
+    "āragge": "r", "sāsapo": "r", "cha": "ḷ", "sa": "ḷ", "catu": "r",
+    "du": "rv", "su": "v", "puna": "r", "saki": "d", "so": "y", "u": "d",
+    "ni": "r", "vi": "y", "pari": "y", "ava": "y", "ti": "v",
+};
+// Segundas voces que ya son dos: «ca + eva», «eva + ayaṃ».
+const CADENA_B = ["ceva", "evāyaṃ", "cāyaṃ", "neva", "yeva", "evetaṃ", "cetaṃ", "evassa",
+    "cassa"];
+
+function puntaje(F, a, b, suttas, cola) {
+    // El número de una división, en millonésimas y entero, para que el
+    // Python y el JS ordenen igual.
+    const P = PESO_RASGO, dic = _cache.esDpd;
+    const la = Math.log(1 + _cache.frecuencia(a));
+    const lb = Math.log(1 + _cache.frecuencia(b));
+    let t = P.frecA * la + P.frecB * lb + P.frecMenor * Math.min(la, lb);
+    if (lb === 0) t += P.sinFrecB;
+    if (cola) t += P.noSuelta + P.frecCola * Math.log(1 + _cache.frecuencia(cola));
+    else if (la === 0) t += P.sinFrecA;
+    if (dic && dic(a)) t += P.dicA;
+    if (dic && dic(b)) t += P.dicB;
+    if (_cache.nipata.has(b)) t += P.nipata;
+    if (_cache.upasagga.has(a)) t += P.upasagga;
+    if (a.length <= 1) t += P.unaLetra;
+    if (b.length <= 2) t += P.dosLetras;
+    const ult = a.slice(-1), escrita = F.slice(-3, -2);
+    if (b === "iti" && F.endsWith("ti") && ["a", "i", "u"].includes(escrita))
+        t += P.itiBreve;
+    if ((b === "iti" || b === "api") && CLASE_ORDEN[escrita]
+        && CLASE_ORDEN[ult] && CLASE_ORDEN[escrita] !== CLASE_ORDEN[ult])
+        t += P.otraClase;
+    if (suttas.some(n => n === 12 || n === 14 || n === 15) && FIN_ORDEN[ult])
+        t += P[FIN_ORDEN[ult]];
+    if (suttas.includes(15) && CLASE_ORDEN[ult] === CLASE_ORDEN[b[0]])
+        t += P.largaIgual;
+    if (a.length > 2 && ult === "a") {
+        // Un tema en «a» casi no aparece suelto: se mira cuánto aparecen su
+        // nominativo y su acusativo.
+        const raiz = a.slice(0, -1);
+        const lt = Math.log(1 + Math.max(_cache.frecuencia(raiz + "o"),
+                                         _cache.frecuencia(raiz + "aṃ")));
+        t += P.tema * Math.max(0, lt - la);
+    }
+    const n0 = a.length, solo = (...xs) => suttas.every(n => xs.includes(n));
+    if (solo(269) && F.slice(Math.max(0, n0 - 3), n0 + 1).includes("ss"))
+        t += P.ss269;
+    if (solo(28, 29) && !_cache.upasagga.has(a)) t += P.dup;
+    if (CADENA_B.includes(b)) t += P.cadenaB;
+    if (suttas.includes(35) || suttas.includes("35+26")) {
+        const letra = F.slice(n0, n0 + 1);
+        if (letra && (INSERCION_35[a] || "").includes(letra)) t += P.inser35;
+        else if (solo(35) && !"yv".includes(letra)) t += P.otra35;
+    }
+    t += Math.max(...suttas.map(n => PESO_SUTTA[String(n)]));
+    return Math.floor(t * 1e6 + 0.5);
+}
+
+function ordenar(F, lecturas, antes = () => 0) {
+    // De mayor a menor puntaje; las lecturas de una misma división van
+    // juntas, y dentro de ella primero el aforismo de más peso.
+    const clave = x => x.componentes.map(cotejo).join("+");
+    const grupos = new Map();
+    for (const x of lecturas) {
+        const k = clave(x);
+        if (!grupos.has(k)) grupos.set(k, { suttas: [], cola: null });
+        const g = grupos.get(k);
+        g.suttas.push(x.sutta);
+        if (x.cola_atestiguada) g.cola = x.cola_atestiguada;
+    }
+    for (const [k, g] of grupos) {
+        const [a, b] = k.split("+");
+        g.puntos = puntaje(F, a, b, g.suttas, g.cola);
+    }
+    const puntos = x => grupos.get(clave(x)).puntos;
+    return lecturas.sort((x, y) =>
+        (antes(x) - antes(y))
+        || (puntos(y) - puntos(x))
+        || cmpLista(x.componentes, y.componentes)
+        || (PESO_SUTTA[String(y.sutta)] - PESO_SUTTA[String(x.sutta)])
+        || cmpStr(String(x.sutta), String(y.sutta)));
+}
+
 // ── Proponer: de la forma a los componentes ─────────────────────────────
 
 function proponer(F, unaVoz = true, compuestos = false) {
@@ -409,33 +584,66 @@ function proponer(F, unaVoz = true, compuestos = false) {
             }
         }
     }
+    if (unaVoz) out.push(...proponerEnclitica(F));
     // En solo-canon `descomposicion()` calla siempre: el primer criterio del
-    // orden (coincidir con el DPD) no mueve nada, y queda el de nipāta.
+    // orden (coincidir con el DPD) no mueve nada, y queda el puntaje.
     const dpd = new Set();
     for (const d of descomposicion(F)) {
         for (let i = 0; i < d.length - 1; i++)
             dpd.add(cotejo(d[i]) + "+" + cotejo(d[i + 1]));
         dpd.add(cotejo(d[0]) + "+" + cotejo(d.slice(1).join("")));
     }
-    const nip = _cache.nipata;
-    const claveDpd = x => dpd.has(x.componentes.map(cotejo).join("+")) ? 0 : 1;
-    // Con el testigo encendido, una lectura cuyas DOS piezas figuran en el
-    // diccionario va antes que una con piezas que sólo el corpus atestigua:
-    // `na + atthi` antes que `natti + hi`. Ordenación, no análisis.
-    const dic = _cache.esDpd;
-    const claveDic = dic
-        ? (x => x.componentes.every(y => dic(cotejo(y))) ? 0 : 1)
-        : (() => 0);
-    const claveNip = x =>
-        nip.has(cotejo(x.componentes[x.componentes.length - 1])) ? 0 : 1;
-    out.sort((x, y) =>
-        (claveDpd(x) - claveDpd(y))
-        || (claveDic(x) - claveDic(y))
-        || (claveNip(x) - claveNip(y))
-        || cmpStr(String(x.sutta), String(y.sutta))
-        || cmpLista(x.componentes, y.componentes));
+    ordenar(F, out,
+        x => dpd.has(x.componentes.map(cotejo).join("+")) ? 0 : 1);
     for (const x of out)
         if (dpd.has(x.componentes.map(cotejo).join("+"))) x.dpd = true;
+    return out;
+}
+
+// Las partículas que se pegan a cualquier voz. Con ellas, y sólo con ellas,
+// se admite una primera voz que la edición no trae suelta: un compuesto
+// largo del comentario, con la cola atestiguada («kāyānupassanākārassa»,
+// por «kārassa»).
+const ENCLITICAS = ["iti", "api", "eva", "ca", "iva"];
+
+function colaAtestiguada(a) {
+    // La cola más larga de la voz que el léxico trae, con seis letras o más
+    // y dejando delante tres como mínimo; o null.
+    for (let i = 3; i <= a.length - 6; i++)
+        if (_cache.lexico.has(a.slice(i))) return a.slice(i);
+    return null;
+}
+
+function proponerEnclitica(F) {
+    if (!_cache.esDpd || _cache.esDpd(F) || F.length < 11) return [];
+    const lex = _cache.lexico, out = [], vistas = new Set();
+    for (let i = F.length - 5; i < F.length; i++) {
+        const B = vecinosB(F.slice(i));
+        for (const b of ENCLITICAS) {
+            if (!B.has(b)) continue;
+            for (const a of vecinosA(F.slice(0, i))) {
+                // «…ñca» y «…mpi» ya son dos voces: «…ṃ + ceva» es la división.
+                if (/(ñca|mpi)$/u.test(a)) continue;
+                if (a.length < 9 || lex.has(a)
+                    || !(VOCALES + "ṃ").includes(a[a.length - 1])) continue;
+                const cola = colaAtestiguada(a);
+                if (!cola) continue;
+                for (const n of ORDEN) {
+                    const k = a + "\u0000" + b + "\u0000" + String(n)
+                        + typeof n;
+                    if (vistas.has(k) || cotejo(a) + b === F) continue;
+                    vistas.add(k);
+                    if (RUIDOSAS.has(n)) continue;
+                    const pasos = forward(n, a, b, F);
+                    if (!pasos || !bienFormada(pasos)) continue;
+                    out.push({ componentes: [a, b], sutta: n, pasos,
+                               reconstruida: F, recompone: true,
+                               procedencia: "propuesta automática",
+                               cola_atestiguada: cola });
+                }
+            }
+        }
+    }
     return out;
 }
 
@@ -492,13 +700,7 @@ function proponerEnMarca(voz) {
             }
         }
     }
-    const nip = _cache.nipata;
-    const claveNip = x =>
-        nip.has(cotejo(x.componentes[x.componentes.length - 1])) ? 0 : 1;
-    out.sort((x, y) =>
-        (claveNip(x) - claveNip(y))
-        || cmpStr(String(x.sutta), String(y.sutta))
-        || cmpLista(x.componentes, y.componentes));
+    ordenar(F, out);
     return out;
 }
 
@@ -648,7 +850,8 @@ function porQueNo(voz, k) {
 // acortar (§25, §26), duplicar (§28, §29) e insertar (§35, §37) producen
 // lecturas verificadas sobre flexiones corrientes. La lectura se publica
 // igual; lo que no hace es, por sí sola, encender la señal.
-const RUIDOSAS = new Set([25, 26, 28, 29, 35, 37, "35+26", "35nota9"]);
+const RUIDOSAS = new Set([25, 26, 28, 29, 35, 37, "35+26", "35nota9",
+    "28+20ca", "31+35ca", "26+28"]);
 
 function solucionar(voz) {
     // Resuelve, y completa la señal con lo que las lecturas permiten decir

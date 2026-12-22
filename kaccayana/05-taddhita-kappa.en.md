@@ -8,7 +8,7 @@
 
 **344\. 361\. Vā ṇ’ apacce (752).** \[Vā \+ ṇa \+ apacce, 3\]
 
-**Ṇa**paccayo hoti vā “tass’ āpaccam” icc etasmiṃ atthe.
+**Ṇa**paccayo hoti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Vasiṭṭhassa apaccaṃ Vāsiṭṭho (Vin. ii, 11; D. i, 225; iii, 66), Vasiṭṭhassa apaccaṃ vā. Vasiṭṭhassa apaccaṃ Vāsiṭṭhī. Vasiṭṭhassa apaccaṃ Vāsiṭṭhaṃ. Evaṃ Bhāradvājo (D. i, 225; M. i, 47; A. ii, 197), Bhāradvājī, Bhāradvājaṃ. Gotamo (Vin. i, 1), Gotamī (M. iii, 296; a. iii, 101), Gotamaṃ (D. i, 236). Vāsudevo (JA. iv, 81), Vāsudevī, Vāsudevaṃ. Bāladevo (JA. iv, 81), Bāladevī, Bāladevaṃ. Vesāmitto (D. i, 97; A. ii, 197), Vesamittī, Vesāmittaṃ.
 
@@ -16,7 +16,7 @@ Vasiṭṭhassa apaccaṃ Vāsiṭṭho (Vin. ii, 11; D. i, 225; iii, 66), Vasi�
 
 Optionally, [there is] ‘ṇa’ in [the meaning of] offspring.
 
-Optionally, there is the suffix ‘ṇa’ in this meaning: “the offspring of him (tass’ āpaccaṃ)”.
+Optionally, there is the suffix ‘ṇa’ in this meaning: “the offspring of him (tassāpaccaṃ)”.
 
 ---
 
@@ -36,7 +36,7 @@ Likewise:
 
 **345\. 366\. Ṇāyana-ṇāna Vacchādito (754).** \[Ṇāyana-ṇāna \+ Vaccha-ādito, 2\]
 
-Tasmā **Vacchā**dito gottagaṇato **ṇāyana-ṇāna**paccayā honti vā “tass’ āpaccam” icc etasmiṃ atthe.
+Tasmā **Vacchā**dito gottagaṇato **ṇāyana-ṇāna**paccayā honti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Vacchassa apaccaṃ Vacchāyano (M. i, 232), Vacchāno, Vacchassa apaccaṃ vā, Vacchassa apaccaṃ Vacchāyanī, Vacchānī, Vacchassa apaccaṃ Vacchāyanaṃ, Vacchānaṃ. Sakaṭassa apaccaṃ Sākaṭāyano, Sākaṭāno, Sakaṭassa apaccaṃ vā, Sākaṭāyanī, Sākaṭānī, Sākaṭāyanaṃ, Sākaṭānaṃ. Evaṃ Kaṇhāyano (D. i, 87, 89), Kaṇhāno, Kaṇhassa apaccaṃ vā, Kaṇhāyanī, Kaṇhānī, Kaṇhāyanaṃ, Kaṇhānaṃ. Aggivessāyano (M. i, 301, 302), Aggivessāno (M. i, 301, 302), Aggivessāyanī, Aggivessānī, Aggivessāyanaṃ, Aggivessānaṃ. Gacchāyano, Gacchāno, Gacchāyanī, Gacchānī, Gacchāyanaṃ, Gacchānaṃ. Kappāyano, Kappāno, Kappāyanī, Kappānī, Kappāyanaṃ, Kappānaṃ. Moggallāyano (V. ii, 11; M. i, 279, 318), Moggallāno (V. ii, 11; M. i, 279, 318), Moggallāyanī, Moggallānī, Moggallāyanaṃ, Moggallānaṃ. Muñcāyano, Muñcāno, Muñcāyanī, Muñcānī, Muñcāyanaṃ, Muñcānaṃ. Saṃghāyano, Saṃghāno, Saṃghāyanī, Saṃghānī, Saṃghāyanaṃ, Saṃghānaṃ. Lomāyano, Lomāno, Lomāyanī, Lomānī, Lomāyanaṃ, Lomānaṃ. Sākamāyano, Sākamāno, Sākamāyanī, Sākamānī, Sākamāyanaṃ, Sākamānaṃ. Nārāyano, Nārāno, Nārāyanī, Nārānī, Nārāyanaṃ, Nārānaṃ. Corāyano, Corāno, Corāyanī, Corānī, Corāyanaṃ, Corānaṃ. Āvasālāyano, Āvasālāno, Āvasālāyanī, Āvasālānī, Āvasālāyanaṃ, Āvasālānaṃ. Dvepāyano, Dvepāno, Dvepāyanī, Dvepānī, Dvepāyanaṃ, Dvepānaṃ. Kuñcāyano, Kuñcāno, Kuñcāyanī, Kuñcānī, Kuñcāyanaṃ, Kuñcānaṃ. Kaccāyano (D. i, 52; M. i, 157; S. i, 68), Kaccāno (D. i, 52; M. i, 157; S. i, 68), Kaccāyanī (JA. iii, 404), Kaccānī (JA. iii, 404), Kaccāyanaṃ, Kaccānaṃ.
 
@@ -75,7 +75,7 @@ Likewise, [with the same six forms each]:
 
 **346\. 367\. Ṇeyyo Kattikādīhi (755).** \[Ṇeyyo \+ Kattika-ādīhi, 2\]
 
-Tehi gottagaṇehi **Kattikā**dīhi **ṇeyya**paccayo hoti vā “tass’ āpaccam” icc etasmiṃ atthe.
+Tehi gottagaṇehi **Kattikā**dīhi **ṇeyya**paccayo hoti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Kattikāya apaccaṃ Kattikeyyo, Kattikāya apaccaṃ vā. Evaṃ Venateyyo (Khu. v, 204), Rohiṇeyyo (JA. iv, 84), Gaṅgeyyo (Khu. v, 54), Kaddameyyo, Nādeyyo, Āleyyo, Āheyyo, Kāmeyyo. Suciyā apaccaṃ Soceyyo, Sāleyyo, Bāleyyo, Māleyyo, Kāleyyo.
 
@@ -111,11 +111,11 @@ Likewise:
 
 **347\. 368\. Ato ṇi vā (756).** \[Ato \+ ṇi \+ vā, 3\]
 
-Tasmā **a**kārato **ṇi**paccayo hoti vā “tass’ āpaccam” icc etasmiṃ atthe.
+Tasmā **a**kārato **ṇi**paccayo hoti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Dakkhassa apaccaṃ Dakkhi, Dakkhassa apaccaṃ vā. Duṇassa apaccaṃ Doṇi (JA. iii, 270), Duṇassa apaccaṃ vā. Evaṃ Vāsavi, Sakyaputti, Nāṭaputti (D. i, 45), Dāsaputti, Dāsavi, Vāruṇi, Gaṇḍi, Bāladevi, Pāvaki, Jenadatti (VinA. i, 171), Buddhi, Dhammi, Saṃghi, Kappi, Anuruddhi.
 
-**Vā ti vikappanatthena ṇika**paccayo hoti “tass’ āpaccam” icc etasmiṃ atthe. Sakyaputtassa apaccaṃ sakyaputtiko. Evaṃ nāṭaputtiko, jenadattiko.
+**Vā ti vikappanatthena ṇika**paccayo hoti “tassāpaccam” icc etasmiṃ atthe. Sakyaputtassa apaccaṃ sakyaputtiko. Evaṃ nāṭaputtiko, jenadattiko.
 
 ---
 
@@ -163,7 +163,7 @@ Likewise:
 
 **348\. 371\. Ṇavo ’pakvādīhi (757).** \[Ṇavo \+ upaku-ādīhi, 2\]
 
-**Upaku** icc evamādīhi **ṇava**paccayo hoti vā “tass’ āpaccam” icc etasmiṃ atthe.
+**Upaku** icc evamādīhi **ṇava**paccayo hoti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Upakussa apaccaṃ Opakavo, Upakussa apaccaṃ vā. Manuno apaccaṃ Mānavo (D. i, 82), Manuno apaccaṃ vā. Bhaggussa apaccaṃ Bhaggavo (M. ii, 242; M. iii, 281), Bhaggussa apaccaṃ vā. Paṇḍussa apaccaṃ Paṇḍavo (JA. ii, 89), Paṇḍussa apaccaṃ vā. Bahussa apaccaṃ Bāhavo, Bahussa apaccaṃ vā.
 
@@ -187,7 +187,7 @@ Examples:
 
 **349\. 372\. Ṇera vidhavādito (758-9).** \[Ṇera \+ vidhava-ādito, 2\]
 
-Tasmā **vidhavā**dito **ṇera**paccayo hoti vā “tass’ āpaccam” icc etasmiṃ atthe.
+Tasmā **vidhavā**dito **ṇera**paccayo hoti vā “tassāpaccam” icc etasmiṃ atthe.
 
 Vidhavāya apaccaṃ vedhavero (Khu. vi, 327), vidhavāya apaccaṃ vā. Bandhukiyā apaccaṃ bandhukero, bandhukiyā apaccaṃ vā. Samaṇassa apaccaṃ sāmaṇero (Vin. ii, 160; iii, 116), samaṇassa apaccaṃ vā. Evaṃ sāmaṇerī (Vin. ii, 160, 458), sāmaṇeraṃ, nāḷikero, nāḷikerī, nāḷikeraṃ.
 
@@ -349,7 +349,7 @@ Examples:
 
 **352\. 376\. Ṇa rāgā tassedam aññatthesu ca (765).** \[Ṇa \+ rāgā \+ tassa \+ idaṃ \+ aññatthesu \+ ca, 6\]
 
-**Ṇa**paccayo hoti vā rāgamhā “tena rattaṃ” icc etasmiṃ atthe, “tass’ edaṃ” aññatthesu ca.
+**Ṇa**paccayo hoti vā rāgamhā “tena rattaṃ” icc etasmiṃ atthe, “tassedaṃ” aññatthesu ca.
 
 Kasāvena rattaṃ vatthaṃ kāsāvaṃ (Khu. i, 14), kasāvena rattaṃ vatthaṃ vā. Evaṃ kosumbhaṃ, hāliddaṃ (Khu. v, 106), pāṭaṅgaṃ,[^3] rattaṅgaṃ, mañjiṭṭhaṃ (M. i, 179), kuṅkumaṃ (DAA. ii, 190).
 
@@ -382,7 +382,7 @@ Udumbarā asmiṃ padese santī ti odumbaro. Sāgarehi nibbatto sāgaro. Sāgala
 
 [There is] ‘ṇa’ after “rāga” (dye), in “this is of that” and in other meanings.
 
-Optionally, there is the suffix ‘ṇa’ after [words with the meaning of] “rāga” (dye), in the meaning of “dyed with that (tena rattaṃ)”, in “this is of that (tass’ edaṃ)” and in other meanings.
+Optionally, there is the suffix ‘ṇa’ after [words with the meaning of] “rāga” (dye), in the meaning of “dyed with that (tena rattaṃ)”, in “this is of that (tassedaṃ)” and in other meanings.
 
 ---
 
@@ -1712,7 +1712,7 @@ Kvaci ādi-majjha-uttara icc etesaṃ dīgha-rassā honti paccayesu ca apaccayes
 
 **Uttaradīgho** tāva: Khantī paramaṃ tapo titikkhā (Khu. i, 41), Añjanāgiri (JA. vii, 162), Koṭarāvanaṃ, aṅgulī icc evamādi.
 
-**Ādirasso** tāva: Pageva (M. i, 188) icc evamādi.
+**Ādirasso** tāva: Pa-g-eva (M. i, 188) icc evamādi.
 
 **Majjherasso** tāva: Sumedhaso (Khu. i, 17) suvaṇṇadharehi[^47] icc evamādi.
 
@@ -1732,7 +1732,7 @@ First, **lengthening of the initial** (ādidīgha): **pākāro** (surrounding wa
 
 **Lengthening of the final** (uttaradīgha): **Khantī** paramaṃ tapo titikkhā (patience is the foremost ascetic practice), **Añjanāgiri** (the Añjanā mountain), **Koṭarāvanaṃ** (the Koṭarā forest), **aṅgulī** (finger), etc.
 
-**Shortening of the initial** (ādirassa): **pageva** (much more), etc.
+**Shortening of the initial** (ādirassa): **pa-g-eva** (much more), etc.
 
 **Shortening of the middle** (majjherassa): **sumedhaso** (wise), **suvaṇṇadharehi** (with torrents of gold), etc.
 

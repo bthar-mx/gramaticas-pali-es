@@ -1,6 +1,6 @@
 // El arnés de la etapa 1 (briefing sesión 30 §6): reproduce en Node la medida
 // del banco en modo solo-canon y compara contra el Python, SECUENCIA POR
-// SECUENCIA. La puerta: 218 de 251 medibles, con las mismas lecturas, los
+// SECUENCIA. La puerta: 229 de 251 medibles, con las mismas lecturas, los
 // mismos pasos y el mismo orden que la referencia.
 //
 //     node nuestro/js/arnes.js
@@ -35,12 +35,13 @@ function main() {
 
     motor.iniciar({
         formasCanon: Object.keys(corpus.formas || {}),
+        cuentasCanon: corpus.formas || {},
         reglas, tablas, listas,
     });
 
     const PAKATI = new Set([23, 24, 30]);
     const filas = [];
-    for (const x of reglas.ce) {
+    for (const x of reglas.ce.map(require("./operaciones").conGrafia)) {
         const comp = motor.partirComponentes(x.comp);
         const escrita = x.f.replace(/’/g, "'").replace(/'/g, "");
         let lect, esperados;

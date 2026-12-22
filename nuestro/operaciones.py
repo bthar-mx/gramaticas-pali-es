@@ -61,6 +61,71 @@ def cot(t):
     return re.sub(r"\s+", "", t).lower().replace("ṁ", "ṃ")
 
 
+# La grafía de la forma «EM» de las entradas guardadas, según la regla del
+# IEBH (2026-12-22): apóstrofo donde se pierde una vocal; guiones a los dos
+# lados de una consonante insertada; todo junto cuando la vocal siguiente se
+# alarga o cambia. Va aquí y no en `recursos/sandhi/`, que es transcripción y está
+# congelado en `banco.sha256`. Clave: el último paso guardado. Donde ese paso
+# es §11 y no había «EM», se añade; si no, se sustituye.
+GRAFIA = {
+    "puthag eva (EM)": "putha-g-eva",  # consonante insertada
+    "pag eva (EM)": "pa-g-eva",
+    "tiyantaṃ (§11)": "ti-y-antaṃ",
+    "tiyaddhaṃ (§11)": "ti-y-addhaṃ",
+    "appassut' āyaṃ (EM)": "appassutāyaṃ",  # vocal alargada
+    "my āyaṃ (EM)": "myāyaṃ",
+    "ty āhaṃ (EM)": "tyāhaṃ",
+    "saddh’ īdha (EM)": "saddhīdha",
+    "n' opeti (EM)": "nopeti",  # la vocal cambia (§14)
+    "n’ opeti (EM)": "nopeti",
+    "pivaṃ bhāgirath’ odakaṃ (EM)": "pivaṃ bhāgirathodakaṃ",
+    "lokassāti (§11)": "lokassā ti",  # excepción del IEBH: como «sādhū ti»
+    "gacchāmīti (§11)": "gacchāmī ti",
+    "vijjūva (§11)": "vijjū ’va",
+    "cattāro 'me (EM)": "cattāro ’me",  # sólo el signo
+    "pañc' indriyāni (EM)": "pañc’ indriyāni",
+    "idh' eva (EM)": "idh’ eva",
+}
+
+
+# Erratas de la transcripción que se corrigen al cargarla, las mismas de la
+# página de sandhi (IEBH, 2026-12-22): «chayā» por «chāyā» (Dhp. 13).
+ERRATAS = [("chayā", "chāyā"), ("chay ā", "chāy ā")]
+
+
+def _sin_errata(t):
+    t = nfc(t)
+    for mal, bien in ERRATAS:
+        t = t.replace(mal, bien)
+    return t
+
+
+def con_grafia(dato):
+    """La entrada guardada, con su forma «EM» en la grafía de la regla.
+
+    Devuelve una copia: lo leído del archivo no se toca."""
+    if "s" in dato:                                    # reglas.json
+        if _sin_errata(dato["comp"]) != nfc(dato["comp"]):
+            dato = dict(dato, f=_sin_errata(dato["f"]),
+                        comp=_sin_errata(dato["comp"]),
+                        s=[_sin_errata(p) for p in dato["s"] or []])
+        s = dato["s"] or []
+        em = GRAFIA.get(nfc(s[-1])) if s else None
+        if not em:
+            return dato
+        base = s if s[-1].endswith("(§11)") else s[:-1]
+        d = dict(dato, s=list(base) + [em + " (EM)"])
+        if nfc(d["f"]) + " (EM)" == nfc(s[-1]):
+            d["f"] = em
+        return d
+    em = GRAFIA.get(nfc(dato.get("em") or "") + " (EM)")  # las Tablas
+    if not em:
+        return dato
+    pasos = list(dato["pasos"])
+    pasos[-1] = dict(pasos[-1], texto=em)
+    return dict(dato, em=em, pasos=pasos)
+
+
 def primera_letra(t):
     return t[:2] if t[:2] in DIGRAFOS or t[:2] in VAGGA else t[:1]
 
@@ -783,3 +848,167 @@ TODAS.update({"31vā": op_31_l, "35nota9": op_35_l})
 TODAS.update({"S49": op_S49})
 
 
+# ── Cadenas del propio capítulo que faltaban (2026-12-22) ──────────────────
+#
+# Cada una copia una secuencia firmada del Sandhi-kappa o del banco del
+# Venerable, y se restringe a la voz que esa secuencia nombra. Espejo exacto
+# de js/operaciones.js.
+
+def op_21_41ca(a, b, F):
+    """«Agyāgāraṃ: aggi āgāraṃ; aggy āgāraṃ (§21); agy āgāraṃ ("ca" en §41)».
+    De tres consonantes juntas, una de las dos iguales se elide."""
+    s = sep10(a, b)
+    if not s or not b or b[0] not in VOCALES or s[1] not in "iī":
+        return None
+    raiz = s[0]
+    if len(raiz) < 3 or raiz[-1] != raiz[-2]:
+        return None
+    return cierre(["{0} {1}".format(a, b), "{0}y {1} (§21)".format(raiz, b),
+                   "{0}y {1} (por \"ca\" en §41)".format(raiz[:-1], b)],
+                  raiz[:-1] + "y" + b, F)
+
+
+def op_49anta_13(a, b, F):
+    """«Manuññaṃ: mano aññaṃ; man o aññaṃ (§10); man u aññaṃ ("anta" en §49);
+    man u ññaṃ (§13)»."""
+    if a != "mano" or len(b) < 2 or b[0] not in VOCALES:
+        return None
+    return cierre(["{0} {1}".format(a, b), "man o {0} (§10)".format(b),
+                   "man u {0} (por \"anta\" en §49)".format(b),
+                   "man u {0} (§13)".format(b[1:])], "manu" + b[1:], F)
+
+
+def op_12_48(a, b, F):
+    """«Paṭaggi: pati aggi; pat i aggi (§10); pat aggi (§12); paṭ aggi (§48)»."""
+    if a != "pati" or not b or b[0] not in VOCALES:
+        return None
+    return cierre(["{0} {1}".format(a, b), "pat i {0} (§10)".format(b),
+                   "pat {0} (§12)".format(b), "paṭ {0} (§48)".format(b)],
+                  "paṭ" + b, F)
+
+
+def op_39_25(a, b, F):
+    """«Sārāgo: saṃ rāgo; sa rāgo (§39); sā rāgo (§25)». «saṃ» ante «r»."""
+    if a != "saṃ" or not b or b[0] != "r":
+        return None
+    return cierre(["{0} {1}".format(a, b), "sa {0} (§39)".format(b),
+                   "sā {0} (§25)".format(b)], "sā" + b, F)
+
+
+def op_12_28(a, b, F):
+    """«Appekacce: api ekacce; ap i ekacce (§10); ap ekacce (§12); app ekacce
+    (§28)». Sólo «api»."""
+    if a != "api" or not b or b[0] not in VOCALES:
+        return None
+    return cierre(["{0} {1}".format(a, b), "ap i {0} (§10)".format(b),
+                   "ap {0} (§12)".format(b), "app {0} (§28)".format(b)],
+                  "app" + b, F)
+
+
+def op_18_51(a, b, F):
+    """«Bavhābādho: bah u ābādho (§10); bah v ābādho (§18); bavhābādho (§51)».
+    La transposición es de la «h» con la «v»: voces en «-hu»."""
+    if not a.endswith("hu") or len(a) < 4 or not b or b[0] not in VOCALES:
+        return None
+    raiz, base = a[:-1], a[:-2]
+    return cierre(["{0} {1}".format(a, b), "{0} u {1} (§10)".format(raiz, b),
+                   "{0} v {1} (§18)".format(raiz, b),
+                   "{0}vh {1} (§51)".format(base, b)], base + "vh" + b, F)
+
+
+def op_35_51(a, b, F):
+    """«Pariyudāhāsi; payirudāhāsi (§51)», con la «y» que §35 inserta."""
+    if a != "pari" or not b or b[0] not in VOCALES:
+        return None
+    return cierre(["{0} {1}".format(a, b), "pari y {0} (§35)".format(b),
+                   "payir {0} (§51)".format(b)], "payir" + b, F)
+
+
+def op_21_20ca(a, b, F):
+    """«Byaggaṃ: vi aggaṃ; v i aggaṃ (§10); v y aggaṃ (§21); b y aggaṃ ("ca" en
+    §20)»; y con §25, como en «my āyaṃ», si la vocal se alarga."""
+    if a != "vi" or not b or b[0] not in VOCALES:
+        return None
+    pasos = ["{0} {1}".format(a, b), "v i {0} (§10)".format(b),
+             "v y {0} (§21)".format(b),
+             "b y {0} (por \"ca\" en §20)".format(b)]
+    r = cierre(list(pasos), "by" + b, F)
+    if r or b[0] not in LARGA:
+        return r
+    largo = LARGA[b[0]] + b[1:]
+    return cierre(pasos + ["b y {0} (§25)".format(largo)], "by" + largo, F)
+
+
+def op_28_20ca(a, b, F):
+    """§20, «Kho kassa: nikkhamati», «Pho passa: nipphatti», después de la
+    duplicación de §28 («Nikkamo: ni kamo; ni kkamo (§28)»). Sólo «ni»."""
+    asp = {"k": "kh", "p": "ph"}
+    if a != "ni" or not b or b[0] not in asp or b[1:2] == "h":
+        return None
+    c = b[0]
+    nuevo = c + asp[c] + b[1:]
+    return cierre(["{0} {1}".format(a, b), "ni {0}{1} (§28)".format(c, b),
+                   "ni {0} (por \"ca\" en §20)".format(nuevo)],
+                  "ni" + nuevo, F)
+
+
+def op_31_35ca(a, b, F):
+    """«Cirappavāsiṃ: ciraṃ pavāsiṃ; ciram pavāsiṃ (§31); cirap pavāsiṃ (por
+    "ca" en §35)». Sólo ante «p»."""
+    if not a.endswith("ṃ") or len(a) < 3 or not b or b[0] != "p":
+        return None
+    sin = a[:-1]
+    return cierre(["{0} {1}".format(a, b), "{0}m {1} (§31)".format(sin, b),
+                   "{0}p {1} (por \"ca\" en §35)".format(sin, b)],
+                  sin + "p" + b, F)
+
+
+def op_35_28_20ca(a, b, F):
+    """«Dubbuttaṃ: du uttaṃ; du v uttaṃ (§35); du vv uttaṃ (§28); du bb uttaṃ
+    ("ca" en §20)». Sólo «du»."""
+    if a != "du" or not b or b[0] not in VOCALES:
+        return None
+    return cierre(["{0} {1}".format(a, b), "du v {0} (§35)".format(b),
+                   "du vv {0} (§28)".format(b),
+                   "du bb {0} (por \"ca\" en §20)".format(b)], "dubb" + b, F)
+
+
+def op_35_25(a, b, F):
+    """«Duvūpasantaṃ: du upasantaṃ; du v upasantaṃ (§35); du v ūpasantaṃ
+    (§25)». Sólo «du» y «su», ante «u»."""
+    if a not in ("du", "su") or not b or b[0] != "u":
+        return None
+    largo = "ū" + b[1:]
+    return cierre(["{0} {1}".format(a, b), "{0} v {1} (§35)".format(a, b),
+                   "{0} v {1} (§25)".format(a, largo)], a + "v" + largo, F)
+
+
+def op_12_35ca(a, b, F):
+    """«Sadatthapasuto: saka atthapasuto; sak a … (§10); sak … (§12); sad …
+    ("ca" en §35)». Sólo «saka»."""
+    if a != "saka" or not b or b[0] != "a":
+        return None
+    return cierre(["{0} {1}".format(a, b), "sak a {0} (§10)".format(b),
+                   "sak {0} (§12)".format(b),
+                   "sad {0} (por \"ca\" en §35)".format(b)], "sad" + b, F)
+
+
+def op_26_28(a, b, F):
+    """«Parakkamo: parā kamo; par ā kamo (§10); par a kamo (§26); para kkamo
+    (§28)». Los dos upasagga en «ā»: «parā» y «ā»."""
+    if a not in ("parā", "ā") or not b or b[0] in VOCALES:
+        return None
+    corto, ini = a[:-1] + "a", primera_letra(b)
+    doble = SEGUNDA_CUARTA.get(ini, b[0]) + b
+    return cierre(["{0} {1}".format(a, b), "{0} {1} (§26)".format(corto, b),
+                   "{0} {1} ({2})".format(
+                       corto, doble, "§29" if ini in SEGUNDA_CUARTA else "§28")],
+                  corto + doble, F)
+
+
+TODAS.update({"21+41ca": op_21_41ca, "49anta+13": op_49anta_13,
+              "12+48": op_12_48, "39+25": op_39_25, "12+28": op_12_28,
+              "18+51": op_18_51, "35+51": op_35_51, "21+20ca": op_21_20ca,
+              "28+20ca": op_28_20ca, "31+35ca": op_31_35ca,
+              "35+28+20ca": op_35_28_20ca, "35+25": op_35_25,
+              "12+35ca": op_12_35ca, "26+28": op_26_28})

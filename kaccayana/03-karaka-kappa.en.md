@@ -57,7 +57,7 @@ Taṃ yathā? Apasālāya āyanti vāṇijā; ābrahmalokā saddo abbhuggacchati
 
 **Apiggahaṇena** nipātapayoge pi pañcamīvibhatti hoti dutiyā ca tatiyā ca. Rahitā mātujā puññaṃ katvā dānaṃ[^7] deti, rahitā mātujaṃ, rahitā mātujena vā. Rite saddhammā kuto sukhaṃ labhati, rite saddhammaṃ, rite saddhammena vā. Te bhikkhū nānā kulā pabbajitā (Vin. i, 9). Vinā saddhammā natth’ añño koci nātho loke vijjati, vinā saddhammaṃ, vinā saddhammena vā; vinā buddhasmā, vinā buddhaṃ, vinā buddhena vā.
 
-**Caggahaṇena** aññatthā pi pañcamīvibhatti hoti. Yato ’haṃ bhagini ariyāya jātiyā jāto (M. ii, 306). Yato sarāmi attānaṃ (Khu. vi, 175); yato patto ’smi viññutaṃ (Khu. vi, 175); yatv ādhikaraṇam enaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāsaveyyuṃ (D. i, 66; S. ii, 384).
+**Caggahaṇena** aññatthā pi pañcamīvibhatti hoti. Yato ’haṃ bhagini ariyāya jātiyā jāto (M. ii, 306). Yato sarāmi attānaṃ (Khu. vi, 175); yato patto ’smi viññutaṃ (Khu. vi, 175); yatvādhikaraṇam enaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāsaveyyuṃ (D. i, 66; S. ii, 384).
 
 ---
 
@@ -440,7 +440,7 @@ What is the use of the name “sampadāna” (recipient)? For the use of the nam
 
 **Rādha ikkha** icc etesaṃ dhātūnaṃ payoge yassa akathitassa pucchanaṃ kammavikkhyāpanatthañ ca, taṃ kārakaṃ sampadānasaññaṃ hoti, dutiyā ca.
 
-Ārādho ’haṃ rañño, ārādho ’haṃ rājānaṃ;[^21] ky āhaṃ ayyānaṃ aparajjhāmi (Vin. i, 248); ky āhaṃ ayye aparajjhāmi. Cakkhuṃ janassa dassanāya taṃ viya maññe. Āyasmato Upālittherassa upasampadāpekkho Upatisso, āyasmantaṃ vā icc evamādi.
+Ārādho ’haṃ rañño, ārādho ’haṃ rājānaṃ;[^21] kyāhaṃ ayyānaṃ aparajjhāmi (Vin. i, 248); kyāhaṃ ayye aparajjhāmi. Cakkhuṃ janassa dassanāya taṃ viya maññe. Āyasmato Upālittherassa upasampadāpekkho Upatisso, āyasmantaṃ vā icc evamādi.
 
 **Paccāsuṇa-anupatigiṇānaṃ pubbakattari suṇo**tissa **paccā**yoge yassa[^22] kammuno pubbassa yo kattā, so sampadānasañño hoti.
 
@@ -483,7 +483,7 @@ icc evamādi.
 
 **Bhiyyappayoge**: Bhiyyoso mattāya[^30] icc evamādi.
 
-**Sattamyatthe**: Tuyhañ c’ assa āvikaromi; tassa me Sakko pātur ahosi icc evamādi.
+**Sattamyatthe**: Tuyhañ c’ assa āvikaromi; tassa me Sakko pātu-r-ahosi icc evamādi.
 
 **Atthaggahaṇena** bahūsu akkharappayogesu dissati.
 
@@ -562,7 +562,7 @@ Examples:
 Examples:
 
 1. Ārādho ’haṃ **rañño** (I like the king), ārādho ’haṃ rājānaṃ.
-2. Ky āhaṃ **ayyānaṃ** aparajjhāmi (what have I done wrong to the venerables?); ky āhaṃ ayye aparajjhāmi.
+2. Kyāhaṃ **ayyānaṃ** aparajjhāmi (what have I done wrong to the venerables?); kyāhaṃ ayye aparajjhāmi.
 3. Cakkhuṃ **janassa** dassanāya taṃ viya maññe (I consider the eye to see people just as I consider you \[= I regard you as the eye\]).
 4. **Āyasmato** **Upālittherassa** upasampadāpekkho Upatisso (the Venerable Upatissa wishes the higher ordination from the Venerable Upāli), āyasmantaṃ vā, etc.
 
@@ -670,7 +670,7 @@ Examples:
 Examples:
 
 1. **Tuyhañ** c’ assa āvikaromi (and I declare it to you).
-2. **Tassa me** Sakko pātur ahosi (Sakka manifested to that \[which is\] me), etc.
+2. **Tassa me** Sakko pātu-r-ahosi (Sakka manifested to that \[which is\] me), etc.
 
 (21) **By taking “attha”**, many examples are found.
 
@@ -1435,7 +1435,7 @@ Examples:
 
 Tatiyā-sattamīnaṃ atthe ca kvaci dutiyāvibhatti hoti.
 
-Sace maṃ samaṇo Gotamo ālapissati (S. i, 179); tvañ ca maṃ n’ ābhibhāsasi (Khu. vi, 359). Evaṃ tatiyatthe.
+Sace maṃ samaṇo Gotamo ālapissati (S. i, 179); tvañ ca maṃ nābhibhāsasi (Khu. vi, 359). Evaṃ tatiyatthe.
 
 Pubbaṇhasamayaṃ nivāsetvā (Vin. i, 7; iii, 48; D. ii, 75; M. i, 118); ekaṃ samayaṃ Bhagavā (D. i, 1). Evaṃ sattamyatthe.
 
@@ -1450,7 +1450,7 @@ Sometimes there is also the second inflection in the meaning of the third and of
 Examples:
 
 1. Sace **maṃ** samaṇo Gotamo ālapissati (if the ascetic Gotama speaks to me).
-2. Tvañ ca **maṃ** n’ ābhibhāsasi (and you will not talk with me).
+2. Tvañ ca **maṃ** nābhibhāsasi (and you will not talk with me).
 
 Thus in the meaning of the third \[inflection\].
 

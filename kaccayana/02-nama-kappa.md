@@ -637,7 +637,7 @@ Ejemplos:
 
 ---
 
-**77\. 175\. Tato naṃ aṃ patimh’ ālutte ca samāse (227-8).** \[Tato \+ naṃ \+ aṃ \+ patimhi \+ ālutte \+ ca \+ samāse, 7\]
+**77\. 175\. Tato naṃ aṃ patimhālutte ca samāse (227-8).** \[Tato \+ naṃ \+ aṃ \+ patimhi \+ ālutte \+ ca \+ samāse, 7\]
 
 Tato gosaddato naṃvacanassa aṃādeso hoti, go icc etassa okārassa avādeso hoti **pati**mhi pare ālutte ca samāse. 
 
@@ -3827,7 +3827,7 @@ Tomando “ādi” de nuevo, también cuando siguen otros sufijos, se inserta �
 
 Sabbassa **santa**saddassa **sa**kārādeso hoti **bh**akāre pare, ante ca **b**akārāgamo hoti.
 
-Sabbhir eva samāsetha,   
+Sabbhi-r-eva samāsetha,   
 Sabbhi kubbetha santhavaṃ,   
 Sataṃ saddhammam aññāya,  
 Seyyo hoti na pāpiyo (S. i, 16). 
@@ -6191,7 +6191,7 @@ Ejemplos:
 
 [^58]:  Etothesu vā (Sī).
 
-[^59]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇ’ ānukaḍḍhanatthan” ti vuttaṃ. (Con respecto a esto, en el libro cingalés aparece la lectura “el tomar la palabra ‘ca’ es para restringir”. Pero en la ṭīkā del Padarūpasiddhi se dice “el tomar ‘ca’ es para el arrastre del tomar ‘sabba’”.)
+[^59]:  Ito paraṃ “cassaddaggahaṇam avadhāraṇatthan” ti pāṭo sīhaḷapotthake dissati. Padarūpasiddhiṭīkāyaṃ pana “caggahaṇaṃ sabbaggahaṇānukaḍḍhanatthan” ti vuttaṃ. (Con respecto a esto, en el libro cingalés aparece la lectura “el tomar la palabra ‘ca’ es para restringir”. Pero en la ṭīkā del Padarūpasiddhi se dice “el tomar ‘ca’ es para el arrastre del tomar ‘sabba’”.)
 
 [^60]:  Ito paraṃ “hatthī” ti udāharaṇaṃ katthaci dissati, taṃ na yuttaṃ itthiyaṃ “hatthinī” ti padass’ eva diṭṭhattā. (Con respecto a esto, en algunos lugares aparece el ejemplo “hatthī”; no es apropiado, porque en el femenino sólo se encuentra la palabra “hatthinī”.)
 

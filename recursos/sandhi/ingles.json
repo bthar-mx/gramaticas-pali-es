@@ -1,0 +1,149 @@
+{
+ "_nota": "Inglés de la página de sandhi. BORRADOR, sin revisar por el IEBH. «textos» va de la cadena española ya corregida a su inglés; «cond», las notas y los enunciados por clase, en el mismo orden (@ = la lista de sustituciones, que se toma del español). Si el español cambia, el generador se detiene o avisa.",
+ "revisado": false,
+ "textos": {
+  "Vocal + vocal": "Vowel + vowel",
+  "Vocal + consonante": "Vowel + consonant",
+  "Niggahīta + vocal o consonante": "Niggahita + vowel or consonant",
+  "Sin combinación": "No combination",
+  "NIGGAHĪTA-SANDHI": "NIGGAHITA-SANDHI",
+  "Una vocal que precede a otra vocal se elide.": "A vowel that precedes another vowel is elided.",
+  "Cuando dos vocales contiguas son disímiles, la segunda a veces se elide.": "When two adjacent vowels are dissimilar, the second is sometimes elided.",
+  "A veces las vocales “i”, “ī” y “u”, “ū”, cuando siguen a una vocal disímil que ha sido elidida, se convierten en “e” y “o” respectivamente.": "Sometimes the vowels “i”, “ī” and “u”, “ū”, when they follow a dissimilar vowel that has been elided, become “e” and “o” respectively.",
+  "A veces cuando la vocal precedente ha sido elidida, la vocal siguiente se alarga.": "Sometimes, when the preceding vowel has been elided, the following vowel becomes long.",
+  "A veces cuando la vocal siguiente ha sido elidida, la vocal precedente se alarga.": "Sometimes, when the following vowel has been elided, the preceding vowel becomes long.",
+  "A veces cuando una vocal sigue, “e” se convierte en “y”.": "Sometimes, when a vowel follows, “e” becomes “y”.",
+  "A veces cuando una vocal sigue, “o” y “u” se convierten en “v”.": "Sometimes, when a vowel follows, “o” and “u” become “v”.",
+  "A veces cuando una vocal sigue, “i”, “ī” se convierten en “y”.": "Sometimes, when a vowel follows, “i”, “ī” become “y”.",
+  "A veces, cuando una vocal sigue, la sílaba “ti” de “ati”, “pati” y “iti” se convierte en “c” y ésta se duplica.": "Sometimes, when a vowel follows, the syllable “ti” of “ati”, “pati” and “iti” becomes “c”, and this is doubled.",
+  "El prefijo “abhi” cuando va seguido por una vocal se substituye por “abbh”.": "The prefix “abhi”, when followed by a vowel, is substituted by “abbh”.",
+  "El prefijo “adhi” cuando va seguido por una vocal se substituye por “ajjh”.": "The prefix “adhi”, when followed by a vowel, is substituted by “ajjh”.",
+  "A veces, cuando va seguido por una vocal, la sílaba “dha” de “idha”, se convierte en “da”.": "Sometimes, when followed by a vowel, the syllable “dha” of “idha” becomes “da”.",
+  "A veces, después de “yathā” y “tathā”, la “e” de “eva” se convierte en “ri”.": "Sometimes, after “yathā” and “tathā”, the “e” of “eva” becomes “ri”.",
+  "A veces, cuando una vocal sigue, “i”, “ī” y “u”, “ū”, se convierten en “iya” y “uva” respectivamente.": "Sometimes, when a vowel follows, “i”, “ī” and “u”, “ū” become “iya” and “uva” respectively.",
+  "A veces, cuando una vocal sigue, se inserta alguna de las siguientes consonantes: “y”, “v”, “m”, “d”, “n”, “t”, “r”, “l”, “h”, “g”.": "Sometimes, when a vowel follows, one of the following consonants is inserted: “y”, “v”, “m”, “d”, “n”, “t”, “r”, “l”, “h”, “g”.",
+  "A veces, una vocal, cuando va seguida por una consonante, se alarga.": "Sometimes a vowel, when followed by a consonant, becomes long.",
+  "Para facilitar la pronunciación en los discursos.": "To make pronunciation easier in the discourses.",
+  "Por razones métricas.": "For metrical reasons.",
+  "A veces, una vocal, cuando va seguida por una consonante, se acorta.": "Sometimes a vowel, when followed by a consonant, becomes short.",
+  "Cuando se inserta una consonante.": "When a consonant is inserted.",
+  "Cuando se duplica una consonante.": "When a consonant is doubled.",
+  "A veces, la “o” de “eta” y “ta”, cuando va seguida por una consonante, se elide.": "Sometimes the “o” of “eta” and “ta”, when followed by a consonant, is elided.",
+  "A veces, después de una vocal, la consonante siguiente se duplica.": "Sometimes, after a vowel, the following consonant is doubled.",
+  "A veces, las consonantes conjuntas “ty”, “ly”, “ny”, “dy” se convierten en “c”, “l”, “ñ”, “j” respectivamente y después éstas se duplican.": "Sometimes the conjunct consonants “ty”, “ly”, “ny”, “dy” become “c”, “l”, “ñ”, “j” respectively, and then these are doubled.",
+  "A veces, después de una vocal, la segunda y cuarta consonante de las agrupadas se duplican en la primera y tercera de las agrupadas respectivamente.": "Sometimes, after a vowel, the second and fourth of the grouped consonants are doubled by the first and third of the grouped consonants respectively.",
+  "A veces el prefijo “pati” cuando va seguido por una vocal o una consonante, se convierte en “paṭi”.": "Sometimes the prefix “pati”, when followed by a vowel or a consonant, becomes “paṭi”.",
+  "Cuando va seguida por una consonante, la vocal final de “putha” se convierte en “u”.": "When followed by a consonant, the final vowel of “putha” becomes “u”.",
+  "A veces, cuando va seguido por una consonante, el prefijo “ava” se convierte en “o”.": "Sometimes, when followed by a consonant, the prefix “ava” becomes “o”.",
+  "En algunos casos, cuando va seguida por una consonante, la letra “o”, la substitución del prefijo “ava”, se convierte en “u”.": "In some cases, when followed by a consonant, the letter “o”, the substitution of the prefix “ava”, becomes “u”.",
+  "A veces, cuando una consonante sigue, hay inserción de la letra “o”.": "Sometimes, when a consonant follows, there is the insertion of the letter “o”.",
+  "Cuando hay elisión de la inflexión nominal, la vocal final del grupo de “mana” se convierte en “o”.": "When there is elision of the nominal inflection, the final vowel of the “mana” group becomes “o”.",
+  "A veces, cuando va seguida por una consonante agrupada, la “niggahīta” se convierte en la última consonante del grupo.": "Sometimes, when followed by a grouped consonant, the “niggahita” becomes the last consonant of the group.",
+  "A veces, cuando la consonante “l” sigue, la “niggahīta” del prefijo “saṃ” y del final de “puma” se convierte en “l”.": "Sometimes, when the consonant “l” follows, the “niggahita” of the prefix “saṃ” and of the end of “puma” becomes “l”.",
+  "A veces, cuando “eva” y “hi” siguen, la “niggahīta” se convierte en “ñ”; y ésta se duplica cuando va seguida por “eva”.": "Sometimes, when “eva” and “hi” follow, the “niggahita” becomes “ñ”; and this is doubled when followed by “eva”.",
+  "A veces, cuando “y” sigue, la “niggahīta” junto con “y” se convierte en “ñ”; y ésta se duplica.": "Sometimes, when “y” follows, the “niggahita” together with “y” becomes “ñ”; and this is doubled.",
+  "A veces, cuando una vocal sigue, la “niggahīta” se convierte en “m” y “d”.": "Sometimes, when a vowel follows, the “niggahita” becomes “m” and “d”.",
+  "A veces, cuando una vocal sigue, la “niggahīta” se elide.": "Sometimes, when a vowel follows, the “niggahita” is elided.",
+  "A veces, cuando una consonante sigue, la “niggahīta” se elide.": "Sometimes, when a consonant follows, the “niggahita” is elided.",
+  "A veces, la vocal después de la “niggahīta” se elide y la “niggahīta” se convierte en la consonante final del grupo correspondiente.": "Sometimes the vowel after the “niggahita” is elided and the “niggahita” becomes the final consonant of the corresponding group.",
+  "A veces, cuando la vocal siguiente a la “niggahīta” se elide, si la consonante siguiente es conjunta, ésta se convierte en no-conjunta.": "Sometimes, when the vowel following the “niggahita” is elided, if the following consonant is conjunct, it becomes a single consonant.",
+  "A veces, cuando una vocal o una consonante sigue, se inserta la “niggahīta”.": "Sometimes, when a vowel or a consonant follows, the “niggahita” is inserted.",
+  "A veces hay transposición de las letras “r”, “h”, “n”.": "Sometimes there is transposition of the letters “r”, “h”, “n”.",
+  "A veces, la vocal que precede, cuando va seguida por una vocal, permanece sin cambios.": "Sometimes the preceding vowel, when followed by a vowel, remains unchanged.",
+  "Voces en vocativo cuando no están seguidas por “iti”.": "Words in the vocative when they are not followed by “iti”.",
+  "Cuando no hay un compuesto, las voces que terminan en vocales largas.": "When there is no compound, words that end in long vowels.",
+  "Las vocales “i” y “u” que pertenecen a nombres y están seguidas por verbos en el tiempo pasado.": "The vowels “i” and “u” that belong to nouns and are followed by verbs in the past tense.",
+  "A veces, la vocal que precede, cuando va seguida por una consonante, permanece sin cambios.": "Sometimes the preceding vowel, when followed by a consonant, remains unchanged.",
+  "A veces, cuando una consonante sigue, la “niggahīta” permanece sin cambio.": "Sometimes, when a consonant follows, the “niggahita” remains unchanged.",
+  "Ejemplo de Nandisena. Ilustra §23 de forma indirecta: la ‘ā’ de «kasā» sólo queda ante consonante después de que §35 inserte la ‘m’.": "Nandisena’s example. It illustrates §23 indirectly: the ‘ā’ of “kasā” stands before a consonant only after §35 inserts the ‘m’.",
+  "Ejemplo de Nandisena. La ‘ā’ persiste ante ‘kh’, y §28 la duplica.": "Nandisena’s example. The ‘ā’ persists before ‘kh’, and §28 doubles the latter.",
+  "Ejemplo del propio aforismo §23 en el Sandhi-kappa: la vocal larga persiste sin más, porque le sigue una consonante.": "Example of sutta §23 itself in the Sandhi-kappa: the long vowel simply persists, because a consonant follows it.",
+  "El acortamiento de «vātena» en «vatena» queda fuera de la juntura: o es métrico o es errata del documento.": "The shortening of “vātena” to “vatena” lies outside the juncture: it is either metrical or a slip in the document.",
+  "El documento imprime «esa ābhogho»; es errata: la «gh» no está en «eso ābhogo» ni la introduce ninguna regla. Corregido a «esa ābhogo».": "The document prints “esa ābhogho”; it is a slip: the “gh” is not in “eso ābhogo”, nor does any rule introduce it. Corrected to “esa ābhogo”.",
+  "La regla es la transposición de «r», «h», «n»; el paso final traspone la «h» y la «v», que es justamente lo que ilustra.": "The rule is the transposition of “r”, “h”, “n”; the last step transposes the “h” and the “v”, which is precisely what it illustrates.",
+  "Los componentes del documento dicen «ati + antaṃ», pero «ati» da «accantaṃ», como deriva el propio capítulo en §19. «icc antaṃ» exige «iti».": "The components in the document say “ati + antaṃ”, but “ati” gives “accantaṃ”, as the chapter itself derives in §19. “icc antaṃ” requires “iti”.",
+  "Los componentes del documento dicen «ni + cayo»; con «c» sola §29 daría «niccayo». La forma atestiguada exige «chayo» (ni + √chi).": "The components in the document say “ni + cayo”; with “c” alone, §29 would give “niccayo”. The attested form requires “chayo” (ni + √chi).",
+  "El verso mnemotécnico de Rūpasiddhi §15": "The mnemonic verse of Rūpasiddhi §15",
+  "Cuando la vocal elidida es similar, y la operación inversa": "When the elided vowel is similar, and the reverse operation",
+  "Qué consonante se inserta tras cada palabra": "Which consonant is inserted after each word",
+  "Los diez casos en que se duplica": "The ten cases of doubling",
+  "Lista completa de las consonantes conjuntas con ‘y’": "Complete list of the consonants conjunct with ‘y’",
+  "En qué casos se aplica": "In which cases it applies"
+ },
+ "cond": {
+  "sara 2": [
+   "Rule: After “a” and “ā”, only the initial vowels of “idāni”, “iti”, “iva”, “eva” are sometimes elided. After “i”, “ī”, “u”, “ū”, “e” and “o”, except when “āsi”, “eva”, etc., follow, long vowels are sometimes elided.",
+   "“Asarūpa”, “asavaṇṇa”.",
+   "Rū. §15. This is a mnemonic verse: “Avaṇṇato saro ’dānītīv’-evādiṃ vinā paro; na luppat’ aññato dīgho, ās’-evādī-vivajjito”. Translation: After “a” and “ā” (avaṇṇato), except “idāni”, “iti”, “iva”, “eva”, etc. (’dānītīv’-evādiṃ vinā), the following vowel (saro paro) is not elided (na luppati); after the others (aññato), the long vowel (saro dīgho) is not elided (na luppati), except “āsi”, “eva”, etc. (ās’-evādī-vivajjito)."
+  ],
+  "sara 3": [
+   "The dissimilar vowel is only “a” and “ā”.",
+   "However, in Nir. §36 and Sad. iii §34, the previous vowel that has been elided need not be dissimilar. E.g. “ati + iva me acchariyaṃ”, which forms the sandhi “ateva me acchariyaṃ” (J. ii 340). Moreover, Sad. iii §35 and Nir. §36 have a sutta: “When the following vowel has been elided, the preceding vowel becomes ‘e’ and ‘o’.” Sad.: “Parasare lutte pubbo saro kvaci asavaṇṇaṃ pappoti”. Examples: “muni + ālayo” = “munelayo”; “rathi + usabho” = “rathesabho”; “su + itthi” = “sotthi”."
+  ],
+  "sara 6": [
+   "According to Sad. iii §43, this rule is restricted to the words “te”, “me”, “pabbate”, “ke” when, generally, the following vowel is “a”, which optionally becomes long, “ā”. See the examples."
+  ],
+  "sara 7": [
+   "According to Sad. iii §44, this rule applies only to the vowels “o” and “u” that stand at the end of words with the following letters: “k”, “kh”, “t”, “th”, “d”, “n”, “y”, “s”, “h”. Rū. §20 says that “o” follows only “k”, “kh”, “t”, “y”, “s”."
+  ],
+  "sara 9": [
+   "Exceptions: ati + isigaṇo = atīsigaṇo (Kac. §47); ati + īritaṃ = atīritaṃ (Nd. i 263); iti + iti = itīti (S. I 230); pati + ito = patīto (Rū. §23).",
+   "This is the exception to the previous rule, which does not apply to “ati”, “pati” and “iti”. The doubling is made by a later rule."
+  ],
+  "sara 10": [
+   "Exception. Sometimes, when followed by the vowels “i”, “ī”, the prefix “abhi” does not become “abbh”. Example: abhi + icchitaṃ = abhicchitaṃ (Rū. §26)."
+  ],
+  "sara 11": [
+   "Exception. Sometimes, when followed by the vowels “i”, “ī”, the prefix “adhi” does not become “ajjh”. Example: adhi + īritaṃ = adhīritaṃ (Rū. §26)."
+  ],
+  "sara 12": [
+   "This rule applies only when “idha” follows “eka”. According to Kac. §20, others are also included in this rule: sādhu + dassanaṃ = sāhu dassanaṃ (Dh. 44); nijaṃ + puttaṃ = niyaṃ puttaṃ (Khp. 11)."
+  ],
+  "sara 15": [
+   "“y” is inserted after “yathā”, “tathā”, etc., when the vowels “i” and “e” follow; and after “vi” and “pari” when a vowel follows (“a”, “ā”, “u”, “e”, “o”). “v” is inserted after “ti”, etc., when “a”, “ā” and “u” follow. “m” is inserted after “lahu”, etc., when a vowel follows, for metrical and other reasons. “d” is inserted after the prefix “u”, and after the particles “saki”, “kenaci”, “kiñci”, “kismiñci”, “koci”, “sammā”, “yāva”, “tāva”, “puna”, and the pronouns “ya”, “ta”, “eta”, “sa”, and “atta”; and after “añña”, “manasā”, “bahu”, “ahu”. “n” is inserted when “āyati”, etc., follow. “t” is inserted after “yasmā”, “tasmā”, “ajja”, etc., and before “iha” and “agga”, etc. “r” is inserted after “ni”, “du”, “pātu”, “puna”, “dhī”, “pāta”, “catu”, etc., and after vowels when “iva” and “eva” follow, in this case for metrical reasons. “ḷ” is inserted after “cha” and numerals. “g” is inserted after “putha” and “pā”. The preceding explanation is found in Rū. §34. Sad. iii §56 also includes “h”."
+  ],
+  "byanjana 3": [
+   "Note: Sometimes the “o” of “eta” is also elided when followed by a vowel."
+  ],
+  "byanjana 4": [
+   "After a short vowel and “ā”, there is doubling (dvebhāva) of: (1) the initial consonant of the prefixes “pa”, “pati”, “paṭi”; (2) the initial consonant of the roots “kamu”, “kusa”, “kudha”, “kī”, “gaha”, “juta”, “ñā”, “si”, “su”, “sambhū”, “sara”, “sasa”, “saja”, “khaja”, “kilisa”; (3) the initial consonant of “tika”, “taya”, “tiṃsa”, “vata”. There is also doubling of: (4) the final consonant of “vatu”, “vaṭu”, “disa”; (5) the consonant following the prefixes “u”, “du”, “ni”; (6) the consonant following “ta”, “catu”, “cha”, “sa” (which is the substitution of “santa”); (7) the consonant “y”, when it is not at the end of the word, after a long vowel other than “ā”; (8) the substitutions of “ty” (= “c”), “ly” (= “l”), “ny” (= “ñ”), “dy” (= “j”), “ṃy” (= “ñ”), “sy” (= “s”), “thy” (= “ch”), “dhy” (= “jh”), “ṇy” (= “ñ”), and the substitutions of the “k” group with “y” (= “k”, etc.), the “c” group with “y” (= “c”, etc.), the “ṭ” group with “y” (= “ṭ”, etc.), the “p” group with “y” (= “p”, etc.); (9) the “s” of “sī” after “tapa”, etc.; and (10) the initial consonant of the roots “ghara”, “jhe”, “dhaṃsu”, “bhamu”, etc., after a short vowel, for metrical reasons."
+  ],
+  "byanjana 5": [
+   "Also “sy” and the groups of “k”, “c”, “ṭ”, “p” with “y” become “s”, “k”, “c”, “ṭ”, “p” respectively. Moreover, “thy”, “dhy”, “ṇy” become “ch”, “jh”, “ñ” respectively. And then all these are doubled.",
+   "The following is the complete list of the compound consonants and their possible substitutions: @"
+  ],
+  "byanjana 6": [
+   "This rule applies in the following cases: (1) the fourth of the grouped consonants in the roots “ghara”, etc., after the prefixes “pa”, “u”, “du”, “ni”, etc.; (2) the substitutions of those conjunct consonants that have “y” (such as “dhy” = “jh”); (3) the second consonant after short vowels and “ā”; (4) the first of the grouped consonants of the roots “kamu”, “pada”, “ci”, “cara”, “tara” after the prefix “ni” is doubled as the second consonant (example: ni + √kamu + a + ti → nikkhamati)."
+  ],
+  "byanjana 11": [
+   "Rū. §47 says that the insertion of “o” applies after “atippa” and “para”."
+  ],
+  "niggahita 1": [
+   "When followed by consonants of the group of: (1) “k”, it becomes “ṅ”; (2) “c”, it becomes “ñ”; (3) “ṭ”, it becomes “ṇ”; (4) “t”, it becomes “n”; (5) “p”, it becomes “m”."
+  ],
+  "niggahita 4": [
+   "This rule applies only to the “niggahita” of the prefix “saṃ” and the “niggahita” that is followed by the pronoun “ya”."
+  ],
+  "niggahita 5": [
+   "It becomes “d” only after “ya”, “ta” and “eta”."
+  ],
+  "niggahita 6": [
+   "It is elided for metrical reasons and to make pronunciation easier. When the “niggahita” is elided, the preceding vowel is elided, and the following vowel, if it is not followed by a conjunct consonant, becomes long."
+  ],
+  "niggahita 7": [
+   "For metrical reasons and to make pronunciation easier. When “r” and “h” follow, the final vowel of the prefix becomes long."
+  ],
+  "niggahita 10": [
+   "To make pronunciation easier."
+  ],
+  "pakati 1": [
+   "Remains unchanged (pakati) means: (1) it is not elided (lopa), (2) it is not substituted (ādesa), or (3) it is not modified (vikāra)."
+  ],
+  "pakati 2": [
+   "Here “remains unchanged” means: (1) it does not become long, (2) it does not become short, (3) it is not elided, and (4) it is not modified."
+  ],
+  "pakati 3": [
+   "Unchanged means that it is neither elided nor substituted."
+  ]
+ }
+}

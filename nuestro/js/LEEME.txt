@@ -7,6 +7,10 @@ Venerable 2026-08-28; la autoridad es Kaccāyana y el texto de la edición).
   normalizar.js   porte de nuestro/normalizar.py — cotejo()
   operaciones.js  porte de nuestro/operaciones.py — una función por aforismo,
                   con su enunciado arriba
+                  Lleva también GRAFIA y conGrafia(): la forma «EM» de las
+                  entradas guardadas, según la regla del IEBH (2026-12-22),
+                  sin tocar `recursos/sandhi/`, que está congelado. La misma
+                  tabla está en operaciones.py; el arnés exige que coincidan.
   derivar.js      porte de herramientas/derivar_secuencias.py — EL VERIFICADOR,
                   del Venerable; se transcribe, no se «mejora»
   motor.js        porte de nuestro/solucionar_sandhis.py — el vecindario,

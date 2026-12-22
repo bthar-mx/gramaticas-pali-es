@@ -1,0 +1,41 @@
+{
+ "_nota": "Lo que la página añade a las notas del documento de Bhikkhu Nandisena (notas-combinacion-eufonica.json, que es transcripción y no se toca): el rótulo de las notas largas, que van plegadas, y las erratas que se corrigen al publicar. Los rótulos son del IEBH.",
+ "rotulos": {
+  "2": "El verso mnemotécnico de Rūpasiddhi §15",
+  "4": "Cuando la vocal elidida es similar, y la operación inversa",
+  "9": "Qué consonante se inserta tras cada palabra",
+  "10": "Los diez casos en que se duplica",
+  "11": "Lista completa de las consonantes conjuntas con ‘y’",
+  "12": "En qué casos se aplica"
+ },
+ "omitidos": ["pakati 1.1", "pakati 1.2", "pakati 1.3"],
+ "erratas": [
+  {"de": "cuanda una vocal", "a": "cuando una vocal"},
+  {"de": "insersión", "a": "inserción"},
+  {"de": "se convierte en en la", "a": "se convierte en la"},
+  {"de": "la voces que", "a": "las voces que"},
+  {"de": "NIGGAHITA-SANDHI", "a": "NIGGAHĪTA-SANDHI"},
+  {"de": "chayā", "a": "chāyā"},
+  {"de": "chay ā", "a": "chāy ā"},
+  {"de": "ati + iritaṃ", "a": "ati + īritaṃ"}
+ ],
+ "_grafias": "Reglas del IEBH del 2026-12-22: apóstrofo donde se pierde una vocal; guiones a los dos lados de la consonante insertada; forma unida cuando el sandhi alarga o cambia la vocal siguiente.",
+ "grafias": [
+  {"de": "puthag eva", "a": "putha-g-eva"},
+  {"de": "pag eva", "a": "pa-g-eva"},
+  {"de": "appassut' āyaṃ (EM)", "a": "appassutāyaṃ (EM)"},
+  {"de": "my āyaṃ (EM)", "a": "myāyaṃ (EM)"},
+  {"de": "ty āhaṃ (EM)", "a": "tyāhaṃ (EM)"},
+  {"de": "'me (EM)", "a": "’me (EM)"},
+  {"de": "n' opeti (EM)", "a": "nopeti (EM)"},
+  {"de": "bhāgirath’ odakaṃ", "a": "bhāgirathodakaṃ"}
+ ],
+ "_formas_em": "Formas que en la edición moderna no se escriben como el último paso de su secuencia: se cambia el nombre de la forma y se añade el paso (EM). Las de «iti» y «vijjū ’va» son la excepción a la regla que decidió el IEBH (2026-12-22): se separan aunque la vocal se alargue.",
+ "formas_em": {
+  "tiyantaṃ": "ti-y-antaṃ",
+  "tiyaddhaṃ": "ti-y-addhaṃ",
+  "lokassāti": "lokassā ti",
+  "gacchāmīti": "gacchāmī ti",
+  "vijjūva": "vijjū ’va"
+ }
+}

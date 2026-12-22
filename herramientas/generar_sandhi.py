@@ -5,14 +5,27 @@ Genera la referencia interactiva de sandhi.
 
     python3 herramientas/generar_sandhi.py
 
-Junta tres cosas:
+Junta estas cosas:
 
   kaccayana/01-sandhi-kappa.md   los 51 aforismos — se derivan del markdown,
                                  nunca se copian: corregir el markdown corrige
                                  también esta página
   recursos/sandhi/reglas.json    las reglas de combinación eufónica y las
                                  formas trabajadas — obra propia, se editan ahí
+  recursos/sandhi/notas-combinacion-eufonica.json
+                                 las 22 notas y los enunciados en prosa del
+                                 documento de Bhikkhu Nandisena: cuándo se
+                                 aplica cada regla y sus excepciones
+  recursos/sandhi/condiciones.json
+                                 los rótulos de las notas largas y las erratas
+                                 que se corrigen al publicar
+  recursos/sandhi/ingles.json    el inglés de las reglas y de las notas
+                                 (borrador); los aforismos salen del capítulo
+                                 inglés, 01-sandhi-kappa.en.md
   recursos/sandhi/plantilla.html el maquetado y la lógica
+
+Los catorce cambios de consonante de §20 (Suttavibhāgena) salen también del
+markdown, y se cotejan con recursos/sandhi/suttavibhaga.json.
 
 y escribe site/recursos/sandhi/index.html.
 """
@@ -30,15 +43,20 @@ import cabecera  # noqa: E402
 
 MD = os.path.join(RAIZ, "kaccayana", "01-sandhi-kappa.md")
 REGLAS = os.path.join(RAIZ, "recursos", "sandhi", "reglas.json")
+NOTAS = os.path.join(RAIZ, "recursos", "sandhi", "notas-combinacion-eufonica.json")
+CONDICIONES = os.path.join(RAIZ, "recursos", "sandhi", "condiciones.json")
+VIBHAGA = os.path.join(RAIZ, "recursos", "sandhi", "suttavibhaga.json")
+INGLES = os.path.join(RAIZ, "recursos", "sandhi", "ingles.json")
+MD_EN = os.path.join(RAIZ, "kaccayana", "01-sandhi-kappa.en.md")
 PLANTILLA = os.path.join(RAIZ, "recursos", "sandhi", "plantilla.html")
 DESTINO = os.path.join(RAIZ, "site", "recursos", "sandhi", "index.html")
 
 RE_TITULO = re.compile(r'^\*\*(.+?)\*\*$')
 RE_ITEM = re.compile(r'^\d+\.\s+(.*)$')
-RE_CONTRA = re.compile(r'^Contraejemplos?\b', re.I)
-RE_EJEMPLO = re.compile(r'^Ejemplos?\b', re.I)
+RE_CONTRA = re.compile(r'^(Contra ?ejemplos?|Counter-?\s?examples?)\b', re.I)
+RE_EJEMPLO = re.compile(r'^(Ejemplos?|Examples?)\b', re.I)
 # Encabezados que el documento pone en negrita pero que no son formas.
-RE_ENCABEZADO = re.compile(r'^(Extensión por|Formación de palabras|Nota)', re.I)
+RE_ENCABEZADO = re.compile(r'^(Extensión por|Formación de palabras|Nota|Extension by|Formation of words|Note)', re.I)
 
 
 def limpiar(t):
@@ -98,7 +116,7 @@ def secuencias(bloques):
                 cerrar(); titulo, pasos = None, []
                 contra = False
                 continue
-            if t.startswith("Secuencia"):
+            if t.startswith(("Secuencia", "Sequence")):
                 # el título es la negrita más cercana por encima
                 if ultima_negrita:
                     cerrar(); titulo, pasos = ultima_negrita, []
@@ -123,8 +141,8 @@ def secuencias(bloques):
     return salida
 
 
-def suttas_desde_markdown():
-    cap = parsear(MD)
+def suttas_desde_markdown(md=None):
+    cap = parsear(md or MD)
     fuera = []
     for s in cap["suttas"]:
         bloques = partir_bloques(s["cuerpo"])
@@ -156,10 +174,168 @@ def suttas_desde_markdown():
     return fuera
 
 
+def leer_json(ruta):
+    with open(ruta, encoding="utf-8") as fh:
+        return json.load(fh)
+
+
+def corregir(valor, erratas):
+    """Aplica las erratas a todas las cadenas de una estructura."""
+    if isinstance(valor, str):
+        for e in erratas:
+            valor = valor.replace(e["de"], e["a"])
+        return valor
+    if isinstance(valor, list):
+        return [corregir(v, erratas) for v in valor]
+    if isinstance(valor, dict):
+        return {k: corregir(v, erratas) for k, v in valor.items()}
+    return valor
+
+
+def condiciones(reglas):
+    """Las notas y los enunciados del documento, por regla: {"sara 2": […]}.
+
+    Cada pieza es {"t": texto} si es un enunciado, y lleva además "n" si es
+    una nota y "r" si va plegada bajo un rótulo. Falla si una nota no tiene
+    regla o se queda fuera."""
+    doc, cond = leer_json(NOTAS), leer_json(CONDICIONES)
+    # «ty “ c» → «ty → c»: errata del original, declarada en el propio JSON
+    signo = [e["fragmento"] for e in doc["erratas_del_original"]]
+    existen = {"{0} {1}".format(r["sec"], r["n"]) for r in reglas}
+    fuera = {}
+    for e in doc["enunciados"]:
+        clave = "{0} {1}".format(e["sec"], e["regla"])
+        if clave not in cond["omitidos"]:
+            fuera.setdefault(clave, []).append({"t": e["texto"]})
+    for n in doc["notas"]:
+        clave = "{0} {1}".format(n["ancla"]["sec"], n["ancla"]["regla"])
+        texto = n["texto"]
+        for f in signo:
+            texto = texto.replace(f, f.replace("“", "→"))
+        pieza = {"n": n["n"], "t": texto}
+        if str(n["n"]) in cond["rotulos"]:
+            pieza["r"] = cond["rotulos"][str(n["n"])]
+        fuera.setdefault(clave, []).append(pieza)
+    perdidas = set(fuera) - existen
+    if perdidas:
+        raise SystemExit("Notas sin regla: {0}".format(sorted(perdidas)))
+    cambios = cond["erratas"] + cond["grafias"]
+    return corregir(fuera, cambios), cambios
+
+
+RE_SUBSUTTA = re.compile(r"([A-ZĀĪŪṬṬHa-zāīūṃṅñṭḍṇḷ]+ [a-zāīūṃṅñṭḍṇḷ]+), yathā\? "
+                         r"([^.(]+?)(?: \(([^)]+)\))?\.")
+RE_CAMBIO = re.compile(r"‘([^’]+)’ (?:cambia )?a ‘([^’]+)’, como en “[^”]+” "
+                       r"\((\S+) → (\S+)\)")
+
+
+def division_de_20():
+    """Los catorce cambios de §20 por división del sutta, del markdown."""
+    texto = open(MD, encoding="utf-8").read()
+    pali = re.search(r"(?m)^Suttavibhāgena bahudhā siyā: (.*)$", texto)
+    es = re.search(r"(?m)^Dividiendo el sutta .*$", texto)
+    subs = RE_SUBSUTTA.findall(pali.group(1)) if pali else []
+    cambios = RE_CAMBIO.findall(es.group(0)) if es else []
+    cotejo = leer_json(VIBHAGA)["yogavibhaga"]["subsuttas"]
+    if not len(subs) == len(cambios) == len(cotejo):
+        raise SystemExit("§20: {0} subsuttas, {1} cambios y {2} en suttavibhaga.json"
+                         .format(len(subs), len(cambios), len(cotejo)))
+    fuera = []
+    for (sutta, forma, ref), (de, a, antes, despues), c in zip(subs, cambios, cotejo):
+        if (sutta, de, a) != (c["subsutta"], c["de"], c["a"]):
+            raise SystemExit("§20: no cuadra {0} con suttavibhaga.json".format(sutta))
+        fuera.append({"su": sutta, "de": de, "a": a, "antes": antes,
+                      "f": despues, "cita": forma, "ref": ref})
+    return fuera
+
+
+def citadas(texto):
+    """Lo que va entre comillas en un texto: ha de ser lo mismo en las dos lenguas."""
+    return sorted(x.replace("niggahīta", "niggahita")
+                  for x in re.findall(r"“([^”]+)”", texto))
+
+
+def ingles(datos):
+    """El inglés de la página: {"suttas", "t": {español: inglés}, "cond"}.
+
+    Se detiene si a una cadena le falta el inglés o si una nota no cita las
+    mismas letras y palabras pāḷi que el español."""
+    en = leer_json(INGLES)
+    textos, fuera = en["textos"], {}
+    pide = [r[k] for r in datos["rules"] for k in ("rule", "secSub")]
+    pide += [r["secName"] for r in datos["rules"] if "NIGGAH" in r["secName"]]
+    pide += [c["nota"] for c in datos["ce"] if c.get("nota")]
+    pide += [x["r"] for v in datos["cond"].values() for x in v if x.get("r")]
+    faltan = sorted({x for x in pide if x not in textos})
+    if faltan:
+        raise SystemExit("ingles.json: falta el inglés de {0}".format(faltan))
+    for x in pide:
+        fuera[x] = textos[x]
+        if not re.search("[«‘]", x) and citadas(x) != citadas(textos[x]):
+            raise SystemExit("ingles.json: no cita lo mismo: {0}".format(x))
+    cond = {}
+    for clave, piezas in datos["cond"].items():
+        tr = en["cond"].get(clave, [])
+        if len(tr) != len(piezas):
+            raise SystemExit("ingles.json: {0} piezas en {1}, y no {2}".format(
+                len(tr), clave, len(piezas)))
+        cond[clave] = []
+        for p, t in zip(piezas, tr):
+            t = t.replace("@", p["t"].split(": ", 1)[-1])
+            a, b = citadas(p["t"]), citadas(t)
+            if a != b and not any(" " in x and x not in b for x in a):
+                raise SystemExit("ingles.json: {0} no cita lo mismo: {1}".format(
+                    clave, sorted(set(a) ^ set(b))))
+            q = dict(p, t=t)
+            if p.get("r"):
+                q["r"] = textos[p["r"]]
+            cond[clave].append(q)
+    suttas = suttas_desde_markdown(MD_EN)
+    for a, b in zip(datos["suttas"], suttas):
+        if (a["kac"], a["pali"]) != (b["kac"], b["pali"]):
+            print("  aviso: §{0}, el pāḷi del capítulo inglés no es el del español".format(a["kac"]))
+        x, y = [[(e["f"], len(e["s"]), e["ce"]) for e in s["ex"]] for s in (a, b)]
+        if x != y:
+            print("  aviso: §{0}, las secuencias inglesas no son las españolas: {1}".format(
+                a["kac"], [e for e in x if e not in y] + [e for e in y if e not in x]))
+    if len(suttas) != len(datos["suttas"]):
+        raise SystemExit("El capítulo inglés no tiene los mismos aforismos")
+    return {"suttas": suttas, "t": fuera, "cond": cond}
+
+
+def formas_em(formas, tabla):
+    """Pone la forma de la edición moderna y su paso (EM) donde la fuente no los
+    da. Las letras han de ser las mismas: sólo cambian espacios y signos."""
+    solo = lambda x: re.sub(r"[ ’'\-]", "", x)
+    vistas = set()
+    for c in formas:
+        em = tabla.get(c["f"])
+        if not em:
+            continue
+        vistas.add(c["f"])
+        if solo(em) != solo(c["f"]):
+            raise SystemExit("formas_em: {0} no es {1}".format(em, c["f"]))
+        c["s"] = c["s"] + [em + " (EM)"]
+        c["f"] = em
+    if vistas != set(tabla):
+        raise SystemExit("formas_em sin forma: {0}".format(sorted(set(tabla) - vistas)))
+
+
+def reunir():
+    """Todos los datos de la página."""
+    reglas = leer_json(REGLAS)
+    cond, erratas = condiciones(reglas["rules"])
+    reglas = corregir(reglas, erratas)
+    formas_em(reglas["ce"], leer_json(CONDICIONES)["formas_em"])
+    datos = {"suttas": suttas_desde_markdown(), "rules": reglas["rules"],
+             "ce": reglas["ce"], "cond": cond, "div20": division_de_20()}
+    datos["en"] = ingles(datos)
+    return datos
+
+
 def main():
-    suttas = suttas_desde_markdown()
-    reglas = json.load(open(REGLAS, encoding="utf-8"))
-    datos = {"suttas": suttas, "rules": reglas["rules"], "ce": reglas["ce"]}
+    datos = reunir()
+    suttas, reglas = datos["suttas"], datos
 
     plantilla = open(PLANTILLA, encoding="utf-8").read()
     marca = re.search(r'/\*__DATOS__\*/.*?/\*__FIN__\*/', plantilla, re.S)
@@ -218,6 +394,9 @@ def main():
         len(suttas), sum(1 for s in suttas if s["ex"]),
         len(reglas["rules"]), len(reglas["ce"]),
         os.path.relpath(DESTINO, RAIZ)))
+    print("  {0} notas y enunciados en {1} reglas · {2} cambios de §20".format(
+        sum(len(v) for v in datos["cond"].values()), len(datos["cond"]),
+        len(datos["div20"])))
     if fallos:
         print("\n  SECUENCIAS SOSPECHOSAS:")
         for f in fallos[:12]:

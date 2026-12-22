@@ -38,7 +38,7 @@ def main():
 
     d = json.load(open(S.REGLAS, encoding="utf-8"))
     filas = []
-    for x in d["ce"]:
+    for x in map(S.OP.con_grafia, d["ce"]):
         kac = x["kac"]
         comp = S.partir_componentes(x["comp"])
         escrita = x["f"].replace("’", "'").replace("'", "")

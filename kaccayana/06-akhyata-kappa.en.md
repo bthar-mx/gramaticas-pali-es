@@ -18,7 +18,7 @@ Sugocaraṃ yaṃ vadato suṇātha me.
 
 Having paid homage to the Buddha who possesses \[a knowledge that has\] infinite sphere and who has a good object (Nibbāna), listen fully to me who is about to speak this vast \[grammar of\] verbs enclosed by variegated formations.
 
-(G) Adhikāre maṅgale c’ eva, nipphanne c’ āvadhāraṇe.   
+(G) Adhikāre maṅgale c’ eva, nipphanne cāvadhāraṇe.   
 Anantare c’ apādāne, athasaddo pavattati.
 
 The word “atha” exists \[in these meanings\]: (i) following (adhikāra), (ii) blessing (maṅgala), (iii) completion (nipphanna), (iv) limiting (avadhāraṇa), (v) no-gap (anantara), and (vi) separation (apādāna).
@@ -730,7 +730,7 @@ Thus also others should be formed.
 
 ---
 
-**436\. 537\. Īy’ ūpamānā ca (912).** \[Īya \+ upamānā \+ ca, 3\]
+**436\. 537\. Īyūpamānā ca (912).** \[Īya \+ upamānā \+ ca, 3\]
 
 Nāmato upamānā ācāratthe ca **īya**paccayo hoti.
 

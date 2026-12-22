@@ -31,7 +31,7 @@ def main():
     S.DPD_FILTRO = a.dpd_filtro
     d = json.load(open(S.REGLAS, encoding="utf-8"))
     filas = []
-    for c in d["ce"]:
+    for c in map(S.OP.con_grafia, d["ce"]):
         r = S.solucionar(c["f"])
         filas.append({
             "f": c["f"],

@@ -138,6 +138,42 @@ glosa emergente.
 
 - Enlazar a https://buddha-dhamma.net en lugar de reproducir el pasaje.
 
+## 4 bis. Cómo se escribe el sandhi en el pāḷi citado (IEBH, 2026-12-22)
+
+Vale para Kaccāyana publicado y para los borradores del Saddanīti, en las dos
+ediciones. Sigue la «edición moderna» del IEBH (palabras separadas en la
+juntura; los compuestos nunca se parten), con estas tres reglas:
+
+1. **Apóstrofo donde se pierde una vocal**: *n’ asi*, *yass’ āsavā*, *’va*
+   (*iva*, *eva*), *h’ evaṃ* cuando es *hi* + *evaṃ*. Una vocal larga que ya
+   era larga antes del sandhi conserva el apóstrofo (*yass’ āsavā*).
+2. **Guiones a los dos lados de la consonante insertada** (*āgama*):
+   *na-y-imassa*, *samma-d-akkhātā*, *pa-g-eva*, *putha-g-eva*, *yatha-r-iva*, *tatha-r-iva*. Esto incluye
+   Kacc. §42, §43 y §403.
+3. **Junto cuando el sandhi alarga o cambia de otro modo la vocal
+   siguiente**: *itthāyaṃ*, *tatrāyaṃ*, *saddhīdha*, *appassutāyaṃ*, *nāyyo*,
+   *nopeti* (na + upeti), *evumaṃ* (eva + imaṃ). Ahí no se escribe apóstrofo,
+   porque la vocal resultante no es la de ninguna de las dos palabras. El
+   apóstrofo, sólo cuando la vocal siguiente queda como estaba (*yass’ āsavā*,
+   *n’ asi*).
+
+4. **El niggahīta perdido lleva apóstrofo, como la vocal perdida**:
+   *buddhāna’ sāsanaṃ*, *ariyasaccāna’ dassanaṃ*, *kamma’ ca*, *ya’ m’ āsi*
+   (IEBH, 2026-12-22).
+
+Excepciones:
+
+- **«ti» siempre aparte**, aunque el sandhi alargue la vocal anterior:
+  *lokassā ti*, *gacchāmī ti*, *sādhū ti*; también *vijjū ’va*. El IEBH lo
+  fija así a sabiendas de que rompe la regla 3 (2026-12-22).
+- *ti-y-antaṃ*, *ti-y-addhaṃ*, con la ‘y’ como inserción; *pavuccati* queda
+  como está (IEBH, 2026-12-22).
+- Saddanīti §56, *h-ev’ atthi, h-evaṃ natthi* (la ‘h’ como
+inserción), por decisión del IEBH del 2026-12-22.
+
+Las secuencias de formación paso a paso («pag eva → …») enseñan a propósito la
+forma intermedia: no se corrigen por esta regla sin consultarlo.
+
 ## 5. Marcas de trabajo
 
 - `<!-- DUDA: ... -->`      cuestión sin resolver
