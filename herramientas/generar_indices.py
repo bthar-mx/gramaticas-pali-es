@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
@@ -85,6 +86,16 @@ OBRAS = [
      "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
      "gramática de Moggallāna."),
 ]
+
+# Obras previstas con aviso: su tarjeta es un botón que abre una ventana con
+# este texto (es, en). Pedido del IEBH, 2026-12-22. Cuando la obra se publique
+# basta con poner su dirección en OBRAS, en lugar de None: la tarjeta pasa a
+# ser un enlace y el aviso deja de salir.
+AVISOS = {
+    "Saddanīti": (
+        "Saddanīti estará disponible a partir del 1 de enero de 2027.",
+        "Saddanīti will be available from 1 January 2027."),
+}
 
 RECURSOS = [
     ("sandhi/", "__SANDHI_BADGE__", "Sandhi — referencia interactiva",
@@ -973,6 +984,38 @@ def grupos_recursos():
     return "\n".join(bloques)
 
 
+def id_aviso(titulo):
+    llano = unicodedata.normalize("NFD", titulo.lower())
+    return "aviso-" + re.sub(r"[^a-z]", "", llano)
+
+
+def tarjeta_obra(href, titulo, desc):
+    """La tarjeta de una obra que no es Kaccāyana: enlace si está publicada,
+    botón si tiene aviso, y si no, sólo texto."""
+    estado = bi("en curso", "in progress") if href else bi("prevista")
+    dentro = ('<span class="ini-prev-e">{0}</span>'
+              '<span class="ini-prev-t">{1}</span>'
+              '<span class="ini-prev-d">{2}</span>').format(estado, titulo, bi(desc))
+    if href:
+        return '<li><a class="ini-prev activa" href="{0}">{1}</a></li>'.format(href, dentro)
+    if titulo in AVISOS:
+        return ('<li><button class="ini-prev activa" type="button" '
+                'aria-haspopup="dialog" onclick="var d=document.getElementById('
+                "'{0}'" ');d.showModal?d.showModal():d.setAttribute(\'open\',\'\')">'
+                '{1}</button></li>').format(id_aviso(titulo), dentro)
+    return '<li class="ini-prev">{0}</li>'.format(dentro)
+
+
+def ventana_aviso(titulo):
+    """La ventana del aviso. Se cierra con su botón, con Esc y pulsando fuera."""
+    i = id_aviso(titulo)
+    return ('<dialog class="ini-aviso" id="{0}" aria-labelledby="{0}-t" '
+            'onclick="if(event.target===this)this.close()">'
+            '<form method="dialog"><h3 id="{0}-t">{1}</h3><p>{2}</p>'
+            '<button class="ini-btn prim">{3}</button></form></dialog>\n').format(
+                i, titulo, bi(*AVISOS[titulo]), bi("Cerrar", "Close"))
+
+
 def portada(pub):
     secc = mapa_secciones()
     caps = secc["capitulos"]
@@ -1004,10 +1047,14 @@ def portada(pub):
     kacc = OBRAS[0]
     previstas = [o for o in OBRAS if not o[0]]
     en_curso = len(OBRAS) - len(previstas)
-    resumen = bi("{0} traducción en curso, {1} previstas".format(
-                     NUMEROS[en_curso][0], NUMEROS[len(previstas)][0]),
-                 "{0} translation in progress, {1} planned".format(
-                     NUMEROS[en_curso][1], NUMEROS[len(previstas)][1]))
+    resumen = bi("{0} {1} en curso, {2} previstas".format(
+                     NUMEROS[en_curso][0].capitalize(),
+                     "traducción" if en_curso == 1 else "traducciones",
+                     NUMEROS[len(previstas)][0]),
+                 "{0} {1} in progress, {2} planned".format(
+                     NUMEROS[en_curso][1].capitalize(),
+                     "translation" if en_curso == 1 else "translations",
+                     NUMEROS[len(previstas)][1]))
     obra = (
         '<article class="ini-obra">\n'
         '<div class="ini-obra-cab"><h3><a href="kaccayana/">{titulo}</a></h3>'
@@ -1018,10 +1065,8 @@ def portada(pub):
             titulo=kacc[1], desc=bi(kacc[2]), baldosas="\n".join(baldosas),
             estado=bi("{0} de {1} capítulos · {2}".format(n_pub, len(CAPITULOS_KACC), total),
                       "{0} of {1} chapters · {2}".format(n_pub, len(CAPITULOS_KACC), total)))
-    otras = "\n".join(
-        '<li class="ini-prev"><span class="ini-prev-e">{0}</span>'
-        '<span class="ini-prev-t">{1}</span><span class="ini-prev-d">{2}</span></li>'
-        .format(bi("prevista"), titulo, bi(desc)) for _h, titulo, desc in previstas)
+    otras = "\n".join(tarjeta_obra(*o) for o in OBRAS[1:])
+    avisos = "".join(ventana_aviso(t) for _h, t, _d in previstas if t in AVISOS)
 
     heroe = (
         '<p class="idx-lede ini-lede">' + bi(
@@ -1042,7 +1087,7 @@ def portada(pub):
         '<section class="ini-sec" aria-labelledby="t-obras">\n'
         '<div class="ini-sec-cab"><h2 id="t-obras">' + bi('Obras') + '</h2>'
         '<span>' + resumen + '</span></div>\n'
-        + obra + '\n<ul class="ini-prevs">\n' + otras + '\n</ul>\n</section>\n\n'
+        + obra + '\n<ul class="ini-prevs">\n' + otras + '\n</ul>\n' + avisos + '</section>\n\n'
         '<section class="ini-sec" id="recursos" aria-labelledby="t-recursos">\n'
         '<div class="ini-sec-cab"><h2 id="t-recursos">' + bi('Recursos') + '</h2>'
         '<a href="recursos/">' + bi('Todos los recursos →', 'All resources →')

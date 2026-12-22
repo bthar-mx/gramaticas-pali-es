@@ -1109,6 +1109,26 @@ a.ini-cap:hover { background: var(--accent-bg); border-color: var(--accent-mid);
 .ini-prev-e { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text3); }
 .ini-prev-t { font: 400 20px/1.25 var(--display); }
 .ini-prev-d { font-size: .88rem; line-height: 1.5; color: var(--text2); }
+/* La obra que se puede pulsar: enlace si está publicada, botón si abre un
+   aviso (Saddanīti, 2026-12-22). */
+.ini-prev.activa {
+  width: 100%; height: 100%; font: inherit; text-align: left; text-decoration: none;
+  background: var(--bg3); border-color: var(--border2); color: var(--text); cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.ini-prev.activa:hover { background: var(--accent-bg); border-color: var(--accent-mid); }
+.ini-prev.activa:focus-visible { outline: 2px solid var(--accent-mid); outline-offset: 2px; }
+.ini-prev.activa .ini-prev-t { color: var(--accent); }
+.ini-aviso {
+  margin: auto; width: min(26rem, calc(100vw - 32px)); padding: 0;
+  background: var(--bg2); color: var(--text);
+  border: 1px solid var(--border2); border-radius: var(--rl);
+}
+.ini-aviso::backdrop { background: rgba(0,0,0,.45); }
+.ini-aviso form { padding: 1.5rem 1.6rem; }
+.ini .ini-aviso h3 { font: 700 24px/1.2 var(--display); text-transform: none; letter-spacing: 0; color: var(--text); margin: 0 0 .5rem; }
+.ini-aviso p { margin: 0 0 1.2rem; line-height: 1.6; }
+.ini-aviso .ini-btn { font: 500 1rem var(--sans); cursor: pointer; }
 
 .ini-grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
 .ini .ini-grupo h3 {
