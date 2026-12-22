@@ -733,24 +733,24 @@ Eso que es el receptáculo, eso es “okāsa”.[^37]
 
 Eso que es un receptáculo recibe el nombre “locativo”. 
 
-Ese receptáculo es cuádruple: (1) lo que se difunde (byāpika), (2) contacto estrecho (opasilesika), (3) dominio (vesayika) y (4) cercanía (sāmīpika).
+Ese receptáculo es cuádruple: (1) el que abarca (byāpika), (2) el de contacto (opasilesika), (3) el de ámbito (vesayika) y (4) el de cercanía (sāmīpika).
 
 ---
 
-Aquí, primero, (1) **lo que se difunde** (byāpika):
+Aquí, primero, (1) **el que abarca** (byāpika):
 
 Ejemplos:
 
 1. **Jalesu** khīraṃ tiṭṭhati (la leche existe en las aguas), **tilesu** telaṃ (el aceite, en el sésamo), **ucchūsu** raso (el jugo, en las cañas de azúcar).
 
-(2) **Contacto estrecho** (opasilesika):
+(2) **El de contacto** (opasilesika):
 
 Ejemplos:
 
 1. **Pariyaṅke** rājā seti (el rey yace en el lecho).  
 2. **Āsane** upaviṭṭho saṃgho (el Sangha está sentado en el asiento).
 
-(3) **Dominio** (vesayika):
+(3) **El de ámbito** (vesayika):
 
 Ejemplos:
 
@@ -758,7 +758,7 @@ Ejemplos:
 2. **Antalikkhe** vāyū vāyanti (los vientos soplan en el cielo).  
 3. **Ākāse** sakuṇā pakkhandanti (los pájaros vuelan en el espacio).
 
-(4) **Cercanía** (sāmīpika):
+(4) **El de cercanía** (sāmīpika):
 
 Ejemplos:
 

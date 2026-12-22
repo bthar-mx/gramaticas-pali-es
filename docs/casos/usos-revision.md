@@ -1912,7 +1912,7 @@ Rū. §319 = Kacc. §302 = Sadd. 630 · Rū. §320 = Kacc. §278 = Sadd. 572–5
 
 > Rū. §320: el receptáculo en que se asienta la acción del sujeto o del objeto; de cuatro clases.
 
-#### 1.a. *byāpika* — lo que se difunde `cap3`
+#### 1.a. *byāpika* — el que abarca `cap3`
 
 Rū. §320 = Kacc. §278 = Sadd. 572–573
 
@@ -1920,13 +1920,13 @@ Rū. §320 = Kacc. §278 = Sadd. 572–573
 
 > **Corrección al PDF:** PDF: «absolute contact»; byāpika es lo que impregna todo el receptáculo (`glosario.md`: «que abarca; permeante»).
 
-#### 1.b. *opasilesika* — contacto estrecho `cap3`
+#### 1.b. *opasilesika* — el de contacto `cap3`
 
 Rū. §320 = Kacc. §278 = Sadd. 572–573
 
 - ***āsane** nisinno saṃgho* — el Sangha está sentado en el asiento `cap3`
 
-#### 1.c. *sāmīpika* — cercanía `cap3`
+#### 1.c. *sāmīpika* — el de cercanía `cap3`
 
 Rū. §320 = Kacc. §278 = Sadd. 572–573
 
@@ -1934,7 +1934,7 @@ Rū. §320 = Kacc. §278 = Sadd. 572–573
 
 > **Corrección al PDF:** PDF «Savatthiyaṃ» → Sāvatthiyaṃ. El texto de Rū. del proyecto trae la misma errata; la glosa inmediata dice «Sāvatthiyā».
 
-#### 1.d. *vesayika* — dominio `cap3`
+#### 1.d. *vesayika* — el de ámbito `cap3`
 
 Rū. §320 = Kacc. §278 = Sadd. 572–573
 
