@@ -303,7 +303,7 @@ Secuencia:
 
 Saramhā asarūpā paro saro {lopaṃ|elisión} pappoti vā.
 
-Cattāro ’me bhikkhave dhammā (A. i, 311), kinnu ’mā ’va samaṇiyo (Vin. iii, 304).
+Cattāro ’me bhikkhave dhammā (A. i, 311), kinnu ’mā ’va samaṇiyo (Vin. ii, 304).
 
 **Vā** ti kasmā? Pañc’ indriyāni (Abhi. iii, 1), tay’ assu dhammā jahitā bhavanti (Khu. i, 6).
 

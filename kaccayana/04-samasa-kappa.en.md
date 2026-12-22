@@ -212,9 +212,9 @@ Sīlañ ca paññāṇañ ca sīlapaññāṇaṃ (A. ii, 26); samatho ca vipass
 
 ---
 
-Likewise, in a copulative compound (dvanda) there is also [singular and neuter gender] of parts of beings (pāṇi-aṅga), musical instruments (tūriya-aṅga), parts of a vehicle (yogga-aṅga), parts of an army (senaṅga), small creatures (khuddajantuka), different enemies (vividhaviruddha), opposite meaning (visabhāgattha), etc. (ādi).
+Likewise, in a copulative compound (dvanda) there is also [singular and neuter gender] of parts of beings (pāṇi-aṅga), musical instruments (tūriya-aṅga), parts of a vehicle (yogga-aṅga), parts of an army (senaṅga), small creatures (khuddajantuka), different enemies (vividhaviruddha), things different but akin (visabhāgattha), etc. (ādi).
 
-Likewise, in a copulative compound there is singular and neuter gender of parts of beings, musical instruments, parts of a vehicle, parts of an army, small creatures, different enemies and opposite meaning, etc.
+Likewise, in a copulative compound there is singular and neuter gender of parts of beings, musical instruments, parts of a vehicle, parts of an army, small creatures, different enemies and things different but akin, etc.
 
 ---
 
@@ -262,7 +262,7 @@ Thus in the meaning of different enemies.
 2. Samatho ca vipassanā ca **samathavipassanaṃ** (tranquility and insight).
 3. Vijjā ca caraṇañ ca **vijjācaraṇaṃ** (vision and conduct).
 
-Thus in the meaning of opposites.
+Thus in the meaning of things different but akin.
 
 What is the purpose of taking “ādi” (etcetera)? To include the following: Dāsī ca dāso ca **dāsidāsaṃ** (female and male slave); itthī ca pumā ca **itthipumaṃ** (female and male); patto ca cīvarañ ca **pattacīvaraṃ** (bowl and robe); chattañ ca upāhanā ca **chattupāhanaṃ** (umbrella and sandals); tikañ ca catukkañ ca **tikacatukkaṃ** (triad and quartet); veno ca rathakāro ca **venarathakāraṃ** (bamboo weaver and chariot maker); sākuṇiko ca māgaviko ca **sākuṇikamāgavikaṃ** (fowler and hunter); dīgho ca majjhimo ca **dīghamajjhimaṃ** (long and middle), etc.
 

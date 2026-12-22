@@ -212,9 +212,9 @@ Sīlañ ca paññāṇañ ca sīlapaññāṇaṃ (A. ii, 26); samatho ca vipass
 
 ---
 
-Asimismo, en un compuesto copulativo (dvanda) hay también [singular y género neutro] de las partes de los seres (pāṇi-aṅga), los instrumentos musicales (tūriya-aṅga), las partes de un vehículo (yogga-aṅga), las partes de un ejército (senaṅga), las criaturas pequeñas (khuddajantuka), los diversos enemigos (vividhaviruddha), el significado opuesto (visabhāgattha), etcétera (ādi).
+Asimismo, en un compuesto copulativo (dvanda) hay también [singular y género neutro] de las partes de los seres (pāṇi-aṅga), los instrumentos musicales (tūriya-aṅga), las partes de un vehículo (yogga-aṅga), las partes de un ejército (senaṅga), las criaturas pequeñas (khuddajantuka), los diversos enemigos (vividhaviruddha), las cosas distintas pero afines (visabhāgattha), etcétera (ādi).
 
-Asimismo, en un compuesto copulativo hay singular y género neutro de las partes de los seres, los instrumentos musicales, las partes de un vehículo, las partes de un ejército, las criaturas pequeñas, los diversos enemigos y el significado opuesto, etcétera.
+Asimismo, en un compuesto copulativo hay singular y género neutro de las partes de los seres, los instrumentos musicales, las partes de un vehículo, las partes de un ejército, las criaturas pequeñas, los diversos enemigos y las cosas distintas pero afines, etcétera.
 
 ---
 
@@ -262,7 +262,7 @@ Así en el significado de diversos enemigos.
 2. Samatho ca vipassanā ca **samathavipassanaṃ** (tranquilidad e introspección).
 3. Vijjā ca caraṇañ ca **vijjācaraṇaṃ** (visión y conducta).
 
-Así en el significado de opuestos.
+Así en el significado de cosas distintas pero afines.
 
 ¿Cuál es la finalidad de tomar “ādi” (etcétera)? Para incluir los siguientes: Dāsī ca dāso ca **dāsidāsaṃ** (esclava y esclavo); itthī ca pumā ca **itthipumaṃ** (mujer y hombre); patto ca cīvarañ ca **pattacīvaraṃ** (cuenco y túnica); chattañ ca upāhanā ca **chattupāhanaṃ** (sombrilla y sandalias); tikañ ca catukkañ ca **tikacatukkaṃ** (tríada y tétrada); veno ca rathakāro ca **venarathakāraṃ** (tejedor de bambú y constructor de carros); sākuṇiko ca māgaviko ca **sākuṇikamāgavikaṃ** (pajarero y cazador); dīgho ca majjhimo ca **dīghamajjhimaṃ** (largo y mediano), etcétera.
 
