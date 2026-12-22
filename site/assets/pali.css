@@ -1107,6 +1107,11 @@ a.ini-cap:hover { background: var(--accent-bg); border-color: var(--accent-mid);
   border: 1px solid var(--border); border-radius: var(--rl);
 }
 .ini-prev-e { font: 500 11px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text3); }
+/* «Próximamente · fecha»: rellena, para que se vea de lejos. */
+.ini-prev-e.pronto {
+  align-self: flex-start; padding: .3em .65em; margin-bottom: 4px; border-radius: var(--r);
+  background: var(--haritala); color: var(--bg2); font-weight: 600; letter-spacing: .04em;
+}
 .ini-prev-t { font: 400 20px/1.25 var(--display); }
 .ini-prev-d { font-size: .88rem; line-height: 1.5; color: var(--text2); }
 /* La obra que se puede pulsar: enlace si está publicada, botón si abre un

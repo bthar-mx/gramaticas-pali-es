@@ -81,20 +81,29 @@ OBRAS = [
      "de segunda capa."),
     (None, "Padarūpasiddhi",
      "De Buddhappiya. Reordena el material de Kaccāyana por temas."),
-    (None, "Saddanīti", "De Aggavaṃsa. La gramática pāḷi más extensa."),
+    (None, "Saddanīti · Suttamālā",
+     "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Suttamālā, "
+     "la parte de los aforismos."),
     (None, "Nirutti-dīpanī",
      "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
      "gramática de Moggallāna."),
 ]
 
 # Obras previstas con aviso: su tarjeta es un botón que abre una ventana con
-# este texto (es, en). Pedido del IEBH, 2026-12-22. Cuando la obra se publique
+# este texto (es, en), y en lugar de «prevista» lleva la leyenda de LEYENDAS,
+# con la fecha. Pedidos del IEBH, 2026-12-22. Cuando la obra se publique
 # basta con poner su dirección en OBRAS, en lugar de None: la tarjeta pasa a
 # ser un enlace y el aviso deja de salir.
 AVISOS = {
-    "Saddanīti": (
-        "Saddanīti estará disponible a partir del 1 de enero de 2027.",
-        "Saddanīti will be available from 1 January 2027."),
+    "Saddanīti · Suttamālā": (
+        "Los primeros capítulos de la traducción de Suttamālā estarán "
+        "disponibles a partir del 1 de enero de 2027.",
+        "The first chapters of the translation of Suttamālā will be "
+        "available from 1 January 2027."),
+}
+LEYENDAS = {
+    "Saddanīti · Suttamālā": ("Próximamente · 1 de enero de 2027",
+                              "Coming soon · 1 January 2027"),
 }
 
 RECURSOS = [
@@ -258,8 +267,10 @@ EN = {
         "second-layer source.",
     "De Buddhappiya. Reordena el material de Kaccāyana por temas.":
         "By Buddhappiya. It rearranges Kaccāyana's material by topic.",
-    "De Aggavaṃsa. La gramática pāḷi más extensa.":
-        "By Aggavaṃsa. The most extensive of the Pāḷi grammars.",
+    "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Suttamālā, "
+    "la parte de los aforismos.":
+        "By Aggavaṃsa. The most extensive of the Pāḷi grammars. Translation "
+        "of Suttamālā, the part with the aphorisms.",
     "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
     "gramática de Moggallāna.":
         "By Ledi Sayadaw. His own explanation, in Pāḷi, of the aphorisms of "
@@ -992,10 +1003,13 @@ def id_aviso(titulo):
 def tarjeta_obra(href, titulo, desc):
     """La tarjeta de una obra que no es Kaccāyana: enlace si está publicada,
     botón si tiene aviso, y si no, sólo texto."""
-    estado = bi("en curso", "in progress") if href else bi("prevista")
-    dentro = ('<span class="ini-prev-e">{0}</span>'
+    pronto = not href and titulo in LEYENDAS
+    estado = (bi("en curso", "in progress") if href
+              else bi(*LEYENDAS[titulo]) if pronto else bi("prevista"))
+    dentro = ('<span class="ini-prev-e{3}">{0}</span>'
               '<span class="ini-prev-t">{1}</span>'
-              '<span class="ini-prev-d">{2}</span>').format(estado, titulo, bi(desc))
+              '<span class="ini-prev-d">{2}</span>').format(
+                  estado, titulo, bi(desc), " pronto" if pronto else "")
     if href:
         return '<li><a class="ini-prev activa" href="{0}">{1}</a></li>'.format(href, dentro)
     if titulo in AVISOS:
