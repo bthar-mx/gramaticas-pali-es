@@ -16,7 +16,7 @@
     Vakkhāmi suttahitam ettha Susandhikappaṃ.[^2]  
    Having saluted the excellent Buddha, honored by the three worlds, and the highest, together with the pure Dhamma, and the noble Order, I will expound here the good chapter on Sandhi which is beneficial to the Word of the Buddha, for the sake of understanding well the noble meaning of the Word of the Teacher.  
 2) Seyyaṃ jineritanayena budhā labhanti,  
-    Tañ cāpi tassa vacanatthasubodhanena,  
+    Tañ cā pi tassa vacanatthasubodhanena,  
     Atthañ ca akkharapadesu amohabhāvā,  
     Seyyatthiko padam ato vividhaṃ suṇeyya.  
    The wise attained the best[^3] by the way taught by the Victorious One; that way they attained by knowing well the meaning of His word; the meaning they attained by non-confusion of the meaning in letters and words. Therefore, let the one who wishes the best listen to the various \[letters and\] words.
@@ -171,7 +171,7 @@ What is the benefit of that \[calling it “niggahita”\]? \[It is beneficial i
 
 **9\. 11\. Parasamaññā payoge.** \[Para \+ samaññā \+ payoge, 3\]
 
-Yā ca pana paresu sakkataganthesu samaññā {ghosā|voiced} ti vā {aghosā|voiceless} ti vā, tā payoge sati etthāpi yujjante.
+Yā ca pana paresu sakkataganthesu samaññā {ghosā|voiced} ti vā {aghosā|voiceless} ti vā, tā payoge sati etthā pi yujjante.
 
 Tattha ghosā nāma: ga gha ṅa; ja jha ña; ḍa ḍha ṇa; da dha na; ba bha ma; ya ra la va ha ḷa. Iti **ghosā** nāma. Aghosā nāma: ka kha; ca cha; ṭa ṭha; ta tha; pa pha; sa. Iti **aghosā** nāma.
 
@@ -2135,7 +2135,7 @@ Counter-examples:
 
 **Putha** icc etassa anto saro byañjane pare **u**kāro hoti. 
 
-Puthujjano (D. i, 3), puthubhūtaṃ (D. ii, 89). **Anta**ggahaṇena aputhassāpi sare pare antassa **u**kāro hoti. Manuññaṃ (Khu. ii, 119).
+Puthujjano (D. i, 3), puthubhūtaṃ (D. ii, 89). **Anta**ggahaṇena aputhassā pi sare pare antassa **u**kāro hoti. Manuññaṃ (Khu. ii, 119).
 
 ---
 

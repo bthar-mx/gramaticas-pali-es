@@ -16,7 +16,7 @@
     Vakkhāmi suttahitam ettha Susandhikappaṃ.[^2]  
    Habiendo saludado al excelente Buddha, el sumo, honrado por los tres mundos, junto con el puro Dhamma y la noble Orden, expondré aquí el buen capítulo sobre Sandhi, que es beneficioso para la Palabra del Buddha, a fin de comprender bien el noble significado de la Palabra del Maestro.  
 2) Seyyaṃ jineritanayena budhā labhanti,  
-    Tañ cāpi tassa vacanatthasubodhanena,  
+    Tañ cā pi tassa vacanatthasubodhanena,  
     Atthañ ca akkharapadesu amohabhāvā,  
     Seyyatthiko padam ato vividhaṃ suṇeyya.  
    Los sabios alcanzan lo mejor[^3] por medio del camino expuesto por el Victorioso; ese camino lo alcanzan conociendo bien el significado de Su Palabra; el significado lo logran debido a la ausencia de confusión en el sentido de las letras y palabras. Por lo tanto, que aquel que desea lo mejor escuche las diversas \[letras y\] palabras.
@@ -171,7 +171,7 @@ Tena kvattho? Aṃ byañjane niggahitaṃ.
 
 **9\. 11\. Parasamaññā payoge.** \[Para \+ samaññā \+ payoge, 3\]
 
-Yā ca pana paresu sakkataganthesu samaññā {ghosā|sonoras} ti vā {aghosā|sordas} ti vā, tā payoge sati etthāpi yujjante.
+Yā ca pana paresu sakkataganthesu samaññā {ghosā|sonoras} ti vā {aghosā|sordas} ti vā, tā payoge sati etthā pi yujjante.
 
 Tattha ghosā nāma: ga gha ṅa; ja jha ña; ḍa ḍha ṇa; da dha na; ba bha ma; ya ra la va ha ḷa. Iti **ghosā** nāma. Aghosā nāma: ka kha; ca cha; ṭa ṭha; ta tha; pa pha; sa. Iti **aghosā** nāma.
 
@@ -2135,7 +2135,7 @@ Contraejemplos:
 
 **Putha** icc etassa anto saro byañjane pare **u**kāro hoti. 
 
-Puthujjano (D. i, 3), puthubhūtaṃ (D. ii, 89). **Anta**ggahaṇena aputhassāpi sare pare antassa **u**kāro hoti. Manuññaṃ (Khu. ii, 119).
+Puthujjano (D. i, 3), puthubhūtaṃ (D. ii, 89). **Anta**ggahaṇena aputhassā pi sare pare antassa **u**kāro hoti. Manuññaṃ (Khu. ii, 119).
 
 ---
 

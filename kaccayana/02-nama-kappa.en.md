@@ -5066,7 +5066,7 @@ What is the purpose of saying ‘va’? \[This sutta does not apply when ‘va�
 
 Kuhiṃ gacchasi, kuhaṃ gacchasi. 
 
-**Ca**ggahaṇena **hiñcanaṃ-dācanaṃ**paccayesu paresu aññatthāpi **ku** hoti. Kuhiñcanaṃ, kudācanaṃ.
+**Ca**ggahaṇena **hiñcanaṃ-dācanaṃ**paccayesu paresu aññatthā pi **ku** hoti. Kuhiñcanaṃ, kudācanaṃ.
 
 ---
 
@@ -5655,7 +5655,7 @@ Examples:
 
 **Kim** icc etasmā **va**-paccayo hoti sattamyatthe. 
 
-Kva gato ’si tvaṃ devānaṃ piyatissa.
+Kva gato ’si tvaṃ Devānaṃpiyatissa.
 
 ---
 
@@ -5667,7 +5667,7 @@ In the meaning of the seventh \[inflection\], after “kiṃ” there is the suf
 
 Examples:
 
-1. **Kva gato ’si tvaṃ Devānaṃ Piyatissa** (where have you gone, Devānaṃ Piyatissa?):
+1. **Kva gato ’si tvaṃ Devānaṃpiyatissa** (where have you gone, Devānaṃpiyatissa?):
 
   * **Kva** \= kiṃ \+ va (‘va’ is used in the meaning of the seventh inflection (§251); “kiṃ” is substituted by “ka” (§227); ‘a’ is elided (§83)).
 

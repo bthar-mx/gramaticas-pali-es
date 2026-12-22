@@ -1139,7 +1139,7 @@ Examples:
 
 [^11]: The other words are “ya”, “ta”, “eta” and “ima”.
 
-[^12]: “Hentañ ca taṃ puññañ cā ti mahāpuññan” ti payogo va sundaro.
+[^12]: “Hentañ ca taṃ puññañ cā ti mahāpuññan” ti payogo ’va sundaro.
 
 [^13]: The sutta says “mahataṃ”, sixth inflection plural (genitive plural), instead of “mahato”, sixth inflection singular.
 

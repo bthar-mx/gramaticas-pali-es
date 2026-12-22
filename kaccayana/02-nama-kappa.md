@@ -5066,7 +5066,7 @@ Ejemplos:
 
 Kuhiṃ gacchasi, kuhaṃ gacchasi. 
 
-**Ca**ggahaṇena **hiñcanaṃ-dācanaṃ**paccayesu paresu aññatthāpi **ku** hoti. Kuhiñcanaṃ, kudācanaṃ.
+**Ca**ggahaṇena **hiñcanaṃ-dācanaṃ**paccayesu paresu aññatthā pi **ku** hoti. Kuhiñcanaṃ, kudācanaṃ.
 
 ---
 
@@ -5654,7 +5654,7 @@ Ejemplos:
 
 **Kim** icc etasmā **va**-paccayo hoti sattamyatthe. 
 
-Kva gato ’si tvaṃ devānaṃ piyatissa.
+Kva gato ’si tvaṃ Devānaṃpiyatissa.
 
 ---
 
@@ -5666,7 +5666,7 @@ En el significado de la séptima \[inflexión\], tras “kiṃ” hay el sufijo 
 
 Ejemplos:
 
-1. **Kva gato ’si tvaṃ Devānaṃ Piyatissa** (¿adónde has ido, Devānaṃ Piyatissa?):
+1. **Kva gato ’si tvaṃ Devānaṃpiyatissa** (¿adónde has ido, Devānaṃpiyatissa?):
 
   * **Kva** \= kiṃ \+ va (‘va’ se usa con el significado de la séptima inflexión (§251); “kiṃ” se sustituye por “ka” (§227); ‘a’ se elide (§83)).
 

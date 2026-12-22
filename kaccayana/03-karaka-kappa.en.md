@@ -1158,7 +1158,7 @@ Examples:
 
 Apādānakārake pañcamīvibhatti hoti.
 
-Pāpā cittaṃ nivāraye (Khu. i, 30); abbhā mutto va candimā (Khu. i, 39), bhayā muccati so naro.
+Pāpā cittaṃ nivāraye (Khu. i, 30); abbhā mutto ’va candimā (Khu. i, 39), bhayā muccati so naro.
 
 ---
 
@@ -1171,7 +1171,7 @@ In the starting point there is the fifth inflection.
 Examples:
 
 1. **Pāpā** cittaṃ nivāraye (\[one\] should restrain the mind from evil).
-2. **Abbhā** mutto va candimā (like the moon freed from the cloud).
+2. **Abbhā** mutto ’va candimā (like the moon freed from the cloud).
 3. **Bhayā** muccati so naro (that man is freed from danger or fear).
 
 ---

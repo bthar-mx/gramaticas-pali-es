@@ -1247,7 +1247,7 @@ Examples:
 
 ---
 
-**386\. 410\. Tiye du-tāpi ca (818).** \[Tiye \+ du-tā \+ api \+ ca, 4\]
+**386\. 410\. Tiye du-tā pi ca (818).** \[Tiye \+ du-tā \+ api \+ ca, 4\]
 
 **Dvi** **ti** icc etesaṃ **du** **ta** icc ete ādesā honti **tiya**paccaye pare.
 
@@ -1925,7 +1925,7 @@ What is the use of the name “vuddhi”? [To employ it in suttas like] “Vuddh
 
 [^26]:  Dvidaṇḍo, ekadaṇḍo (K).
 
-[^27]:  Dudi-ādesā honti. Durattaṃ, dirattaṃ (K). Dutiādesā honti. durattaṃ, tirattaṃ (Sī, K). Apiggahaṇena aññatthā pi dvisaddassa duādeso hoti, ca-saddena di ca. Dve rattiyo durattaṃ, duvidhaṃ, duvaṅgaṃ, dirattaṃ, diguṇaṃ, digu (Rū). Tesu padarūpasiddhipāṭṭho va sundaro. Tena saṃsanditvā ayam pi Kaccāyanavuttipāṭho visodhito. (Translation of the Rūpasiddhi passage and of the closing remark: By taking “api”, “dvi” is substituted by ‘du’ also elsewhere, and with the word “ca”, also by ‘di’: dve rattiyo → durattaṃ, duvidhaṃ, duvaṅgaṃ, dirattaṃ, diguṇaṃ, digu (Rū). Of those [readings], that of the Padarūpasiddhi is the best; collated with it, this reading of the Kaccāyanavutti has also been emended.)
+[^27]:  Dudi-ādesā honti. Durattaṃ, dirattaṃ (K). Dutiādesā honti. durattaṃ, tirattaṃ (Sī, K). Apiggahaṇena aññatthā pi dvisaddassa duādeso hoti, ca-saddena di ca. Dve rattiyo durattaṃ, duvidhaṃ, duvaṅgaṃ, dirattaṃ, diguṇaṃ, digu (Rū). Tesu padarūpasiddhipāṭṭho ’va sundaro. Tena saṃsanditvā ayam pi Kaccāyanavuttipāṭho visodhito. (Translation of the Rūpasiddhi passage and of the closing remark: By taking “api”, “dvi” is substituted by ‘du’ also elsewhere, and with the word “ca”, also by ‘di’: dve rattiyo → durattaṃ, duvidhaṃ, duvaṅgaṃ, dirattaṃ, diguṇaṃ, digu (Rū). Of those [readings], that of the Padarūpasiddhi is the best; collated with it, this reading of the Kaccāyanavutti has also been emended.)
 
 [^28]:  If one adds a half it becomes four.
 
@@ -1963,7 +1963,7 @@ What is the use of the name “vuddhi”? [To employ it in suttas like] “Vuddh
 
 [^45]:  Ājjavaṃ (K). Ujuno bhāvo ajjavaṃ, pa, saṃyoge ādirassattaṅ ca (Rū. 380). Sogatamatavasena pana “ujuno bhāvo ajjavo” ti ākāro rassam āpajjati, so ca saddapulliṅgattaṃ yebhuyyena (Sad. 857). (Translation of the Rūpasiddhi and Saddanīti passages: “The state of the straight is ajjavaṃ” —etc.—, and before a conjunct [consonant] there is also shortening of the initial [vowel] (Rū. 380). According to the Buddhist (sogata) doctrine, in “ujuno bhāvo ajjavo” the [vowel] ‘ā’ is shortened, and that [word] is generally of masculine gender (Sad. 857).)
 
-[^46]:  Opanayiko va opaneyyiko (Sad. 237-piṭṭhe).
+[^46]:  Opanayiko ’va opaneyyiko (Sad. 237-piṭṭhe).
 
 [^47]:  Suvaṇṇadharāhi (K).
 

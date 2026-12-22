@@ -1157,7 +1157,7 @@ Ejemplos:
 
 Apādānakārake pañcamīvibhatti hoti.
 
-Pāpā cittaṃ nivāraye (Khu. i, 30); abbhā mutto va candimā (Khu. i, 39), bhayā muccati so naro.
+Pāpā cittaṃ nivāraye (Khu. i, 30); abbhā mutto ’va candimā (Khu. i, 39), bhayā muccati so naro.
 
 ---
 
@@ -1170,7 +1170,7 @@ En el caso ablativo hay la quinta inflexión.
 Ejemplos:
 
 1. **Pāpā** cittaṃ nivāraye (\[uno\] debería contener la mente del mal).  
-2. **Abbhā** mutto va candimā (como la luna liberada de la nube).  
+2. **Abbhā** mutto ’va candimā (como la luna liberada de la nube).  
 3. **Bhayā** muccati so naro (ese hombre se libera del peligro o temor).
 
 ---
