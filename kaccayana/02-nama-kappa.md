@@ -5390,7 +5390,7 @@ Guṇavatī, guṇavantī; kulavatī, kulavantī; satimatī, satimantī; mahatī
 
 ---
 
-Opcionalmente, cuando sigue ‘ī’, \[hay\] ‘ta’ de ‘ntu’.
+Cuando sigue ‘ī’, \[hay\] ‘ta’ de ‘ntu’.
 
 Opcionalmente, cuando sigue la letra ‘ī’, todo el sufijo ‘ntu’ deviene ‘ta’.
 
@@ -6107,7 +6107,7 @@ Ejemplos:
 
 [^16]:  Nota: ambos cambios, ‘ava’ → ‘o’ y ‘o’ → ‘u’, se denominan *viparīta* (transformación).
 
-[^17]:  Para impedir la aplicación de la regla opcional (*vibhāsa-nivattana*) aquí.
+[^17]:  Para impedir la aplicación de la regla facultativa (*vibhāsa-nivattana*) aquí.
 
 [^18]:  “Permanece natural” (*pakati*) significa que la vocal no cambia.
 

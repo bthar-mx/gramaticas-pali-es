@@ -169,7 +169,7 @@ Upakussa apaccaṃ Opakavo, Upakussa apaccaṃ vā. Manuno apaccaṃ Mānavo (D.
 
 ---
 
-Opcionalmente, tras “Upaku” y otros, \[hay\] ‘ṇava’.
+Tras “Upaku” y otros, \[hay\] ‘ṇava’.
 
 Opcionalmente, tras “Upaku” y otros, hay el sufijo ‘ṇava’ en este significado: “descendiente de ese”.
 

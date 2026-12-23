@@ -5390,7 +5390,7 @@ Guṇavatī, guṇavantī; kulavatī, kulavantī; satimatī, satimantī; mahatī
 
 ---
 
-Optionally, when ‘ī’ follows, \[there is\] ‘ta’ of ‘ntu’.
+When ‘ī’ follows, \[there is\] ‘ta’ of ‘ntu’.
 
 Optionally, when the letter ‘ī’ follows, the whole suffix ‘ntu’ becomes ‘ta’.
 
@@ -6108,7 +6108,7 @@ What is the purpose of saying “after these”? \[This sutta does not apply whe
 
 [^16]:  Note: both changes, ‘ava’ → ‘o’ and ‘o’ → ‘u’, are called *viparīta* (transformation).
 
-[^17]:  To prevent the application of the optional rule (*vibhāsa-nivattana*) here.
+[^17]:  To prevent the application of the facultative rule (*vibhāsa-nivattana*) here.
 
 [^18]:  “Remains natural” (*pakati*) means that the vowel does not change.
 

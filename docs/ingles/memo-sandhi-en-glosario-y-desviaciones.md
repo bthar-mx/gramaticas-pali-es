@@ -673,7 +673,7 @@ Base: N-EN verbatim (ṃ throughout). The Spanish range file gives the structure
 #### (c) Problems noticed in the Spanish (reported only, not changed)
 
 1. **§519, word breakdown:** «\[Akāra-āgamo \+ hiyyattanī, ajjatanī-kālātipattīsu, 2\]» has a comma inside the compound. It should be «hiyyattanī-ajjatanī-kālātipattīsu». The comma is copied in the English heading, which has to be byte-identical.
-2. **§509, vutti:** the Pāḷi has «lopo hoti **vā**» and the Pāḷi line has a *Vā ti kimatthaṃ?*, but neither the gloss nor the vutti in Spanish says «opcionalmente». N-EN also lacks it. The English follows them.
+2. **§509, vutti:** the Pāḷi has «lopo hoti **vā**» and the Pāḷi line has a *Vā ti kimatthaṃ?*, but neither the gloss nor the vutti in Spanish says «opcionalmente». N-EN also lacks it. The English follows them. **Resolved 2026-12-23 (IEBH):** both vuttis now begin «Opcionalmente» / "Optionally".
 3. **§518, gloss:** «\[alcanzan\] **al** estado de “parassapada”» should be «el estado», as in the vutti.
 4. **§516, *kimatthaṃ*:** «¿Con qué fin se dice cuando siguen las \[inflexiones\] “asabbadhātukamhi”?» is garbled. The Pāḷi word is quoted inside its own gloss, and the inflections are named in the locative. A parallel form would be «¿Con qué fin se dice “asabbadhātukamhi” (cuando siguen las \[inflexiones\] “asabbadhātuka”)?»
 5. **Divergencias 1 and 4 vs the final Spanish:** see (b) 1–2. The divergencias file says «se tradujo» for wordings that the Spanish file does not carry.

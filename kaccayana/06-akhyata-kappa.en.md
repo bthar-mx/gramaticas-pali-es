@@ -2532,7 +2532,7 @@ Jaññā (Khu. i, 37), nāyati.
 
 \[There is\] elision of ‘nā’ or the state of ‘ya’.
 
-There is elision of the suffix ‘nā’[^93] that follows the root “ñā”, or it is changed to ‘ya’.
+Optionally, there is elision of the suffix ‘nā’[^93] that follows the root “ñā”, or it is changed to ‘ya’.
 
 ---
 

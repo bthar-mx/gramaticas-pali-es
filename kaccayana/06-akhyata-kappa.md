@@ -2536,7 +2536,7 @@ Jaññā (Khu. i, 37), nāyati.
 
 \[Hay\] elisión de ‘nā’ o el estado de ‘ya’.
 
-Hay elisión del sufijo ‘nā’[^93] que sigue a la raíz “ñā”, o bien pasa al estado de ‘ya’.
+Opcionalmente, hay elisión del sufijo ‘nā’[^93] que sigue a la raíz “ñā”, o bien pasa al estado de ‘ya’.
 
 ---
 

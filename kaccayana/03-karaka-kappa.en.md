@@ -1283,7 +1283,7 @@ Puriso purisaṃ (gāmaṃ) gāmayati, puriso purisena vā, puriso purisassa vā
 
 ---
 
-Or in the causative of ‘gati’, ‘buddhi’, ‘bhuja’, ‘paṭha’, ‘hara’, ‘kara’, ‘si’, etc.
+Optionally, in the causative of ‘gati’, ‘buddhi’, ‘bhuja’, ‘paṭha’, ‘hara’, ‘kara’, ‘si’, etc.
 
 In connection with the causative of ‘gati’ (going), ‘buddhi’ (knowing), ‘bhuja’ (eating), ‘paṭha’ (reciting), ‘hara’ (carrying), ‘kara’ (doing), ‘saya’ (lying down), etc., there is optionally the second inflection.
 

@@ -169,7 +169,7 @@ Upakussa apaccaṃ Opakavo, Upakussa apaccaṃ vā. Manuno apaccaṃ Mānavo (D.
 
 ---
 
-Optionally, after “Upaku” and others, [there is] ‘ṇava’.
+After “Upaku” and others, [there is] ‘ṇava’.
 
 Optionally, after “Upaku” and others, there is the suffix ‘ṇava’ in this meaning: “the offspring of him”.
 
