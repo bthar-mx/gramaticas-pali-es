@@ -11630,7 +11630,7 @@
      "origen": "par",
      "compuesto": "khīṇāsavo",
      "traduccion": {
-      "es": "uno cuyos āsavas están destruidos",
+      "es": "uno cuyos contaminantes están destruidos",
       "en": "one whose āsavas are destroyed"
      },
      "viggaha": [
@@ -11644,7 +11644,7 @@
       {
        "p": "āsavā",
        "g": {
-        "es": "āsavas",
+        "es": "contaminantes",
         "en": "āsavas"
        }
       },
@@ -11665,7 +11665,7 @@
       {
        "p": "khīṇāsavo",
        "g": {
-        "es": "uno cuyos āsavas están destruidos",
+        "es": "uno cuyos contaminantes están destruidos",
         "en": "one whose āsavas are destroyed"
        },
        "r": true
@@ -11679,7 +11679,7 @@
       }
      ],
      "texto": {
-      "es": "khīṇā (destruidos) āsavā (āsavas) assa (de éste) ti (por lo tanto) khīṇāsavo (uno cuyos āsavas están destruidos).",
+      "es": "khīṇā (destruidos) āsavā (contaminantes) assa (de éste) ti (por lo tanto) khīṇāsavo (uno cuyos contaminantes están destruidos).",
       "en": "khīṇā (destroyed) āsavā (āsavas) assa (of this one) ti (therefore) khīṇāsavo (one whose āsavas are destroyed)."
      },
      "L": "1081d",

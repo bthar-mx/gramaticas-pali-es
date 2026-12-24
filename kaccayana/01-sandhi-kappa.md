@@ -2,7 +2,7 @@
  **GRAMÁTICA DE KACCĀYANA**
 
 **Namo Tassa Bhagavato Arahato Sammāsambuddhassa**  
-**Homenaje al Bienaventurado, el Arahant, el Completa y Perfectamente Iluminado**
+**Homenaje al Bienaventurado, al Arahant, al Perfectamente Iluminado**
 
 **1-SANDHI-KAPPA**  
  **1-CAPÍTULO DE SANDHI**

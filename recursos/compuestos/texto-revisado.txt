@@ -1459,7 +1459,7 @@
 1081b  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka" forma=p} Otros ejemplos (Rū., p. 201). Rūpasiddhi los da sin resolución; la de khīṇāsavo sigue el modelo de chinnahattho, y la de dasabalo es la de Kacc. §328.
 1081c  {Normal} 
 1081d  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka"} khīṇāsavo
-1081e  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka"} khīṇā (destruidos) āsavā (āsavas) assa (de éste) ti (por lo tanto) khīṇāsavo (uno cuyos āsavas están destruidos).
+1081e  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka"} khīṇā (destruidos) āsavā (contaminantes) assa (de éste) ti (por lo tanto) khīṇāsavo (uno cuyos contaminantes están destruidos).
 1081f  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka" forma=anexo} «Bhikkhu arahaṃ khīṇāsavo vusitavā», M. i 5 (PTS i 4).
 1081g  {Normal} 
 1081h  {IEBH fuente="Rūpasiddhi · Kaccāyana · Tipiṭaka"} dasabalo
