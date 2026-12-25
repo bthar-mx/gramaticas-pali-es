@@ -96,10 +96,14 @@ OBRAS = [
 # ser un enlace y el aviso deja de salir.
 AVISOS = {
     "Saddanīti · Suttamālā": (
-        "Los primeros capítulos de la traducción de Suttamālā estarán "
-        "disponibles a partir del 1 de enero de 2027.",
-        "The first chapters of the translation of Suttamālā will be "
-        "available from 1 January 2027."),
+        "La traducción de Saddanīti —Padamālā (capítulos I–XIV) y Suttamālā "
+        "(capítulos XX–XXVIII)— estará disponible en español a partir del 1 de "
+        "enero de 2027. La edición inglesa de Suttamālā saldrá en borrador; la "
+        "de Padamālā, más adelante.",
+        "The translation of Saddanīti, Padamālā (chapters I–XIV) and Suttamālā "
+        "(chapters XX–XXVIII), will be available in Spanish from 1 January 2027. "
+        "The English of Suttamālā will appear as a draft; that of Padamālā will "
+        "follow later."),
 }
 LEYENDAS = {
     "Saddanīti · Suttamālā": ("Próximamente · 1 de enero de 2027",
