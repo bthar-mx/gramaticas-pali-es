@@ -79,11 +79,16 @@ OBRAS = [
      "Kaccāyana: recorre los aforismos uno a uno y suple lo que la brevedad "
      "del aforismo calla. El proyecto ya lo consulta y utiliza como fuente "
      "de segunda capa."),
-    (None, "Padarūpasiddhi",
-     "De Buddhappiya. Reordena el material de Kaccāyana por temas."),
-    (None, "Saddanīti · Suttamālā",
-     "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Suttamālā, "
-     "la parte de los aforismos."),
+    (None, "Padarūpasiddhi y su Ṭīkā",
+     "De Buddhappiya, llamado también Dīpaṅkara. Reordena por temas, en "
+     "siete secciones, el material de Kaccāyana, y forma cada palabra "
+     "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"
+     " explica lo que el texto deja implícito. Las dos se traducen "
+     "juntas, capítulo por capítulo, con los mismos números y enlaces de"
+     " una a otra."),
+    (None, "Saddanīti · Padamālā y Suttamālā",
+     "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Padamālā, "
+     "la serie de las formas, y de Suttamālā, la parte de los aforismos."),
     (None, "Nirutti-dīpanī",
      "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
      "gramática de Moggallāna."),
@@ -95,7 +100,7 @@ OBRAS = [
 # basta con poner su dirección en OBRAS, en lugar de None: la tarjeta pasa a
 # ser un enlace y el aviso deja de salir.
 AVISOS = {
-    "Saddanīti · Suttamālā": (
+    "Saddanīti · Padamālā y Suttamālā": (
         "La traducción de Saddanīti —Padamālā (capítulos I–XIV) y Suttamālā "
         "(capítulos XX–XXVIII)— estará disponible en español a partir del 1 de "
         "enero de 2027. La edición inglesa de Suttamālā saldrá en borrador; la "
@@ -104,11 +109,33 @@ AVISOS = {
         "(chapters XX–XXVIII), will be available in Spanish from 1 January 2027. "
         "The English of Suttamālā will appear as a draft; that of Padamālā will "
         "follow later."),
+    # pedido del IEBH, 2026-12-26: sin fecha exacta ni orden de las lenguas
+    "Padarūpasiddhi y su Ṭīkā": (
+        "La traducción de Padarūpasiddhi y de su Ṭīkā, en español y en inglés, "
+        "está en preparación, con la guía de las clases del Ven. U Sīlānanda. "
+        "Los primeros capítulos se publicarán a comienzos de 2027.",
+        "The translation of Padarūpasiddhi and its Ṭīkā, in Spanish and in "
+        "English, is in preparation, guided by the classes of the Ven. U "
+        "Sīlānanda. The first chapters will be published in early 2027."),
 }
 LEYENDAS = {
-    "Saddanīti · Suttamālā": ("Próximamente · 1 de enero de 2027",
-                              "Coming soon · 1 January 2027"),
+    "Saddanīti · Padamālā y Suttamālā": ("Próximamente · 1 de enero de 2027",
+                                         "Coming soon · 1 January 2027"),
+    "Padarūpasiddhi y su Ṭīkā": ("Próximamente · comienzo de 2027",
+                                 "Coming soon · early 2027"),
 }
+
+# Títulos de tarjeta que cambian con la lengua (los demás son nombres pāḷi).
+TITULOS_EN = {
+    "Padarūpasiddhi y su Ṭīkā": "Padarūpasiddhi and its Ṭīkā",
+    "Saddanīti · Padamālā y Suttamālā": "Saddanīti · Padamālā and Suttamālā",
+}
+
+
+def titulo_bi(titulo):
+    """El título de una tarjeta en las dos lenguas, si cambia de una a otra."""
+    en = TITULOS_EN.get(titulo)
+    return bi(titulo, en) if en and en != titulo else titulo
 
 RECURSOS = [
     ("sandhi/", "__SANDHI_BADGE__", "Sandhi — referencia interactiva",
@@ -269,12 +296,23 @@ EN = {
         "grammar: it goes through the aphorisms one by one and supplies what "
         "their brevity leaves unsaid. The project already consults it as a "
         "second-layer source.",
-    "De Buddhappiya. Reordena el material de Kaccāyana por temas.":
-        "By Buddhappiya. It rearranges Kaccāyana's material by topic.",
-    "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Suttamālā, "
-    "la parte de los aforismos.":
+    "De Buddhappiya, llamado también Dīpaṅkara. Reordena por temas, en "
+    "siete secciones, el material de Kaccāyana, y forma cada palabra "
+    "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"
+    " explica lo que el texto deja implícito. Las dos se traducen "
+    "juntas, capítulo por capítulo, con los mismos números y enlaces de"
+    " una a otra.":
+        "By Buddhappiya, also called Dīpaṅkara. It rearranges Kaccāyana's "
+        "material by topic, in seven sections, and forms each word step by "
+        "step, aphorism by aphorism. The Ṭīkā, by the same author, explains"
+        " what the text leaves implicit. The two are translated together, "
+        "chapter by chapter, with the same numbers and links from one to "
+        "the other.",
+    "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Padamālā, "
+    "la serie de las formas, y de Suttamālā, la parte de los aforismos.":
         "By Aggavaṃsa. The most extensive of the Pāḷi grammars. Translation "
-        "of Suttamālā, the part with the aphorisms.",
+        "of Padamālā, the series of forms (in Spanish for now), and of "
+        "Suttamālā, the part with the aphorisms.",
     "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
     "gramática de Moggallāna.":
         "By Ledi Sayadaw. His own explanation, in Pāḷi, of the aphorisms of "
@@ -1013,7 +1051,7 @@ def tarjeta_obra(href, titulo, desc):
     dentro = ('<span class="ini-prev-e{3}">{0}</span>'
               '<span class="ini-prev-t">{1}</span>'
               '<span class="ini-prev-d">{2}</span>').format(
-                  estado, titulo, bi(desc), " pronto" if pronto else "")
+                  estado, titulo_bi(titulo), bi(desc), " pronto" if pronto else "")
     if href:
         return '<li><a class="ini-prev activa" href="{0}">{1}</a></li>'.format(href, dentro)
     if titulo in AVISOS:
@@ -1031,7 +1069,7 @@ def ventana_aviso(titulo):
             'onclick="if(event.target===this)this.close()">'
             '<form method="dialog"><h3 id="{0}-t">{1}</h3><p>{2}</p>'
             '<button class="ini-btn prim">{3}</button></form></dialog>\n').format(
-                i, titulo, bi(*AVISOS[titulo]), bi("Cerrar", "Close"))
+                i, titulo_bi(titulo), bi(*AVISOS[titulo]), bi("Cerrar", "Close"))
 
 
 def portada(pub):
