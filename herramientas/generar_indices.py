@@ -80,15 +80,16 @@ OBRAS = [
      "del aforismo calla. El proyecto ya lo consulta y utiliza como fuente "
      "de segunda capa."),
     (None, "Padarūpasiddhi y su Ṭīkā",
-     "De Buddhappiya, llamado también Dīpaṅkara. Reordena por temas, en "
+     "De Buddhappiya (siglos XII–XIII), llamado también Dīpaṅkara. Reordena por temas, en "
      "siete secciones, el material de Kaccāyana, y forma cada palabra "
      "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"
      " explica lo que el texto deja implícito. Las dos se traducen "
      "juntas, capítulo por capítulo, con los mismos números y enlaces de"
      " una a otra."),
     (None, "Saddanīti · Padamālā y Suttamālā",
-     "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Padamālā, "
-     "la serie de las formas, y de Suttamālā, la parte de los aforismos."),
+     "De Aggavaṃsa (siglo XII). La gramática pāḷi más extensa. "
+     "Traducción de Padamālā, la serie de las formas, y de Suttamālā, la "
+     "parte de los aforismos, con ayuda del nissaya de Sayadaw U Budh."),
     (None, "Nirutti-dīpanī",
      "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
      "gramática de Moggallāna."),
@@ -104,11 +105,15 @@ AVISOS = {
         "La traducción de Saddanīti —Padamālā (capítulos I–XIV) y Suttamālā "
         "(capítulos XX–XXVIII)— estará disponible en español a partir del 1 de "
         "enero de 2027. La edición inglesa de Suttamālā saldrá en borrador; la "
-        "de Padamālā, más adelante.",
+        "de Padamālā, más adelante. La traducción se ha hecho con ayuda del "
+        "nissaya de Sayadaw U Budh, que da el pāḷi de las dos partes palabra "
+        "por palabra con su sentido en birmano.",
         "The translation of Saddanīti, Padamālā (chapters I–XIV) and Suttamālā "
         "(chapters XX–XXVIII), will be available in Spanish from 1 January 2027. "
         "The English of Suttamālā will appear as a draft; that of Padamālā will "
-        "follow later."),
+        "follow later. The translation was made with the help of Sayadaw U "
+        "Budh's nissaya, which gives the Pāḷi of both parts word by word with "
+        "its meaning in Burmese."),
     # pedido del IEBH, 2026-12-26: sin fecha exacta ni orden de las lenguas
     "Padarūpasiddhi y su Ṭīkā": (
         "La traducción de Padarūpasiddhi y de su Ṭīkā, en español y en inglés, "
@@ -296,23 +301,25 @@ EN = {
         "grammar: it goes through the aphorisms one by one and supplies what "
         "their brevity leaves unsaid. The project already consults it as a "
         "second-layer source.",
-    "De Buddhappiya, llamado también Dīpaṅkara. Reordena por temas, en "
+    "De Buddhappiya (siglos XII–XIII), llamado también Dīpaṅkara. Reordena por temas, en "
     "siete secciones, el material de Kaccāyana, y forma cada palabra "
     "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"
     " explica lo que el texto deja implícito. Las dos se traducen "
     "juntas, capítulo por capítulo, con los mismos números y enlaces de"
     " una a otra.":
-        "By Buddhappiya, also called Dīpaṅkara. It rearranges Kaccāyana's "
+        "By Buddhappiya (12th–13th century), also called Dīpaṅkara. It rearranges Kaccāyana's "
         "material by topic, in seven sections, and forms each word step by "
         "step, aphorism by aphorism. The Ṭīkā, by the same author, explains"
         " what the text leaves implicit. The two are translated together, "
         "chapter by chapter, with the same numbers and links from one to "
         "the other.",
-    "De Aggavaṃsa. La gramática pāḷi más extensa. Traducción de Padamālā, "
-    "la serie de las formas, y de Suttamālā, la parte de los aforismos.":
-        "By Aggavaṃsa. The most extensive of the Pāḷi grammars. Translation "
-        "of Padamālā, the series of forms (in Spanish for now), and of "
-        "Suttamālā, the part with the aphorisms.",
+    "De Aggavaṃsa (siglo XII). La gramática pāḷi más extensa. "
+    "Traducción de Padamālā, la serie de las formas, y de Suttamālā, la "
+    "parte de los aforismos, con ayuda del nissaya de Sayadaw U Budh.":
+        "By Aggavaṃsa (12th century). The most extensive of the Pāḷi "
+        "grammars. Translation of Padamālā, the series of forms (in Spanish "
+        "for now), and of Suttamālā, the part with the aphorisms, with the "
+        "help of Sayadaw U Budh's nissaya.",
     "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
     "gramática de Moggallāna.":
         "By Ledi Sayadaw. His own explanation, in Pāḷi, of the aphorisms of "
