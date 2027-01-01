@@ -217,7 +217,7 @@ pasaje lleva un botón para citar, copiar y compartir: el marcado lo pone
 `herramientas/citar.py`; el menú está en `pali.js` y el aspecto en `pali.css`. El
 enlace de un pasaje de Saddanīti es la página y la línea de Smith
 (`#smith-99-12`). La cita acredita la traducción, en todas las obras, a
-«Bhikkhu Nandisena (IEBH)» (decisión del IEBH; sólo la cita, no los pies). Un enlace
+«Bhikkhu Nandisena (IEBH)», como los pies de las páginas. Un enlace
 compartido conserva su lengua: a quién se lleva a la otra lo decide
 `cabecera.guion_lengua`, y sólo desde las páginas de dos lenguas y una dirección.
 El índice lateral por temas lo pone `herramientas/indice_temas.py` en los
@@ -727,19 +727,20 @@ Las **formas pāḷi no se traducen nunca**: son el objeto de la página, y no
 aparecen en `ingles.json` siquiera. Las referencias (§248, Rū. §260) tampoco: son
 la cita, y es la misma en los dos idiomas.
 
-### La atribución pública dice IEBH, nunca el nombre propio (resuelto, sesión 56)
+### La atribución pública: el traductor es Bhikkhu Nandisena (IEBH)
 
-Pedido del IEBH, 2026-09-04: **el nombre propio se sustituye por «IEBH» en todo lo que
-produce el proyecto** —datos que llegan al sitio, `comun/`, `docs/` con los
-briefings, y los comentarios de `herramientas/`—. Hecho en la sesión 56 (779
-apariciones, 70 archivos), con las preposiciones ajustadas («ejemplar del
-IEBH», «lo decide IEBH»). Las tres notas de paradigmas que daban el visto
-bueno con el nombre propio quedaron corregidas con ello. **Desde el 2026-10-04
-este archivo ya no es excepción** (pedido del IEBH): sus instrucciones de trabajo
-dicen también «el IEBH», y el nombre propio no queda en ningún archivo del
-repositorio fuera de `.git` —el PDF del Conspectus se llama ahora
-`conspectus-ejemplar-iebh.pdf`—. Lo que se escriba de aquí en adelante nace ya
-con IEBH.
+Decisión del IEBH, 2027-01-01 («I think I am responsible for these
+translations. Saying the IEBH is too generic»): **en todas las obras —Kaccāyana,
+Rūpasiddhi con su Ṭīkā y Saddanīti— la traducción se acredita a «Bhikkhu
+Nandisena (IEBH)»**, en español y en inglés: la cita del botón «···», los pies de
+las páginas, el EPUB, GitHub y Zenodo. «Traducción: Bhikkhu Nandisena (IEBH)» /
+«Translation: Bhikkhu Nandisena (IEBH)».
+
+El IEBH sigue donde es quien publica, quien tiene los derechos o quien aprueba y
+decide («aprobado por el IEBH», «decisión del IEBH», «Copyright © 2026 … (IEBH)»),
+y en los briefings, los comentarios del código y las instrucciones de trabajo.
+Sustituye a la regla del 2026-09-04 (sesión 56), que ponía «IEBH» en todas partes y
+nunca el nombre propio.
 
 ## Visuddhāyuṃ — análisis por sutta
 

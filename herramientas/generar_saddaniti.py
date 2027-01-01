@@ -207,7 +207,7 @@ T = {
         "sadd": "Saddanīti", "suttamala": "Suttamālā", "parrafo_nota": "nota",
         "ayuda": "Pasa el cursor por el número de una nota, o tócalo, para leerla. "
                  "«Ver notas» las enseña todas.",
-        "credito": "Traducción al español: IEBH. Texto pāḷi del Sexto Concilio "
+        "credito": "Traducción: Bhikkhu Nandisena (IEBH). Texto pāḷi del Sexto Concilio "
                    "(Chaṭṭha Saṅgāyana); las lecturas de la edición de Helmer Smith "
                    "(<i>Saddanīti</i>, vol. III, Lund 1930) van en las notas, y sus "
                    "páginas en la línea de referencias de cada sutta.",
@@ -244,7 +244,7 @@ T = {
         "sadd": "Saddanīti", "suttamala": "Suttamālā", "parrafo_nota": "note",
         "ayuda": "Hover over the number of a note, or tap it, to read it. "
                  "“Show notes” opens them all.",
-        "credito": "English translation: IEBH, draft not yet reviewed. Pāḷi text of "
+        "credito": "Translation: Bhikkhu Nandisena (IEBH). Draft, not yet reviewed. Pāḷi text of "
                    "the Sixth Council (Chaṭṭha Saṅgāyana); the readings of Helmer Smith's "
                    "edition (<i>Saddanīti</i>, vol. III, Lund 1930) are in the notes, and "
                    "his pages in the reference line of each sutta.",

@@ -110,8 +110,17 @@ document.addEventListener('DOMContentLoaded', renderDone);
 
 // ─── Feature 4: EPUB export ───────────────────────────────────────────
 function exportEPUB() {
+  var en = CAP.idioma === 'en', lg = en ? 'en' : 'es';   // el EPUB, en la lengua de la página
+  function texto(el) {                  // sin las glosas emergentes ni las notas
+    if (!el) return '';
+    var c = el.cloneNode(true);
+    c.querySelectorAll('.tip-box,.ref-tip-box,.fn-tip').forEach(function(x) { x.remove(); });
+    c.querySelectorAll('br').forEach(function(x) { x.replaceWith('\n'); });
+    c.querySelectorAll('p').forEach(function(x) { x.append('\n'); });
+    return c.textContent.replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
+  }
   if (typeof JSZip === 'undefined') {
-    alert('Cargando biblioteca EPUB… Por favor inténtalo de nuevo en unos segundos.');
+    alert(en ? 'Loading the EPUB library… Please try again in a few seconds.' : 'Cargando biblioteca EPUB… Por favor inténtalo de nuevo en unos segundos.');
     return;
   }
   var zip = new JSZip();
@@ -134,14 +143,19 @@ function exportEPUB() {
   var chapters = [];
   suttas.forEach(function(card) {
     var id = card.id;
-    var title = (card.querySelector('.sutta-ref') ? card.querySelector('.sutta-ref').innerText : '') + ' ' +
-                (card.querySelector('.sutta-pali-title') ? card.querySelector('.sutta-pali-title').innerText : '');
-    var pali = card.querySelector('.pali-block') ? card.querySelector('.pali-block').innerText : '';
-    var gloss = card.querySelector('.gloss') ? card.querySelector('.gloss').innerText : '';
+    var title = texto(card.querySelector('.sutta-ref')) + ' ' +
+                texto(card.querySelector('.sutta-pali-title'));
+    var pali = texto(card.querySelector('.pali-block'));
+    var gloss = texto(card.querySelector('.gloss'));
     var vuttis = card.querySelectorAll('.vutti');
     var vutti_text = '';
-    vuttis.forEach(function(v) { vutti_text += '<p>' + v.innerText.replace(/\n/g, ' ') + '</p>\n'; });
-    var breakdown = card.querySelector('.sutta-breakdown') ? card.querySelector('.sutta-breakdown').innerText : '';
+    vuttis.forEach(function(v) { vutti_text += '<p>' + texto(v).replace(/\n/g, ' ') + '</p>\n'; });
+    var breakdown = texto(card.querySelector('.sutta-breakdown'));
+
+    card.querySelectorAll('.intro-verse').forEach(function(v) {
+      vutti_text += '<div class="pali"><p>' + texto(v.querySelector('.intro-pali')).replace(/\n/g, '<br/>') + '</p></div>\n' +
+                    '<p>' + texto(v.querySelector('.intro-trans')) + '</p>\n';
+    });
 
     chapters.push({
       id: id,
@@ -149,8 +163,8 @@ function exportEPUB() {
       content:
         '<h2>' + title.trim() + '</h2>\n' +
         (breakdown ? '<p class="breakdown">' + breakdown + '</p>\n' : '') +
-        '<div class="pali"><p>' + pali.replace(/\n/g, '<br/>') + '</p></div>\n' +
-        '<p class="gloss"><em>' + gloss + '</em></p>\n' +
+        (pali ? '<div class="pali"><p>' + pali.replace(/\n/g, '<br/>') + '</p></div>\n' : '') +
+        (gloss ? '<p class="gloss"><em>' + gloss + '</em></p>\n' : '') +
         vutti_text
     });
   });
@@ -173,10 +187,11 @@ function exportEPUB() {
   var toc_items = [];
 
   // Title page
+  var nk = document.querySelectorAll('.kanda-section').length;
   var title_html =
     '<?xml version="1.0" encoding="utf-8"?>\n' +
     '<!DOCTYPE html>\n' +
-    '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">\n' +
+    '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="' + lg + '">\n' +
     '<head><meta charset="utf-8"/><title>' + CAP.obra + ' — ' + CAP.capituloPali + '</title>' +
     '<link rel="stylesheet" href="style.css"/></head>\n' +
     '<body>\n<h1>' + CAP.obra + '</h1>\n' +
@@ -184,10 +199,10 @@ function exportEPUB() {
     '<p style="text-align:center"><strong>' + CAP.capituloPali + '</strong></p>\n' +
     '<p style="text-align:center">' + CAP.capituloEs + '</p>\n' +
     '<p style="text-align:center;margin-top:2em;color:#666;font-size:.9em">' +
-    'Edición bilingüe Pāḷi–Español · ' +
+    (en ? 'Bilingual Pāḷi–English edition · ' : 'Edición bilingüe Pāḷi–Español · ') +
     document.querySelectorAll('.sutta-card[id^="s"]').length + ' suttas · ' +
-    document.querySelectorAll('.kanda-section').length + ' secciones<br/>' +
-    'Traducción al español por Bhikkhu Nandisena</p>\n' +
+    nk + (en ? (nk === 1 ? ' section' : ' sections') : (nk === 1 ? ' sección' : ' secciones')) + '<br/>' +
+    (en ? 'Translation: Bhikkhu Nandisena (IEBH)' : 'Traducción: Bhikkhu Nandisena (IEBH)') + '</p>\n' +
     '</body></html>';
   zip.folder('OEBPS').file('title.xhtml', title_html);
   manifest_items.push('<item id="title" href="title.xhtml" media-type="application/xhtml+xml"/>\n');
@@ -199,7 +214,7 @@ function exportEPUB() {
     var chapter_html =
       '<?xml version="1.0" encoding="utf-8"?>\n' +
       '<!DOCTYPE html>\n' +
-      '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">\n' +
+      '<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="' + lg + '">\n' +
       '<head><meta charset="utf-8"/><title>' + ch.title + '</title>' +
       '<link rel="stylesheet" href="style.css"/></head>\n' +
       '<body>\n' + ch.content + '\n</body></html>';
@@ -218,7 +233,7 @@ function exportEPUB() {
     '  <dc:identifier id="uid">' + CAP.id + '</dc:identifier>\n' +
     '  <dc:title>' + CAP.obra + ' — ' + CAP.capituloPali + '</dc:title>\n' +
     '  <dc:creator>Bhikkhu Nandisena (trad.)</dc:creator>\n' +
-    '  <dc:language>es</dc:language>\n' +
+    '  <dc:language>' + lg + '</dc:language>\n' +
     '  <dc:date>' + now + '</dc:date>\n' +
     '  <meta property="dcterms:modified">' + now + 'T00:00:00Z</meta>\n' +
     '</metadata>\n' +
@@ -234,7 +249,7 @@ function exportEPUB() {
     '<?xml version="1.0" encoding="utf-8"?>\n' +
     '<!DOCTYPE html>\n' +
     '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">\n' +
-    '<head><meta charset="utf-8"/><title>Índice</title></head>\n' +
+    '<head><meta charset="utf-8"/><title>' + (en ? 'Contents' : 'Índice') + '</title></head>\n' +
     '<body>\n<nav epub:type="toc">\n<ol>\n' +
     toc_items.join('') +
     '</ol>\n</nav>\n</body>\n</html>';

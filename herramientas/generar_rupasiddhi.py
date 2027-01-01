@@ -129,7 +129,7 @@ T = {
         "ver_notas": "Notas", "parte": "Parte", "inicio": "Inicio",
         "cap_anterior": "Capítulo anterior", "siguiente": "Capítulo siguiente", "obra": "Padarūpasiddhi",
         "cap_de": "Capítulo {0} de 7",
-        "credito": 'Traducción del IEBH. Licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.',
+        "credito": 'Traducción: Bhikkhu Nandisena (IEBH). Licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es">CC BY-NC-ND 4.0</a>.',
         "ayuda": "El pāḷi y la traducción van juntos, pasaje por pasaje. «Cómo se lee», arriba, explica las marcas.",
         "titulo": "Padarūpasiddhi y su Ṭīkā", "autor": "de Buddhappiya (siglos XII–XIII)",
         "intro": "Traducción de Padarūpasiddhi, la gramática pāḷi de Buddhappiya, y de su Ṭīkā, "
@@ -155,7 +155,7 @@ T = {
         "ver_notas": "Notes", "parte": "Part", "inicio": "Beginning",
         "cap_anterior": "Previous chapter", "siguiente": "Next chapter", "obra": "Padarūpasiddhi",
         "cap_de": "Chapter {0} of 7",
-        "credito": 'Translation by IEBH. Licence <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en">CC BY-NC-ND 4.0</a>.',
+        "credito": 'Translation: Bhikkhu Nandisena (IEBH). Licence <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en">CC BY-NC-ND 4.0</a>.',
         "ayuda": "The Pāḷi and the translation go together, passage by passage. “How to read it”, above, explains the marks.",
         "titulo": "Padarūpasiddhi and its Ṭīkā", "autor": "by Buddhappiya (12th–13th century)",
         "intro": "Translation of Padarūpasiddhi, Buddhappiya's Pāḷi grammar, and of its Ṭīkā, chapter "
