@@ -20,16 +20,22 @@ Qué hace, en cada site/**/index.html:
         par en site/en/… o fuera de ella;
       - <meta name="description"> SOLO si la página no tiene ya una, tomada
         del título y de la línea «hdr-meta» de la cabecera (datos que la
-        página ya muestra; no se inventa nada).
+        página ya muestra; no se inventa nada);
+      - Open Graph y Twitter Card: lo que enseñan WhatsApp, Facebook y demás
+        al compartir el enlace, con site/assets/compartir.png.
+  * pone el título y la descripción que da presentacion.py, por la ruta.
   * escribe site/sitemap.xml y site/robots.txt.
 
-Es idempotente: si el bloque ya está, se reemplaza.  No toca nada fuera de él.
+Es idempotente: si el bloque ya está, se reemplaza.  Fuera de él sólo toca el
+<title> y la descripción de las páginas que presentacion.py nombra.
 """
 
 import html
 import os
 import re
 import sys
+
+from presentacion import presentar
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITIO = os.path.join(RAIZ, "site")
@@ -54,6 +60,24 @@ def par_idioma(ruta):
         es, en = ruta, "/en" + ruta
     existe = lambda r: os.path.exists(os.path.join(SITIO, r.strip("/"), "index.html"))
     return (es, en) if existe(es) and existe(en) else None
+
+
+DESC = re.compile(r'<meta (?:content="([^"]*)" name="description"|name="description" content="([^"]*)")\s*/?>\n?')
+IMAGEN = BASE + "/assets/compartir.png"
+ALT = {"es": "Gramáticas Pāḷi: Kaccāyana, Rūpasiddhi y Saddanīti",
+       "en": "Pāḷi Grammars: Kaccāyana, Rūpasiddhi and Saddanīti"}
+
+
+def compartir(ruta, s, desc):
+    """Las etiquetas Open Graph y Twitter Card, del título y la descripción finales."""
+    l = "en" if ruta.startswith("/en/") else "es"
+    titulo = html.unescape(re.search(r"<title>([^<]*)</title>", s).group(1)).strip()
+    og = [("og:type", "website"), ("og:site_name", "Pāḷi Grammars" if l == "en" else "Gramáticas Pāḷi"),
+          ("og:locale", "en_US" if l == "en" else "es_ES"), ("og:title", titulo),
+          ("og:description", desc), ("og:url", BASE + ruta), ("og:image", IMAGEN),
+          ("og:image:width", "1200"), ("og:image:height", "630"), ("og:image:alt", ALT[l])]
+    return ['<meta property="{0}" content="{1}"/>'.format(k, html.escape(v, quote=True)) for k, v in og if v] + [
+        '<meta name="twitter:card" content="summary_large_image"/>']
 
 
 def texto(fragmento):
@@ -86,11 +110,14 @@ def bloque(ruta, s):
             '<link rel="alternate" hreflang="en" href="{0}{1}"/>'.format(BASE, en),
             '<link rel="alternate" hreflang="x-default" href="{0}{1}"/>'.format(BASE, es),
         ]
-    if 'name="description"' not in s:
+    m = DESC.search(s)
+    d = html.unescape(m.group(1) or m.group(2) or "") if m else None
+    if not m:
         d = descripcion(s)
         if d:
             lineas.append('<meta name="description" content="{0}"/>'.format(
                 html.escape(d, quote=True)))
+    lineas += compartir(ruta, s, d)
     return "<!-- seo:inicio -->\n" + "\n".join(lineas) + "\n<!-- seo:fin -->\n"
 
 
@@ -110,6 +137,13 @@ def main():
         if re.search(r'<meta[^>]+name="robots"[^>]+noindex', s):
             continue
         s = BLOQUE.sub("\n", s)
+        titulo, desc = presentar(ruta, s)
+        if titulo:
+            s = re.sub(r"<title>[^<]*</title>", lambda _: "<title>" + html.escape(titulo, quote=False) + "</title>", s, count=1)
+        if desc:
+            # la descripción nueva sustituye a la de la página, si la tenía
+            s = DESC.sub("", s, count=1)
+            s = s.replace("</title>", '</title><meta name="description" content="{0}"/>'.format(html.escape(desc, quote=True)), 1)
         s = s.replace("</head>", bloque(ruta, s) + "</head>", 1)
         open(archivo, "w", encoding="utf-8").write(s)
         rutas.append(ruta)

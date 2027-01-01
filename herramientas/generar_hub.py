@@ -491,8 +491,8 @@ def pagina(n, lengua, s, conc_s, info, prev, sig, citas_html, hubs, kanda_nombre
         return '<a class="hub-paso {0}" href="../{1}/" rel="{2}" aria-label="{3}: §{1} {4}">{5}</a>'.format(
             clase, m, "prev" if flecha_izq else "next", rotulo, nombre, cont)
 
-    inicio = raiz + ("?lang=en" if lengua == "en" else "")
-    kacc = raiz + "kaccayana/" + ("?lang=en" if lengua == "en" else "")
+    inicio = raiz + ("en/" if lengua == "en" else "")
+    kacc = raiz + ("en/" if lengua == "en" else "") + "kaccayana/"
     migas = (
         '<nav class="hub-migas" aria-label="{0}"><ol>'
         '<li><a href="{1}">{2}</a></li><li><a href="{3}">Kaccāyana</a></li>'

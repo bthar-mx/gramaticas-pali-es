@@ -1085,6 +1085,8 @@ def capitulo(lengua, elems, notas, kacc, hay_otra):
         html = cambiar(html, " · 0 suttas (§–§).", " · {0}.".format(t["pasajes"].format(np)))
         html = re.sub(r'<span class="done-count".*?</span>\n', "", html, count=1)
         html = cambiar(html, "</head>", "<style>#pbadge{display:none}</style></head>")
+    if suttas and not ngrandes:
+        html = html.replace(" · 0 {0}".format(L["secciones"][1]), "", 1)
     if lengua == "es" and borrador(lengua):
         html = cambiar(html, '<div class="page-hdr">', '<p class="sad-aviso sad-aviso-b">{0}</p>\n'
                        '<div class="page-hdr">'.format(t["aviso_borrador"]))

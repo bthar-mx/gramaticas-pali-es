@@ -205,10 +205,11 @@ NAV = (("kaccayana", "kaccayana/"), ("rupasiddhi", "rupasiddhi/"),
 # Las obras con desplegable en la barra, en todas las páginas (2027-01-01)
 CON_MENU = ("kaccayana", "rupasiddhi", "saddaniti")
 
-# En inglés de dos URL (los capítulos de /en/) los destinos que tienen
-# conmutador en la propia página se abren en inglés con ?lang=en. Antes el
-# «←» de esos capítulos llevaba a /kaccayana/ sin más, la URL española.
-CON_LANG = {"", "kaccayana/", "recursos/", "recursos/glosario/"}
+# Desde una página inglesa (las de /en/), los destinos que tienen página
+# inglesa propia llevan a ella; los recursos, que son una sola dirección con
+# conmutador, se abren en inglés con ?lang=en.
+CON_EN = {"", "kaccayana/", "rupasiddhi/", "saddaniti/"}
+CON_LANG = {"recursos/", "recursos/glosario/"}
 
 ARCHIVOS_VERSION = ("base.css", "recursos.css", "pali.css", "pali.js",
                     "cabecera.css", "cabecera.js", "menus.js")
@@ -268,9 +269,11 @@ def cabecera_html(clave, idioma="es", otra_url=None, raiz=None):
         p["raiz"] = raiz
     r = p["raiz"]
     T = TEXTOS[idioma]
-    dos_url_en = p["idioma"] == "enlace" and idioma == "en"
+    dos_url_en = p["idioma"] != "solo-es" and idioma == "en"
 
     def href(destino):
+        if dos_url_en and destino in CON_EN:
+            return r + "en/" + destino
         h = r + destino if (r + destino) else "./"
         if dos_url_en and destino in CON_LANG:
             h += "?lang=en"

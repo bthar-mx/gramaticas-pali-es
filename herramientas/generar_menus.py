@@ -49,9 +49,9 @@ def kaccayana(lengua):
                 "en/" if en else "", m["slug"], rot))
         else:
             filas.append('<li><span class="cab-m-pend">{0}<em>{1}</em></span></li>'.format(rot, PREVISTA[lengua]))
-    return ('<div class="cab-m-libro"><a href="@/kaccayana/{0}" lang="pi">Kaccāyana-Byākaraṇaṃ'
+    return ('<div class="cab-m-libro"><a href="@/{0}kaccayana/" lang="pi">Kaccāyana-Byākaraṇaṃ'
             '<span lang="{1}">{2}</span></a><ul>{3}</ul></div>').format(
-                "?lang=en" if lengua == "en" else "", lengua, SUB[lengua], "".join(filas))
+                "en/" if lengua == "en" else "", lengua, SUB[lengua], "".join(filas))
 
 
 def menus():

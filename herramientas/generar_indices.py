@@ -1039,14 +1039,18 @@ def portada(pub):
 
     return pagina(
         assets_v=version_assets(), clase_main="idx ini",
-        titulo="Gramáticas Pāḷi",
-        descripcion="Traducciones al español y al inglés de las gramáticas clásicas de la "
-                    "lengua pāḷi. Instituto de Estudios Buddhistas Hispano.",
+        # La portada sirve también a quien comparte /?lang=en: los programas que
+        # hacen la vista previa no ejecutan el guion, y leen esto.
+        titulo="Gramáticas Pāḷi · Pāḷi Grammars: Kaccāyana, Rūpasiddhi, Saddanīti",
+        descripcion="Las gramáticas clásicas del pāḷi (pali) traducidas al español y al inglés, con "
+                    "glosario, raíces, paradigmas y sandhi. The classical Pāḷi (Pali) grammars in "
+                    "English and Spanish.",
         raiz="",
         eyebrow="Instituto de Estudios Buddhistas Hispano",
-        lang_en="Pāḷi Grammars",
-        descripcion_en="Translations of the classical grammars of the Pāḷi "
-                       "language into Spanish and English. Instituto de Estudios Buddhistas Hispano.",
+        lang_en="Pāḷi Grammars: Kaccāyana, Rūpasiddhi and Saddanīti in English and Spanish",
+        descripcion_en="The classical Pāḷi (Pali) grammars Kaccāyana (Kaccayana), Rūpasiddhi (Rupasiddhi) and "
+                       "Saddanīti (Saddaniti), with English and Spanish translation, glossary, roots, "
+                       "paradigms and sandhi.",
         # El inglés es el mismo que ya llevaba `lang_en` para la pestaña del
         # navegador, de modo que el título de la página y el de la pestaña
         # dicen lo mismo.
@@ -1114,14 +1118,15 @@ def indice_kaccayana(pub):
 
     return pagina(
         assets_v=version_assets(), clase_main="idx kc-libro",
-        titulo="Kaccāyana-Byākaraṇaṃ · Gramáticas Pāḷi",
-        descripcion="Traducción al español de la gramática de Kaccāyana, "
-                    "capítulo por capítulo.",
+        titulo="Kaccāyana-Byākaraṇaṃ: gramática pāḷi, traducción al español y al inglés",
+        descripcion="La gramática de Kaccāyana (Kaccayana), la más antigua de las gramáticas pāḷi (pali), "
+                    "capítulo por capítulo: texto pāḷi con traducción al español. "
+                    "Traducción: Bhikkhu Nandisena (IEBH).",
         raiz="../",
         eyebrow=bi("Gramática de Kaccāyana"),
-        lang_en="Kaccāyana-Byākaraṇaṃ · Pāḷi Grammars",
-        descripcion_en="English translation of Kaccāyana's grammar, chapter "
-                       "by chapter.",
+        lang_en="Kaccāyana-Byākaraṇaṃ: Pāḷi grammar, English and Spanish translation",
+        descripcion_en="Kaccāyana's grammar (Kaccayana), the oldest of the Pāḷi (Pali) grammars, chapter by "
+                       "chapter: Pāḷi text with English translation. Translation: Bhikkhu Nandisena (IEBH).",
         h1='Kacc<span class="dia">ā</span>yana-By<span class="dia">ā</span>'
            'kara<span class="dia">ṇ</span>a<span class="dia">ṃ</span>',
         cuerpo=cuerpo,
@@ -1364,8 +1369,62 @@ def pagina(**kw):
     return PAGINA.format(**kw)
 
 
-def escribir(ruta, html, clave):
-    html = cabecera.insertar(html, clave)
+def a_ingles(pagina_es, base=""):
+    """La página inglesa (/en/, /en/kaccayana/) de un índice que lleva las dos lenguas: se quita
+    el español, los enlaces van a las páginas inglesas, y ES lleva a la española. `base` es la
+    carpeta de la página española dentro de site/."""
+    import posixpath
+    # fuera lo español: cada <span class="i-es"> con lo que lleva dentro
+    sale, i = [], 0
+    etiqueta = re.compile(r"<span\b[^>]*>|</span>")
+    while True:
+        j = pagina_es.find('<span class="i-es">', i)
+        if j < 0:
+            break
+        sale.append(pagina_es[i:j])
+        prof, i = 0, j
+        while True:
+            m = etiqueta.search(pagina_es, i)
+            prof += -1 if m.group(0) == "</span>" else 1
+            i = m.end()
+            if not prof:
+                break
+    h = "".join(sale) + pagina_es[i:]
+    arriba = "../" * (1 + base.count("/"))
+
+    def enlace(m):
+        u, cola = re.match(r"([^?#]*)(.*)$", m.group(2)).groups()
+        p = posixpath.normpath(posixpath.join(base, u))
+        p = ("" if p == "." else p) + ("/" if u.endswith("/") and p != "." else "")
+        if re.match(r"(kaccayana|rupasiddhi|saddaniti)/", p) or not p:
+            p = "en/" + p
+        elif (p in cabecera.CON_LANG or p in ("recursos/analisis/", "recursos/clasificacion/",
+                                              "recursos/comentarios/")) and not cola.startswith("?"):
+            cola = "?lang=en" + cola
+        return '{0}="{1}{2}{3}"'.format(m.group(1), arriba, p, cola)
+
+    h = re.sub(r'\b(href|src|action)="(?!https?:|#|/|mailto:|data:)([^"]+)"', enlace, h)
+
+    def uno(viejo, nuevo):
+        if h.count(viejo) != 1:
+            raise ValueError("a_ingles: {0} veces: {1}".format(h.count(viejo), viejo[:60]))
+        return h.replace(viejo, nuevo)
+    en = json.loads(re.search(r'var TITULOS = \{ es: ".*", en: (".*") \};', h).group(1))
+    den = json.loads(re.search(r'var DESCRIPCIONES = \{ es: ".*", en: (".*") \};', h).group(1))
+    h = uno('<html lang="es">', '<html lang="en">')
+    h = uno("<body>", '<body class="en">')
+    h = re.sub(r"<title>.*?</title>", lambda _: "<title>" + en + "</title>", h, count=1)
+    h = re.sub(r'<meta content="[^"]*" name="description"/>',
+               lambda _: '<meta content="' + den + '" name="description"/>', h, count=1)
+    h = uno("    document.body.classList.toggle('en');\n    try { localStorage.setItem('pali_lang', "
+            "document.body.classList.contains('en') ? 'en' : 'es'); } catch (e) {}\n    pinta();\n",
+            "    try { localStorage.setItem('pali_lang', 'es'); } catch (e) {}\n"
+            "    location.href = '" + arriba + base + "' + location.hash;\n")
+    return h
+
+
+def escribir(ruta, html, clave, **kw):
+    html = cabecera.insertar(html, clave, **kw)
     destino = os.path.join(RAIZ, ruta)
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     with open(destino, "w", encoding="utf-8") as f:
@@ -1378,6 +1437,9 @@ def main():
     hechas = [
         escribir("site/index.html", portada(pub), "portada"),
         escribir("site/kaccayana/index.html", indice_kaccayana(pub), "kaccayana"),
+        escribir("site/en/index.html", a_ingles(portada(pub)), "portada", idioma="en", raiz="../"),
+        escribir("site/en/kaccayana/index.html", a_ingles(indice_kaccayana(pub), "kaccayana/"), "kaccayana",
+                 idioma="en", raiz="../../"),
         escribir("site/recursos/index.html", indice_recursos(), "recursos"),
         escribir("site/guia-clases/index.html", guia_clases(), "guia-clases"),
     ]

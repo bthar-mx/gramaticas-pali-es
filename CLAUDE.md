@@ -169,7 +169,7 @@ El markdown es la fuente; el HTML de `site/` es salida generada. **Nunca se
 edita nada dentro de `site/`, con estas excepciones, que son fuente y no salida:
 `site/assets/base.css`, `site/assets/recursos.css`, `site/assets/pali.css`,
 `site/assets/pali.js`, `site/assets/cabecera.css`, `site/assets/cabecera.js`,
-`site/assets/buscar.js`, los SVG de la marca en `site/assets/` y
+`site/assets/buscar.js`, `site/assets/compartir.png`, los SVG de la marca en `site/assets/` y
 `site/_headers`** — ningún generador los escribe. Todo lo demás lo reconstruye
 entero el hook de pre-commit en cada commit (también
 `site/assets/secciones.json` y `site/assets/menus.js`, que son salida), así que un cambio hecho ahí
@@ -260,6 +260,15 @@ etiquetas `<rc-titulo>` y `<rc-pie>` de cada plantilla. En una plantilla de
 recursos, el `<style>` es sólo para lo que tiene esa herramienta. La portada
 ya no lleva caja de búsqueda: la de la barra es la única. Notas:
 `docs/navegacion/etapa-4b-recursos.md`.
+
+**Buscadores y enlaces compartidos** (2027-01-01). El título, la descripción y las
+etiquetas Open Graph de cada página los pone `herramientas/generar_seo.py`, la última
+pasada; los textos, por obra y página, están en `herramientas/presentacion.py`, con los
+nombres también sin diacríticos («Saddanīti (Saddaniti)»). El inglés de Saddanīti se
+anuncia como borrador mientras `BORRADOR_EN` lo nombre. La imagen es
+`site/assets/compartir.png`. `/en/` y `/en/kaccayana/` son las páginas inglesas de la
+portada y del índice de Kaccāyana: las saca `a_ingles()` de la española
+(`generar_indices.py`).
 
 ### Los capítulos españoles 2 a 6 NO se editan en `kaccayana/` (sesión 61; ampliado el 2026-10-12)
 
