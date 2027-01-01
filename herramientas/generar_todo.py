@@ -176,6 +176,13 @@ def main():
     # de buscadores, que las mete en sitemap.xml
     fallos += correr("generar_hub.py")
 
+    # Saddanīti (desde el 1 de enero de 2027): las páginas de la Suttamālā y,
+    # en /s/N/, el enlace a su sutta. Tras generar_hub.py, que rehace /s/N/;
+    # antes de la búsqueda, los índices y los buscadores. Los maestros están
+    # en docs/privado/saddaniti/; lo que sale lo dice PUBLICAR en el generador.
+    if os.path.isdir(os.path.join(RAIZ, "docs", "privado", "saddaniti")):
+        fallos += correr("generar_saddaniti.py", "--sitio")
+
     # la búsqueda en todo el sitio, /buscar/ y su índice (etapa 4a,
     # 2026-10-08): después de las páginas de sutta y del glosario, que lee ya
     # publicados; antes de generar_seo.py, que deja las dos páginas fuera del

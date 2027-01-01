@@ -22,6 +22,12 @@ Junta estas cosas:
   recursos/sandhi/ingles.json    el inglés de las reglas y de las notas
                                  (borrador); los aforismos salen del capítulo
                                  inglés, 01-sandhi-kappa.en.md
+  recursos/sandhi/saddaniti.json las reglas de Saddanīti (Suttamālā, capítulo XX) y
+                                 los emergentes; salida de docs/privado/sandhi-pagina/
+                                 lanzamiento/lanzar_sandhi.py, no se edita a mano
+  recursos/sandhi/tabla-breve.html
+                                 la tabla breve, de la misma procedencia: aquí sólo se
+                                 le pone la barra (site/recursos/sandhi/tabla-breve/)
   recursos/sandhi/plantilla.html el maquetado y la lógica
 
 Los catorce cambios de consonante de §20 (Suttavibhāgena) salen también del
@@ -50,6 +56,8 @@ INGLES = os.path.join(RAIZ, "recursos", "sandhi", "ingles.json")
 MD_EN = os.path.join(RAIZ, "kaccayana", "01-sandhi-kappa.en.md")
 PLANTILLA = os.path.join(RAIZ, "recursos", "sandhi", "plantilla.html")
 DESTINO = os.path.join(RAIZ, "site", "recursos", "sandhi", "index.html")
+SADDANITI = os.path.join(RAIZ, "recursos", "sandhi", "saddaniti.json")
+BREVE = os.path.join(RAIZ, "recursos", "sandhi", "tabla-breve.html")
 
 RE_TITULO = re.compile(r'^\*\*(.+?)\*\*$')
 RE_ITEM = re.compile(r'^\d+\.\s+(.*)$')
@@ -333,6 +341,25 @@ def reunir():
     return datos
 
 
+def con_saddaniti(html):
+    """Pone las reglas de Saddanīti y los emergentes en las marcas de la plantilla."""
+    d = leer_json(SADDANITI)
+    for marca, x in (("/*__SADDANITI__*/", {k: d[k] for k in ("reglas", "intro", "ley")}),
+                     ("/*__EMERGENTES__*/", d["emergentes"])):
+        if html.count(marca) != 1:
+            raise SystemExit("La plantilla no tiene la marca " + marca)
+        html = html.replace(marca, json.dumps(
+            x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    return html
+
+
+def tabla_breve():
+    destino = os.path.join(os.path.dirname(DESTINO), "tabla-breve", "index.html")
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    html = open(BREVE, encoding="utf-8").read()
+    open(destino, "w", encoding="utf-8").write(cabecera.insertar(html, "sandhi-breve"))
+
+
 def main():
     datos = reunir()
     suttas, reglas = datos["suttas"], datos
@@ -345,6 +372,9 @@ def main():
     html = (plantilla[:marca.start()]
             + json.dumps(datos, ensure_ascii=False, separators=(",", ":"))
             + plantilla[marca.end():])
+
+    html = con_saddaniti(html)
+    tabla_breve()
 
     os.makedirs(os.path.dirname(DESTINO), exist_ok=True)
     open(DESTINO, "w", encoding="utf-8").write(

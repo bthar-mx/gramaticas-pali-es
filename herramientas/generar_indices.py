@@ -86,7 +86,7 @@ OBRAS = [
      " explica lo que el texto deja implícito. Las dos se traducen "
      "juntas, capítulo por capítulo, con los mismos números y enlaces de"
      " una a otra."),
-    (None, "Saddanīti · Padamālā y Suttamālā",
+    ("saddaniti/", "Saddanīti · Padamālā y Suttamālā",
      "De Aggavaṃsa (siglo XII). La gramática pāḷi más extensa. "
      "Traducción de Padamālā, la serie de las formas, y de Suttamālā, la "
      "parte de los aforismos, con ayuda del nissaya de Sayadaw U Budh."),

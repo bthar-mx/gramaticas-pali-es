@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <title>Sandhi · Combinación eufónica en pāḷi</title>
-<meta name="version" content="4.0">
-<meta name="version-date" content="2026-12-22">
+<meta name="version" content="5.0">
+<meta name="version-date" content="2027-01-01">
 <meta name="description" content="Referencia interactiva de las reglas de sandhi del pāḷi, según Kaccāyana, Rūpasiddhi y Saddanīti.">
 <style>
 /* La paleta, la letra, el bloque del título, el índice lateral, la barra
@@ -190,6 +190,56 @@ tbody tr:hover{background:var(--hover)}
 body.en .i-en{display:inline}
 body.en .i-es{display:none}
 body.en div.i-en{display:block}
+
+/* ---------- Saddanīti (paso 2) ---------- */
+.privada{font-size:13px;color:var(--rakta);border:1px solid var(--rakta);border-radius:2px;padding:3px 9px}
+.mapa{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.mapa button{font:inherit;font-size:15.5px;min-height:40px;padding:6px 14px;background:var(--bg2);color:var(--accent);
+  border:1px solid var(--border);border-radius:2px;cursor:pointer}
+.mapa button:hover{border-color:var(--accent)}
+.sadb{margin:12px 0 0;max-width:86ch;border-left:2px solid var(--accent);padding-left:14px}
+.sadb+.sadb{margin-top:6px}
+.sadb summary{cursor:pointer;padding:7px 0;color:var(--accent);line-height:1.4}
+.sadb summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sadb p{margin:6px 0;font-size:15.5px;line-height:1.55}
+.card.nueva{border-left:2px solid var(--accent);padding-left:16px;margin-left:-18px}
+.card.nueva .sadb{border:0;padding:0;margin-top:6px}
+.sref{font-family:var(--mono);font-size:11.5px;color:var(--text2);line-height:1.6}
+.solo,.abierta{font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:2px;margin-left:6px;white-space:nowrap}
+.solo{background:var(--accent-bg);color:var(--accent)}
+.abierta{border:1px solid var(--rakta);color:var(--rakta)}
+.sejw{overflow-x:auto;margin:8px 0 0}
+.sejt{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+.sejt th{font-family:var(--mono);font-size:11px;font-weight:500;text-align:left;color:var(--text2);padding:6px 10px 6px 0;border-bottom:1px solid var(--border2)}
+.sejt td{padding:7px 10px 7px 0;border-bottom:1px solid var(--border);vertical-align:top}
+.sejt .g td{font-family:var(--mono);font-size:11.5px;color:var(--text2);padding-top:12px}
+.sejt .es,.sejt .c{color:var(--text2)}
+.sejt .r{font-size:13.5px}.sejt small{display:block;color:var(--text2)}
+.sejt tr.x b,.sejt tr.x .c{color:var(--rakta)}
+@media(max-width:700px){
+  .sejt,.sejt tbody,.sejt tr,.sejt td{display:block}.sejt thead{display:none}
+  .sejt tr{padding:9px 0;border-bottom:1px solid var(--border)}
+  .sejt td{border:0;padding:1px 0}.sejt td:empty{display:none}
+  .sejt td[data-r]:not([data-r=""])::before{content:attr(data-r) ": ";font-family:var(--mono);font-size:11px;color:var(--text2)}
+}
+.sadb.destino>summary,.card.destino .title{background:var(--hl)}
+.sejt th,.sejt .n{white-space:nowrap}.sejt th{letter-spacing:0;text-transform:none}
+[id^="sad-"],[id^="clase-"]{scroll-margin-top:190px}
+.bajar{margin-block:18px}.btn-pdf{display:inline-block;padding:10px 16px;border:1px solid var(--accent);border-radius:2px;color:var(--accent);text-decoration:none}
+.btn-pdf:hover{background:var(--accent-bg)}
+/* emergentes: el código y los datos son los de tabla_web.py */
+a.e{color:inherit;text-decoration:underline;text-decoration-color:var(--accent-mid);text-decoration-thickness:1px;text-underline-offset:3px}
+a.e:hover{color:var(--accent)}
+#pop{position:absolute;z-index:60;width:min(400px,calc(100vw - 24px));background:var(--bg3);color:var(--text);border:1px solid var(--accent);border-radius:4px;box-shadow:0 6px 24px var(--shadow);padding:12px 14px 14px;font-size:15px;line-height:1.5}
+#pop[hidden]{display:none}#pop h4{margin:0;font-size:16px;padding-right:36px}#pop p{margin:6px 0}#pop .cu{max-height:46vh;overflow:auto}
+#pop .pi,#pop .ti{font-weight:600}#pop .cu.can .pi{font-weight:400}#pop .me{color:var(--text2);font-size:13px}#pop .vu{font-size:14px}
+#pop mark{background:var(--hl);color:inherit;font-weight:700;padding:0 1px}
+#pop .ac{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}#pop .ir2{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;border-radius:2px;padding:9px 14px}
+#pop button{position:absolute;top:4px;right:4px;width:40px;height:40px;border:0;background:none;font-size:22px;line-height:1;color:var(--text2);cursor:pointer}
+@media(max-width:700px){#pop{position:fixed;left:0!important;right:0;top:auto!important;bottom:0;width:auto;border-radius:8px 8px 0 0;padding-bottom:22px}}
+@media print{#pop{display:none}a.e{text-decoration:none}}
+.intro-sad{max-width:86ch;color:var(--text2);font-size:15.5px;line-height:1.55}
+.sadb,.card.nueva{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -241,10 +291,12 @@ body.en div.i-en{display:block}
       <button data-src="kac" aria-pressed="false">Kaccāyana</button>
       <button data-src="ce"  aria-pressed="false"><span class="i-es">Comb. eufónica</span><span class="i-en">Euph. comb.</span></button>
     </span>
+    <span class="filtros" id="fsad"><button data-sad="1" aria-pressed="true">Con Saddanīti</button><button data-sad="0" aria-pressed="false">Sólo Kaccāyana</button></span>
     <span class="count" id="count"></span>
   </div>
 </div>
 
+<p class="bajar wrap"><a class="btn-pdf" href="tabla-breve/"><span class="i-es">El sandhi en breve</span><span class="i-en">Sandhi in brief (in Spanish)</span></a> <a class="btn-pdf" href="../../saddaniti/suttamala/sandhi/tabla/"><span class="i-es">Abrir la tabla general en la web</span><span class="i-en">Open the general chart (in Spanish)</span></a> <a class="btn-pdf" href="../../saddaniti/suttamala/sandhi/tabla/tabla-general-sandhi.pdf" download><span class="i-es">Descargar la tabla general del sandhi (PDF)</span><span class="i-en">Download the general sandhi chart (PDF, in Spanish)</span></a></p>
 <main class="wrap" id="out"></main>
 <div id="tip" role="tooltip" aria-hidden="true"></div>
 <button id="volver" class="" aria-label="Volver"></button>
@@ -373,6 +425,7 @@ function card20(){
         `By dividing the sutta <a class="xref" href="#s20" data-goto="20">§20</a> into similar rules, there are many applications.
         Kaccāyana gives these fourteen examples and adds that others like them should be formed.`)}</p>
         ${tabla20()}
+        ${sadEn('byanjana 20')}
       </div></article>`;
 }
 const HAY20 = fold('otros cambios de consonante other consonant changes suttavibhagena division kac 20 '
@@ -400,6 +453,106 @@ function indices(){
     f.secName||'', f.s.join(' ')].join(' ')));
 }
 indices();
+
+const {reglas:SAD, intro:SAD_INTRO, ley:SAD_LEY} = /*__SADDANITI__*/;
+/* ---------- Saddanīti (paso 2) ---------- */
+let conSad = true;
+const it = s => esc(s).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+SAD.forEach(x => x.hay = fold(['sad '+x.par, x.t, ...x.txt, ...x.nota, ...x.refs,
+  ...x.ej.map(e => [e.c,e.f,e.u,e.es,e.r].join(' ')), ...x.no.map(e => [e.f,e.u,e.es,e.r].join(' '))].join(' ')));
+const casaSad = (x, n) => conSad && (!n || x.hay.includes(n));
+const casaRegla = (r, n) => !n || r.hay.includes(n) || SAD.some(x => x.en === r.sec+' '+r.n && casaSad(x, n));
+const esNueva = x => x.en[0] === '+' || !x.en.includes(' ');
+const sadNuevas = n => SAD.filter(x => esNueva(x) && casaSad(x, n)).length;
+
+/* Los ejemplos, en tabla: componentes, sandhi, forma unida, significado y referencia.
+   Los campos …H ya son HTML: llevan los enlaces con emergente (tabla_web.py). */
+function sadEj(x){
+  const v = x.ej.some(e => e.s);
+  const td = (k, r, h) => `<td class="${k}" data-r="${r}">${h}</td>`;
+  const cola = e => td('f','Sandhi',`<b>${hi(e.f)}</b>`) + td('u','Unido',hi(e.u)) + td('es','Significado',it(e.es)) + td('r','Referencia',e.h);
+  const fila = e => e.g ? `<tr class="g"><td colspan="${v?6:5}">Vocal precedente ‘${esc(e.g)}’</td></tr>`
+    : `<tr>${v ? td('n','§',e.sh) : ''}${td('c','Componentes',hi(e.c))}${cola(e)}</tr>`;
+  const no = e => `<tr class="x">${v ? '<td class="n"></td>' : ''}${td('c','','<i class="nn">contraej.</i>')}${cola(e)}</tr>`;
+  if(!(x.ej.length + x.no.length)) return '';
+  return `<div class="sejw"><table class="sejt"><thead><tr>${v ? '<th>§</th>' : ''}<th>Componentes</th><th>Sandhi</th><th>Unido</th><th>Significado</th><th>Referencia</th></tr></thead>
+    <tbody>${x.ej.map(fila).join('')}${x.no.map(no).join('')}</tbody></table></div>`;
+}
+const sadRef = x => `<p class="sref">${x.refsH}${x.solo ? '<span class="solo">sólo Saddanīti</span>' : ''}${
+  x.ab ? `<span class="abierta">◇ lectura abierta en §${esc(x.ab)}</span>` : ''}</p>`;
+const cuantos = x => { const a = x.ej.filter(e => !e.g).length, b = x.no.length;
+  return [a ? `${a} ejemplo${a>1?'s':''}` : '', b ? `${b} contraejemplo${b>1?'s':''}` : ''].filter(Boolean).join(' y '); };
+
+/* Lo que Saddanīti añade a una clase que ya está: plegado, dentro de su tarjeta. */
+function sadEn(clave){
+  if(!conSad) return '';
+  const n = fold(q);
+  return SAD.filter(x => x.en === clave).map(x =>
+    `<details class="sadb" id="${x.id}"${n && x.hay.includes(n) ? ' open' : ''}><summary><span class="nn">Sad. §${esc(x.par)}</span>${it(x.t)}</summary>
+     ${sadRef(x)}${x.txtH.map(t => `<p>${t}</p>`).join('')}${x.notaH.map(t => `<p>${t}</p>`).join('')}${sadEj(x)}</details>`).join('');
+}
+/* Una regla que la página no tenía: el enunciado a la vista, los ejemplos plegados. */
+function sadCard(x){
+  const n = fold(q), c = cuantos(x);
+  return `<article class="card nueva" id="${x.id}">
+    <div class="num">Sad. §${esc(x.par)}</div><div><p class="title">${it(x.t)}</p>${sadRef(x)}
+    ${x.txtH.map(t => `<p class="gloss">${t}</p>`).join('')}
+    ${c ? `<details class="sadb"${n && x.hay.includes(n) ? ' open' : ''}><summary>${c}</summary>${x.notaH.map(t => `<p>${t}</p>`).join('')}${sadEj(x)}</details>`
+        : x.notaH.map(t => `<p>${t}</p>`).join('')}
+    </div></article>`;
+}
+const SECS = [['sara','Vocales'],['byanjana','Consonantes'],['niggahita','Niggahīta'],['pakati','Sin cambio'],
+              ['verso','Verso y prosa'],['limites','Dónde no hay sandhi']];
+function renderConSad(n){
+  const tras = k => SAD.filter(x => x.en === '+'+k && casaSad(x, n)).map(sadCard).join('');
+  let html = '';
+  [...new Set(DATA.rules.map(r => r.sec))].forEach(sec => {
+    let h = DATA.rules.filter(r => r.sec === sec).map(r => (casaRegla(r, n) ? cardRegla(r) : '') + tras(sec+' '+r.n)).join('');
+    if(sec === 'byanjana') h += (casa20(n) || SAD.some(x => x.en === 'byanjana 20' && casaSad(x, n)) ? card20() : '') + tras('byanjana 20');
+    if(h) html += secHTML(DATA.rules.find(r => r.sec === sec)) + h;
+  });
+  [['verso','Verso y prosa','Metro, ritmo y palabras particulares','VI'],
+   ['limites','Dónde no hay sandhi','Los límites de las reglas','V']].forEach(([id, t, sub, k]) => {
+    const h = SAD.filter(x => x.en === id && casaSad(x, n)).map(sadCard).join('');
+    if(h) html += secHTML({sec:id, secName:t.toUpperCase(), secSub:sub}) + (n ? '' : `<p class="intro-sad">${it(SAD_INTRO[k])}</p>`) + h;
+  });
+  if(!html || n) return html;
+  return (EN ? '<p class="parcial">The part from Saddanīti is in Spanish only, for now.</p>' : '')
+    + `<nav class="mapa" aria-label="Secciones">${SECS.filter(([s]) => conSad || !['verso','limites'].includes(s))
+      .map(([s,t]) => `<button data-sec-ir="${s}">${t}</button>`).join('')}</nav>`
+    + (conSad ? `<details class="sadb"><summary>Signos de los ejemplos de Saddanīti</summary>${
+        SAD_LEY.map(([a,b]) => `<p><b>${a}</b> ${it(b)}</p>`).join('')}<p>«Unido»: la forma en una sola palabra, como se encuentra en el texto impreso.</p></details>` : '') + html;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-sec-ir]');
+  if(b) return saltarA(document.querySelector(`.sec[data-sec="${b.dataset.secIr}"]`), 'start');
+  const f = e.target.closest('#fsad button');
+  if(!f) return;
+  conSad = f.dataset.sad === '1';
+  document.querySelectorAll('#fsad button').forEach(x => x.setAttribute('aria-pressed', x === f));
+  render();
+});
+
+/* Cada regla tiene su dirección: #sad-30, #clase-sara-5 (anclas.json). */
+function irAncla(){
+  const id = decodeURIComponent(location.hash.slice(1));
+  if(!/^(sad|clase)-/.test(id)) return;
+  if(id.startsWith('sad-') && !conSad){
+    conSad = true;
+    document.querySelectorAll('#fsad button').forEach(x => x.setAttribute('aria-pressed', x.dataset.sad === '1'));
+  }
+  q = ''; document.getElementById('q').value = '';
+  setTab('reglas'); render();
+  const el = document.getElementById(id);
+  if(!el) return;
+  (el.matches('details') ? [el] : [...el.querySelectorAll('.sadb')]).forEach(d => d.open = true);
+  document.querySelectorAll('.destino').forEach(x => x.classList.remove('destino'));
+  el.classList.add('destino');
+  el.scrollIntoView({block:'start', behavior:'instant'});
+}
+history.scrollRestoration = /^#(sad|clase)-/.test(location.hash) ? 'manual' : 'auto';
+addEventListener('hashchange', irAncla);
+addEventListener('load', irAncla);   // otra vez con las letras ya cargadas
 
 /* ---------- render ---------- */
 const out = document.getElementById('out'), cnt = document.getElementById('count');
@@ -468,13 +621,14 @@ function cardRegla(r){
                   cuerpo = `<p class="lbl" style="margin:13px 0 0">${tr('Los ejemplos van en las subclases siguientes','The examples are in the following subclasses')}</p>`;
     else if(r.ex) cuerpo = `<div class="lad"><div><span class="s">${esc(r.ex)}</span></div></div>`;
     else          cuerpo = '';
-    return `<article class="card${r.sub ? ' subregla' : ''}">
+    return `<article id="clase-${r.sec}-${String(r.n).replace('.','-')}" class="card${r.sub ? ' subregla' : ''}">
       <div class="num">${r.n}${r.kac.length ? `<em>KAC §${r.kac.join(' · §')}</em>` : ''}</div>
       <div>
         <p class="title">${hi(L(r.rule))}</p>
         ${cabecera}
         ${cuerpo}
         ${condHTML(r)}
+        ${sadEn(r.sec + ' ' + r.n)}
       </div></article>`;
 }
 
@@ -554,9 +708,9 @@ function render(){
   const n = fold(q);
   let html, total;
   if(view === 'reglas'){
-    const list = DATA.rules.filter(r => !n || r.hay.includes(n));
-    total = list.length; html = renderReglas(list);
-    cnt.textContent = `${total} / ${DATA.rules.length} ${tr('clases de combinación eufónica','classes of euphonic combination')}${n && casa20(n) ? tr(' · cambios de §20',' · changes of §20') : ''}`;
+    const list = DATA.rules.filter(r => casaRegla(r, n));
+    total = list.length; html = renderConSad(n);
+    cnt.textContent = `${total} / ${DATA.rules.length} ${tr('clases de combinación eufónica','classes of euphonic combination')}${n && casa20(n) ? tr(' · cambios de §20',' · changes of §20') : ''}${conSad ? ` · ${sadNuevas(n)} ${sadNuevas(n) === 1 ? tr('regla de','rule of') : tr('reglas de','rules of')} Saddanīti` : ''}`;
   } else if(view === 'aforismos'){
     const list = LS().filter(s => !n || s.hay.includes(n));
     total = list.length; html = list.length ? renderAforismos(list) : '';
@@ -572,13 +726,14 @@ function render(){
     cnt.textContent = `${total} / ${DATA.suttas.length} ${tr('aforismos de Kaccāyana','suttas of Kaccāyana')}`;
   }
   document.getElementById('filtros').hidden = (view !== 'formas');
+  document.getElementById('fsad').hidden = (view !== 'reglas');
 
   // La búsqueda sólo mira la vista activa. Para que no parezca que una voz no
   // está cuando lo que pasa es que está en otra pestaña, cada pestaña muestra
   // cuántas coincidencias tiene, y el aviso de «sin resultados» dice dónde
   // buscarla.
   const cuenta = {
-    reglas:    DATA.rules.filter(r => !n || r.hay.includes(n)).length + (n && casa20(n) ? 1 : 0),
+    reglas:    DATA.rules.filter(r => casaRegla(r, n)).length + (n && casa20(n) ? 1 : 0) + (n ? sadNuevas(n) : 0),
     aforismos: LS().filter(x => !n || x.hay.includes(n)).length,
     formas:    FORMS.filter(f => !n || f.hay.includes(n)).length,
   };
@@ -763,9 +918,9 @@ addEventListener('scroll', () => {
 topBtn.addEventListener('click', volverArriba);
 
 /* ---------- versión ---------- */
-const VERSION = '4.1', VERSION_DATE = '2026-12-22';
-const VERSION_NOTE_EN = 'English edition of the page, as a draft not yet reviewed by IEBH: the rules, the notes and the interface; the suttas come from the English chapter.';
-const VERSION_NOTE = 'La página tiene edición inglesa, en borrador: las reglas, las notas y los mandos; los aforismos salen del capítulo inglés. Antes, en la versión 4.0: Cada clase enseña ahora cuándo se aplica: las 22 notas del documento de Bhikkhu Nandisena, con sus excepciones; las más largas van plegadas. Se añaden los catorce cambios de consonante que §20 da por división del sutta, en las clases, en el aforismo y en las formas, con su referencia. La búsqueda mira también las notas. Se corrigen erratas de los enunciados y «chāyā ’va», que iba sin el primer diacrítico. Antes, en la versión 3.9: El índice lateral se puede apartar también en pantalla ancha, como en Paradigmas y Raíces: el botón ☰ —en la barra de controles y en la esquina del propio índice— la pliega y el texto ocupa su sitio, y el mismo ☰ de la esquina, que se queda quieto, la devuelve. En pantalla estrecha el ☰ sigue sacándola por encima, como antes. Sin cambios en las reglas ni en las formas. Antes, en la versión 3.8: El árbol del IEBH aparece también en la cabecera, junto a «Kaccāyana · Rūpasiddhi · Saddanīti»: va como marca de quien publica el sitio, no como pie de esa línea. El imagotipo completo sigue en el pie. Antes, en la versión 3.7: Aparece en el pie el imagotipo del Instituto de Estudios Buddhistas Hispano, junto a la licencia, en las dos versiones del manual de marca: granate sobre claro y blanca sobre oscuro. Arriba no se pone, porque esa línea nombra a Kaccāyana, Rūpasiddhi y Saddanīti, no al instituto. El sitio estrena también icono de pestaña. Antes, en la versión 3.6: Los saltos desde la barra lateral y desde las referencias §N son ya inmediatos cuando el destino queda lejos: el desplazamiento animado recorría toda la vista y tardaba segundos. Se anima sólo dentro de dos pantallas de distancia, que es donde ayuda a situarse; igual el botón «↑». Sin cambios en las reglas ni en las formas. Antes, en la versión 3.5: Pakati 2 ilustraba la clase con «bhadro kasā-m-iva», donde lo que se ve es la ‘m’ que §35 inserta, no la vocal que persiste: en la entrada, la ‘ā’ de «kasā» va seguida de vocal, y sólo queda ante consonante después de la inserción. La clase encabeza ahora con «Manopubbaṅgamā dhammā» (Dh. 13), el ejemplo que el propio §23 da en el Sandhi-kappa, donde la vocal simplemente permanece. Se añaden también «pamādo maccuno padaṃ» (Dh. 16) y «tiṇṇo pāraṅgato ahu» (Dh. 72), los otros dos de §23. Las dos formas de Nandisena se conservan, con nota que explica en qué sentido ilustran la clase. De 263 formas se pasa a 266. La consonante insertada va entre guiones a los dos lados (pa-g-eva, putha-g-eva) y la forma va unida cuando el sandhi alarga o cambia la vocal siguiente (tyāhaṃ, nopeti).';
+const VERSION = '5.0', VERSION_DATE = '2027-01-01';
+const VERSION_NOTE_EN = 'The page now also has the rules of Saddanīti (Suttamālā, chapter XX), in Spanish for now, and a short chart. Eighteen rules now say “optionally”, “occasionally” or what their sutta requires where they said “sometimes”. Before, in version 4.1: English edition of the page, as a draft not yet reviewed by IEBH: the rules, the notes and the interface; the suttas come from the English chapter.';
+const VERSION_NOTE = 'La página lleva también las reglas de Saddanīti (Suttamālā, capítulo XX), dentro de cada clase o en tarjetas propias, con sus ejemplos y la forma unida; un botón deja ver sólo Kaccāyana. Hay además una tabla breve. Dieciocho reglas dicen ahora «opcionalmente», «ocasionalmente» o lo que pide su sutta donde decían «a veces». Antes, en la versión 4.1: La página tiene edición inglesa, en borrador: las reglas, las notas y los mandos; los aforismos salen del capítulo inglés. Antes, en la versión 4.0: Cada clase enseña ahora cuándo se aplica: las 22 notas del documento de Bhikkhu Nandisena, con sus excepciones; las más largas van plegadas. Se añaden los catorce cambios de consonante que §20 da por división del sutta, en las clases, en el aforismo y en las formas, con su referencia. La búsqueda mira también las notas. Se corrigen erratas de los enunciados y «chāyā ’va», que iba sin el primer diacrítico. Antes, en la versión 3.9: El índice lateral se puede apartar también en pantalla ancha, como en Paradigmas y Raíces: el botón ☰ —en la barra de controles y en la esquina del propio índice— la pliega y el texto ocupa su sitio, y el mismo ☰ de la esquina, que se queda quieto, la devuelve. En pantalla estrecha el ☰ sigue sacándola por encima, como antes. Sin cambios en las reglas ni en las formas. Antes, en la versión 3.8: El árbol del IEBH aparece también en la cabecera, junto a «Kaccāyana · Rūpasiddhi · Saddanīti»: va como marca de quien publica el sitio, no como pie de esa línea. El imagotipo completo sigue en el pie. Antes, en la versión 3.7: Aparece en el pie el imagotipo del Instituto de Estudios Buddhistas Hispano, junto a la licencia, en las dos versiones del manual de marca: granate sobre claro y blanca sobre oscuro. Arriba no se pone, porque esa línea nombra a Kaccāyana, Rūpasiddhi y Saddanīti, no al instituto. El sitio estrena también icono de pestaña. Antes, en la versión 3.6: Los saltos desde la barra lateral y desde las referencias §N son ya inmediatos cuando el destino queda lejos: el desplazamiento animado recorría toda la vista y tardaba segundos. Se anima sólo dentro de dos pantallas de distancia, que es donde ayuda a situarse; igual el botón «↑». Sin cambios en las reglas ni en las formas. Antes, en la versión 3.5: Pakati 2 ilustraba la clase con «bhadro kasā-m-iva», donde lo que se ve es la ‘m’ que §35 inserta, no la vocal que persiste: en la entrada, la ‘ā’ de «kasā» va seguida de vocal, y sólo queda ante consonante después de la inserción. La clase encabeza ahora con «Manopubbaṅgamā dhammā» (Dh. 13), el ejemplo que el propio §23 da en el Sandhi-kappa, donde la vocal simplemente permanece. Se añaden también «pamādo maccuno padaṃ» (Dh. 16) y «tiṇṇo pāraṅgato ahu» (Dh. 72), los otros dos de §23. Las dos formas de Nandisena se conservan, con nota que explica en qué sentido ilustran la clase. De 263 formas se pasa a 266. La consonante insertada va entre guiones a los dos lados (pa-g-eva, putha-g-eva) y la forma va unida cuando el sandhi alarga o cambia la vocal siguiente (tyāhaṃ, nopeti).';
 function pintarVersion(){
   const M = tr(['enero','febrero','marzo','abril','mayo','junio','julio','agosto',
                 'septiembre','octubre','noviembre','diciembre'],
@@ -810,6 +965,7 @@ function pintarIndice(){
     h += `<a href="#" data-go="rule:${id}"><b>${n}</b>${tr(name, name.replace('īta', 'ita'))}</a>`;
     if(id === 'byanjana') h += `<a href="#cambios20" data-go="c20:"><b>14</b>${tr('Cambios de consonante','Consonant changes')}, §20</a>`;
   });
+  h += `<a href="#" data-go="rule:verso"><b>${SAD.filter(x => x.en === 'verso').length}</b>Verso y prosa</a><a href="#" data-go="rule:limites"><b>${SAD.filter(x => x.en === 'limites').length}</b>Dónde no hay sandhi</a>`;
   KANDA.forEach(([a,b,name]) => {
     h += `<h3>${name} · §${a}–§${b}</h3>`;
     LS().filter(s => s.kac >= a && s.kac <= b).forEach(s => {
@@ -943,6 +1099,34 @@ document.getElementById('en-btn').onclick = () => {
   idioma(!EN); store.set('pali_lang', EN ? 'en' : 'es');
 };
 idioma(store.get('pali_lang') === 'en');
+irAncla();
+</script>
+<div id="pop" role="dialog" aria-labelledby="pt" hidden></div>
+<script type="application/json" id="datos">/*__EMERGENTES__*/</script>
+<script>
+(function(){var P=JSON.parse(document.getElementById('datos').textContent),p=document.getElementById('pop'),de=null,fijo=false,t1,t2,pt='';
+document.addEventListener('pointerdown',function(e){pt=e.pointerType},true);
+var local=true,raton=matchMedia('(hover:hover) and (pointer:fine)').matches;
+function abre(a,f){var d=P[a.dataset.k];if(!d)return;clearTimeout(t2);if(de&&de!==a)de.removeAttribute('aria-expanded');de=a;fijo=f;
+p.innerHTML='<button type=button aria-label=Cerrar>×</button><h4 id=pt>'+d[0]+'</h4><div class="cu'+(a.classList.contains('c')?' can':'')+'">'+d[1]+'</div><div class=ac>'+d[2]+'</div>';
+if(!local){var c=p.querySelector('.cap');if(c)c.outerHTML='<span class=me>El capítulo XX es privado: este enlace sólo funciona en el ordenador del IEBH.</span>'}
+p.hidden=false;a.setAttribute('aria-expanded','true');
+if(innerWidth>700){var r=a.getBoundingClientRect(),h=p.offsetHeight,w=p.offsetWidth,y=r.bottom+6;if(y+h>innerHeight-8&&r.top-h-6>8)y=r.top-h-6;
+p.style.top=(y+scrollY)+'px';p.style.left=Math.max(12,Math.min(r.left,document.documentElement.clientWidth-w-12))+scrollX+'px'}
+else{var s=a.getBoundingClientRect(),z=innerHeight-p.offsetHeight-16;if(s.bottom>z)scrollBy(0,s.bottom-z)}
+if(f){var g=p.querySelector('.ir2')||p.querySelector('button');g.focus({preventScroll:true})}}
+function cierra(v){clearTimeout(t1);if(p.hidden)return;p.hidden=true;var a=de;de=null;fijo=false;if(a){a.removeAttribute('aria-expanded');if(v)a.focus({preventScroll:true})}}
+document.addEventListener('click',function(e){var a=e.target.closest('a.e');
+if(a){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+/* ratón: el emergente ya salió al pasar; el clic lleva al lugar. Táctil y teclado: primero el emergente */
+if(e.detail&&pt==='mouse'&&a.dataset.k[0]!=='m'&&(local||a.dataset.k.indexOf('sSad'))){cierra(false);return}
+e.preventDefault();clearTimeout(t1);if(de===a&&fijo)cierra(true);else abre(a,true);return}
+if(e.target.closest('#pop button'))return cierra(true);if(e.target.closest('#pop a[href^="#"]'))return cierra(false);if(!e.target.closest('#pop'))cierra(false)});
+document.addEventListener('keydown',function(e){if(p.hidden)return;if(e.key==='Escape'){e.preventDefault();cierra(true)}
+else if(e.key==='Tab'&&p.contains(document.activeElement)){var f=[].slice.call(p.querySelectorAll('a,button')),i=f.indexOf(document.activeElement);e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}});
+if(raton){document.addEventListener('mouseover',function(e){var a=e.target.closest('a.e');if(a&&!fijo){clearTimeout(t1);t1=setTimeout(function(){abre(a,false)},300)}else if(e.target.closest('#pop'))clearTimeout(t2)});
+document.addEventListener('mouseout',function(e){if(e.target.closest('a.e,#pop')){clearTimeout(t1);if(!fijo){clearTimeout(t2);t2=setTimeout(function(){if(!fijo)cierra(false)},350)}}})}
+})();
 </script>
 </body>
 </html>

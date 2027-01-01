@@ -1,5 +1,8 @@
 .DS_Store
 *.pdf
+# salvo los PDF de las tablas del sandhi, que se descargan del sitio
+!/site/recursos/sandhi/*.pdf
+!/site/saddaniti/suttamala/sandhi/tabla/*.pdf
 
 __pycache__/
 *.pyc

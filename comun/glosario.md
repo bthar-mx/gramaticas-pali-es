@@ -11,7 +11,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *parapada* | miembro siguiente | Correlato de *upapada*. | Nāma, §222 |
 | *upasagga* | prefijo | Los veinte: pa, parā, ni, nī, u, du, saṃ, vi, ava, anu, pari, adhi, abhi, pati, su, ā, ati, api, apa, upa. | Nāma, §221 |
 | *nipāta* | partícula | | Nāma, §221 |
-| *katarassa* | que ha sido acortada | | Nāma, §225 |
+| *katarassa* | que ha sido acortada; cuya vocal final se ha hecho breve | La primera, en el texto; la segunda, como aclaración. | Nāma, §225 · Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā |
 | *pasañña* | llamada ‘pa’ | | Nāma, §222 |
 | *niccadīpana* | para fijar… | | Nāma, §204 |
 | *pañcamiyatthe / sattamyatthe* | en el significado de la quinta/séptima \[inflexión\] | «En el», no «Con el» (sesión 07). | Nāma, §248 ss. |
@@ -97,7 +97,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *karaṇattha* | en el sentido de instrumento |  | cosecha s. 57, IEBH 2026-09-05 — Kacc. §310 · Nyāsa §2, §18, §38, §164, §229, §245 (y 13 más) |
 | *byāpika* | (locativo) que abarca; permeante; extensible | Kacc. 4, Rū. 4: uno de los tres adhikaraṇa con opasilesika y vesayika, que sí están. | cosecha s. 57, IEBH 2026-09-05 — Kacc. §278 |
 | *ubhayattha* | en ambos sentidos; en los dos casos | Rū. 5. | cosecha s. 57, IEBH 2026-09-05 — Nyāsa §31, §51, §82 |
-| *bhāvakamma* | (en la voz) impersonal y pasiva | Kacc. «bhāvakammesu»: la condición de la voz pasiva e impersonal. Nyāsa 73, Thitzana 13. | cosecha s. 57, IEBH 2026-09-05 — Kacc. §440, §444, §540, §541, §542, §543 (y 5 más) · Rū. §443, §445, §447, §448, §493, §511 (y 16 más), Kibbidhāna (introducción) · Nyāsa §20, §51, §269, §282, §284, §356 (y 43 más), Kibbidhana (introducción), Sandhi (introducción) |
+| *bhāvakamma* | (en la voz) impersonal y pasiva | Kacc. «bhāvakammesu»: la condición de la voz pasiva e impersonal. Nyāsa 73, Thitzana 13. También en el capítulo 7, con los derivados primarios: «en [el sentido] impersonal y pasivo» (IEBH, 2027-01-01). Igual en Rūpasiddhi y su Ṭīkā (IEBH, 2027-01-01). En la serie de los *sādhana*, *bhāva* es «nombre de acción» y *kamma*, «objeto». | cosecha s. 57, IEBH 2026-09-05 — Kacc. §440, §444, §540, §541, §542, §543 (y 5 más) · Rū. §443, §445, §447, §448, §493, §511 (y 16 más), Kibbidhāna (introducción) · Nyāsa §20, §51, §269, §282, §284, §356 (y 43 más), Kibbidhana (introducción), Sandhi (introducción) |
 | *tija-gupa-kita-māna* | las raíces tija, gupa, kita y māna (desiderativo con kha, cha, sa) | Kacc. §433 «Tijagupakitamānehi kha cha sā vā». Nyāsa 6. | cosecha s. 57, IEBH 2026-09-05 — Kacc. §433 · Rū. §528 · Nyāsa §433, §455, §463, §467 |
 | *catukka* | tétrada; grupo de cuatro (niddhāraṇa-catukka, anādara-catukka) | Thitzana, índice: «Niddhāraṇa-Catukka», «Anā’dara-Catukka». Kacc. 10. | cosecha s. 57, IEBH 2026-09-05 — Kacc. §70, §322, §389, §392, §646 · Rū. §413, §418, §419 · Nyāsa §16, §53, §277, Sandhi (introducción) |
 | *sabbattha* | en todos los casos; en todas partes | glosario-ingles.json ya propone «evaṃ sabbattha → So everywhere». 186 apariciones. | cosecha s. 57, IEBH 2026-09-05 — Kacc. §168, §175, §176, §177, §249, §300 (y 12 más) · Rū. §365, §366, §377, §415, §427, §432 (y 19 más), Kibbidhāna (introducción) · Nyāsa §2, §23, §34, §38, §58, §70 (y 23 más), Sandhi (introducción) |
@@ -154,7 +154,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *tvādipaccayanta* | (indeclinable) terminado en tvā, etc. | Ídem. tvādi entró en la sesión 58. | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §287, §288 |
 | *napuṃsakekatta* | (el compuesto) en neutro singular | Primero de los ocho visesavidhāna del compuesto (p. 137). | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §351, §358, §359 |
 | *samāsantarassa* | abreviación de la vocal final del compuesto | Segundo visesavidhāna. | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §358, §359, §361 |
-| *pumbhāvātidesa* | tratamiento del femenino como masculino dentro del compuesto | Tercero; «Itthiyaṃ bhāsitapumitthī pumāvekatthe» (§362). | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §358, §361, §362, §364 |
+| *pumbhāvātidesa* | tratamiento del femenino como masculino dentro del compuesto | Tercero; «Itthiyaṃ bhāsitapumitthī pumāvekatthe» (§362). | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §358, §361, §362, §364; Sadd. §714–§716 (IEBH 2026-12-22), que añade el neutro: *puṃnapuṃsakabhāvātidesa* |
 | *nānādesa* | sustituciones varias (en el compuesto) | Sexto visesavidhāna. | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §358, §377, §409, §429 |
 | *vāccattha* | sentido expresado (por la construcción), frente a abhidheyyattha | «samāsapadassa attho duvidho vāccattho, abhidheyyattho cāti» (p. 131). | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §356, §565, §569, §717 |
 | *ekatthasaññā* | designación «ekattha» (unidad de sentido del compuesto) | ekattha ya es lema. | cosecha Niruttidīpanī, s. 58, IEBH 2026-09-05 — Nirutti. §332, §345, §412 |
@@ -317,7 +317,7 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *accitatara* | el más venerable | Regla de orden del *dvanda*: «accitataraṃ pubbaṃ nipatati». | Compuestos, IEBH 2026-10-17 — Rū. §357 |
 | *visabhāga* (en el *dvanda*) | distintos pero afines | «Vividhā ca te lakkhaṇato sabhāgā ca kiccato»: distintos por su característica, semejantes por su función. **No** «opuesto». | Compuestos, IEBH 2026-10-17 — Rū. §359 |
 | *pacanacaṇḍāla* | gente de baja condición | Clase de *samāhāra-dvanda*: *orabbhikasūkarikaṃ*, *sapākacaṇḍālaṃ*… | Compuestos, IEBH 2026-10-17 — Rū. §359 |
-| *viggaha* | resolución (de un compuesto) | Nandisena: «resolución (viggaha, vākya)»; para *kita* y *taddhita*, «definición etimológica» (Thitzana: *Etymological Definition*). | Compuestos, IEBH 2026-10-17 — Rū. §331; Mogg-p-ṭ. |
+| *viggaha* | resolución (de un compuesto o de un derivado) | Nandisena: «resolución (viggaha, vākya)». Vale también para *kita* y *taddhita* (decisión del IEBH, 2027-01-01; antes, «definición etimológica», de Thitzana: *Etymological Definition*). | Compuestos, IEBH 2026-10-17 — Rū. §331; Mogg-p-ṭ.; Kacc. §533 |
 | *vutti* | forma compuesta o derivada (frente a *vākya*, la frase) | En la teoría del compuesto. No confundir con la *vutti* (glosa en prosa) de un sutta. | Compuestos, IEBH 2026-10-17 — Rū. §351; Nir. |
 | *gamakatta* | capacidad de transmitir el significado | «sāpekkhatte sati pi gamakattā samāso». | Compuestos, IEBH 2026-10-17 — Kacc. §328 |
 | *vaṇṇa* | sin traducir; equivalencia «fonema» en la primera aparición | Nombre de los cuarenta y un sonidos en Saddanīti; *akkhara* sigue siendo «letra». En *avaṇṇa*, *ivaṇṇa*, *uvaṇṇa* se mantiene «letra(s)», como en Kaccāyana (§21, §244). | Saddanīti, IEBH 2026-12-19 — Sadd. §1 |
@@ -355,6 +355,8 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *vipariyāya* (de letras) | transposición | Las letras cambian de lugar. *Viparīta* es «transformación». | Saddanīti, IEBH 2026-12-20 — Sadd. §154 |
 | *avibhattika* / *savibhattika* | sin inflexión nominal / con inflexión nominal | *Avibhattiko niddeso*: «indicación sin inflexión nominal». | Saddanīti, IEBH 2026-12-20 — Sadd. §163 |
 | *pariyāyena* / *nippariyāyena* | en sentido figurado / en sentido literal | Glosario de Nandisena: *pariyāya*, «lenguaje figurado». | Saddanīti, IEBH 2026-12-20 — Sadd. §163 |
+| *ghaṭṭana* | impacto | El de los dos elementos tierra, el originado por la mente y el producido por el kamma, del que nace el sonido. El verbo *ghaṭṭeti*: «golpea». Inglés: *impact*. | Saddanīti, IEBH 2026-12-20 — Sadd. cap. XX, preámbulo (Smith p. 604) |
+| *vitakka* / *vicāra* | aplicación inicial / aplicación sostenida | Como en Abhidhammāvatāra del IEBH. Inglés: *initial application* / *sustained application*. | Saddanīti, IEBH 2026-12-20 — Sadd. cap. XX, preámbulo (Smith p. 604) |
 | *suddhassara* | vocal sola | Sin consonante que dependa de ella (nissaya de U Budh, p. 110). Glosario de Nandisena: «vocal libre; vocal separada». | Saddanīti, IEBH 2026-12-20 — Sadd. §189 |
 | *lokopacāra* | uso figurado del mundo | Así se dice que el Buddha «protege» el metro o el ritmo. | Saddanīti, IEBH 2026-12-20 — Sadd. §191 |
 | *chanda* (Sadd.) | metro | La regulación de las sílabas; *vutti*, «ritmo», la de las fuertes y las leves. Conspectus, p. 1108. | Saddanīti, IEBH 2026-12-20 — Sadd. §157 |
@@ -374,15 +376,150 @@ Normativo. Un término pāḷi se traduce siempre igual en todo el repositorio.
 | *Vattahā* | Sakka | Nombre de Sakka; no se ha localizado en el canon. | Saddanīti, IEBH 2026-12-20 — Sadd. §397 |
 | *vyāsa* / *byāsa* | palabras sueltas | Lo contrario de *samāsa*, «compuesto». | Saddanīti, IEBH 2026-12-20 — Sadd. §448 |
 | *asaṃkhyāsadda* | palabra sin número | La invariable. | Saddanīti, IEBH 2026-12-20 — Sadd. §448 |
-| *āhacca bhāsite* | en lo dicho literalmente \[por el Buddha\] | El nissaya da tres análisis (p. 206). | Saddanīti, IEBH 2026-12-20 — Sadd. §507 |
+| *āhacca bhāsite* | en lo dicho literalmente \[por el Buddha\]; en lo dicho expresamente | La primera, en el texto; la segunda, como aclaración (Padamālā, IEBH 2026-12-25). El nissaya da tres análisis (p. 206). | Saddanīti, IEBH 2026-12-20 — Sadd. §507 |
 | *peyyāla* | abreviación | *Peyyālanaya*, «método de abreviación»; en inglés, «method of abbreviation» (IEBH, 2026-12-20). De tres clases: con *iti*, con *ādi* y con *sabba*. Otros sentidos posibles: «sistema de abreviación» (Smith, Conspectus); Aggavaṃsa lo glosa con *vitthāranaya*, «método extendido» (Smith p. 684,12), como la ṭīkā del Visuddhimagga (*peyyālamukhena* = *desitavitthāranayena*); «el método de *peyyāla*» (nissaya de U Budh, p. 210); «término usado para indicar que un pasaje ha sido omitido» (Nandisena, Glosario); en inglés, «abbreviation», «abridgement», «a recurring passage» (Cone, DOP, que cita Sadd. 684–685), «elided repetition» (DPD), «repetition, formula» (PED). | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
 | *vitthāranaya* | método extendido | *Naya*, «método». También «forma extendida», según el contexto. Glosa de *peyyālanaya*. | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
 | *paṭisandhipaññā* | sabiduría de reconexión | Como *paṭisandhiviññāṇa*, «conciencia de reconexión». | Saddanīti, IEBH 2026-12-20 — Sadd. §508 |
+| *vibhattivipallāsa* | cambio de inflexión | También «metátesis de inflexión» (IEBH). | Saddanīti, IEBH 2026-12-22 — Sadd. §554, §672 |
+| *vipallāsa* (Sadd. §672) | cambio | Seis clases: cambio de género, de inflexión, de número, de tiempo, de persona y de letra. En el sandhi, «metátesis». | Saddanīti, IEBH 2026-12-22 — Sadd. §672 |
+| *opasilesika* / *sāmīpika* / *vesayika* (*okāsa*) | el de contacto / el de cercanía / el de ámbito | Con *byāpika*, «el que abarca», las cuatro clases de lugar. También en Kacc. §278. | Saddanīti, IEBH 2026-12-22 — Sadd. §572 · Kacc. §278 |
+| *samānādhikaraṇa* (de la inflexión) | en concordancia | En los compuestos, cf. *tulyādhikaraṇa*. | Saddanīti, IEBH 2026-12-22 — Sadd. §598, §644 |
+| *ubbāhana* | apartamiento | Expresión de la Dispensación para *niddhāraṇa*, «extracción» (Kacc. §304). | Saddanīti, IEBH 2026-12-22 — Sadd. §632 |
+| *bhāva* / *bhāvasattamī* | estado / sin traducir; glosa «séptima de estado» | El texto define aquí *bhāva* como acción (*kiriyā*); «estado», como en Kacc. §313. | Saddanīti, IEBH 2026-12-22 — Sadd. §644 |
+| *karaṇa-tatiyā*, *kattu-tatiyā*, etc. | sin traducir; glosa «tercera del instrumento», «del agente», etc. | Los once nombres de la tercera inflexión. | Saddanīti, IEBH 2026-12-22 — Sadd. §662 |
+| *itthambhūtakkhāna* | declaración de que algo es de cierta manera |  | Saddanīti, IEBH 2026-12-22 — Sadd. §584 |
+| *vicchā* | distribución |  | Saddanīti, IEBH 2026-12-22 — Sadd. §584 |
+| *bhāvanapuṃsaka* | neutro de la acción | Expresión de la Dispensación para *kiriyāvisesana*. | Saddanīti, IEBH 2026-12-22 — Sadd. §590 |
+| *kiriyāvisesana* | calificativo de la acción |  | Saddanīti, IEBH 2026-12-22 — Sadd. §590 |
+| *sārattha* | sentido excelente |  | Saddanīti, IEBH 2026-12-22 — Sadd. §554 |
+| *akkharappayoga* | combinación de letras |  | Saddanīti, IEBH 2026-12-22 — Sadd. §554 |
+| *accantavacana* | expresión absoluta |  | Saddanīti, IEBH 2026-12-22 — Sadd. §554 |
+| *kathana* (Sadd. §571) | respuesta | El texto lo define como *vissajjana*. En Kacc. §275, «conversación». | Saddanīti, IEBH 2026-12-22 — Sadd. §571 |
+| *upayoga* (Sadd. §647) | aprendizaje según las reglas | No es aquí la segunda inflexión. | Saddanīti, IEBH 2026-12-22 — Sadd. §647 |
+| *sugata* | Bien-Ido | En inglés, «the Well-Gone One». | Saddanīti, IEBH 2026-12-22 — Sadd. §73, §571, §640 |
+| *ogha* (en *saddhāya tarati oghaṃ*) | corriente |  | Saddanīti, IEBH 2026-12-22 — Sadd. §571, §601 |
+| *vippakatavacana* | expresión de acción inacabada | «gacchanto», «suṇamāno»: el participio presente, que no forma compuesto. | Saddanīti, IEBH 2026-12-22 — Sadd. §678 |
+| *dvādhippāyika-samāsa* | compuesto de doble intención | Admite dos resoluciones según la intención del que habla: «sītuṇhaṃ», «kudārā». | Saddanīti, IEBH 2026-12-22 — Sadd. §702; Smith p. 918 |
+| *dukkaramagga* / *durājānamagga* | vía difícil de hacer / vía difícil de conocer | Nombres de compuestos difíciles. | Saddanīti, IEBH 2026-12-22 — Sadd. §704, §708 |
+| *tagguṇasaṃviññāṇa* / *atagguṇasaṃviññāṇa* | que se conoce con su calificativo / que se conoce sin su calificativo | Las dos clases de *bahubbīhi*: «lambakaṇṇo» / «bahudhano». Definición en el glosario de Nandisena. | Saddanīti, IEBH 2026-12-22 — Sadd. §708 · Rū. §352 |
+| *bāhirattha* / *abāhirattha* | de referencia exterior / no de referencia exterior | Dicho del *bahubbīhi*. | Saddanīti, IEBH 2026-12-22 — Sadd. §708 |
+| *atthuddhāra* | enumeración de los significados | De una misma palabra. | Saddanīti, IEBH 2026-12-22 — Sadd. §694 |
+| *virūpekasesa* | de formas desiguales queda una sola | Extensión del *ekasesa* a palabras de forma distinta: «pitaro», de «pitā ca mātā ca». Aggavaṃsa no lo acepta. | Saddanīti, IEBH 2026-12-22 — Sadd. §821 |
+| *samodhānicchāyaṃ* | cuando se quiere reunir | Plural para uno solo cuando se le nombra junto con su acompañante: «Sāriputtā». | Saddanīti, IEBH 2026-12-22 — Sadd. §822 |
+| *hīḷana* / *anukampā* / *khuddaka* / *kucchita* (sentidos de ‘ka’) | desprecio / compasión / pequeñez / repugnancia | Conspectus (pp. 1112–1113): «burla», «matiz de ternura», «disminución», «desdén». | Saddanīti, IEBH 2026-12-22 — Sadd. §835 |
+| *byāsarūpa* | forma suelta | La palabra antes de la combinación eufónica: «vi-ākaraṇa». Cf. *vyāsa*, «palabras sueltas». | Saddanīti, IEBH 2026-12-22 — Sadd. §850 |
+| *sabhāvadīghatā* / *chandadīghatā* | alargamiento natural / alargamiento por el metro | Conspectus (p. 1106): «alargamiento rítmico», «alargamiento métrico». | Saddanīti, IEBH 2026-12-22 — Sadd. §858 |
+| *sabhāvarassatā* / *vuttirassatā* | abreviación natural / abreviación por el ritmo | Conspectus (p. 1106): «abreviación rítmica», «abreviación métrica». | Saddanīti, IEBH 2026-12-22 — Sadd. §858 |
+| *saṅketavacana* | expresión convencional | De *saṅketa*, «signo convencional». | Saddanīti, IEBH 2026-12-22 — Sadd. §859 |
+| *muddā* / *gaṇanā* / *saṅkhyāna* (Sadd. §833) | sin traducir, con su definición | Cuenta por signos en los dedos / cuenta seguida / cuenta en conjunto. | Saddanīti, IEBH 2026-12-22 — Sadd. §833 |
+| *niyutta* | ocupado en / dedicado a | «Ocupado en» en Kacc. §351 y Sadd. §764; «dedicado a» en Kacc. §353 y Sadd. §767, §769. Se mantienen las dos. | Saddanīti, IEBH 2026-12-22 — Sadd. §764, §767, §769 · Kacc. §351, §353 |
+| *akkosa* / *sapatha* (sentidos de *pañcamī*) | imprecación / maldición | Conspectus, p. 1110. *Sapatha* es también «juramento», como en Sadd. §554. | Saddanīti, IEBH 2026-12-23 — Sadd. §880 |
+| *sampucchana* | deliberación | Aggavaṃsa lo glosa *sampadhāraṇa*, «ponderación». Conspectus: «modo deliberativo». | Saddanīti, IEBH 2026-12-23 — Sadd. §880 |
+| *haṃsa* | ganso | Inglés: «goose». Puede interpretarse también como «cisne»; se dice en nota. | Saddanīti, IEBH 2026-12-23 — Sadd. §750, §823, §858, §859 |
+| *ajjhiṭṭha* | solicitud | Mandato precedido de homenaje. | Saddanīti, IEBH 2026-12-23 — Sadd. §880 |
+| *yācana* / *vidhi* / *nimantana* / *patthanā* | petición / precepto / invitación / aspiración | Sentidos de *pañcamī*. | Saddanīti, IEBH 2026-12-23 — Sadd. §880 |
+| *kadāci* | en ocasiones | Distinto de *kvaci*, «a veces», y de *navā*, «ocasionalmente». | Saddanīti, IEBH 2026-12-23 — Sadd. §1151–§1156, §1209 |
+| *kibbidhāna* | derivados primarios (título del capítulo) | «Capítulo de derivados primarios», en pareja con el de derivados secundarios (*taddhita*). | Saddanīti, IEBH 2026-12-23 — Sadd. §1106 |
+| *kicca* / *kit* | sin traducir, en cursiva, con nota | Las dos clases de sufijos primarios. *Kicca*: ‘tabba’, ‘anīya’, ‘ṇya’, ‘teyya’, ‘ricca’, en el sentido impersonal y en el pasivo; *kit*: los demás. | Saddanīti, IEBH 2026-12-23 — Sadd. §1131, §1132, §1244 |
+| *anubandha* | letra indicativa | La letra de un sufijo que no forma parte de la palabra: la ‘ṇ’ de ‘ṇa’. Glosario de Nandisena. Cf. *saṅketa*. Unificado en Kaccāyana, capítulo 7, que decía «letra indicadora» (IEBH, 2027-01-01). | Saddanīti, IEBH 2026-12-23 — Sadd. §1106, §1227 · Kacc. §621, §623 |
+| *tassīla* / *taddhamma* / *tassādhukārī* | el que tiene ese hábito / el que tiene esa naturaleza / el que lo hace bien | Los tres sentidos de ‘ṇī’, ‘tu’ y ‘āvī’ (Kacc. §532). | Saddanīti, IEBH 2026-12-23 — Sadd. §1114 |
+| *vibhattimālā* | paradigma de inflexiones | Conspectus (p. 1114): «paradigma nominal». | Saddanīti, IEBH 2026-12-23 — Sadd. §1281 |
+| *nirutti* (*pañcavidhā*) | sin traducir | El método de cinco clases, de la inserción de una letra al sentido especial de la raíz. *Nibbacana*, en cambio, «derivación». | Saddanīti, IEBH 2026-12-23 — Sadd. §1343 |
+| *nipphannapāṭipadika* / *anipphannapāṭipadika* | tema producido / tema no producido | Producido: “kārako”, “pācako”; no producido: “ghaṭo”, “paṭo” (§1239). | Saddanīti, IEBH 2026-12-23 — Sadd. §1239, §1277, §1285 |
+| *vācogadhapada* | parte del lenguaje | A la letra, «palabra incluida en la palabra del Buddha» (nissaya de U Budh, vol. 2, pp. 215–216). Conspectus (p. 1135): «perteneciente a las cuatro partes de la oración». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 878 (Smith) |
+| *catupadavibhāga* | las cuatro partes del lenguaje (título del capítulo) | A la letra, «división de las cuatro palabras»: nombre, verbo, prefijo y partícula. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 878 (Smith) |
+| *anvattha* / *rūḷhī*, *rūḷhika* (clases del nombre) | conforme al significado / convencional | Cf. *rūḷhisadda*, «palabra fijada por el uso». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 878–879 (Smith) |
+| *neruttika* / *yādicchaka* (clases del nombre) | etimológico / arbitrario | *Neruttika* de persona es «gramático». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 878 (Smith) |
+| *kārima* / *opacārima* | artificial / figurado | Clases del nombre, con *anvattha*. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 878–879 (Smith) |
+| *samaññānāma* / *guṇanāma* / *kittimanāma* / *opapātikanāma* | nombre por acuerdo común / de cualidad / impuesto / que surge por sí mismo | Las cuatro clases del nombre. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 879 (Smith) |
+| *āvatthika* / *nemittika* / *liṅgika* | de estado / de causa / de señal externa | Clases del nombre, con *yādicchaka* y *rūḷhika*. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 879 (Smith) |
+| *āsava* | contaminante | En plural, «contaminantes»; no «corrupciones» ni «contaminaciones». Inglés: taints. | Saddanīti, IEBH 2026-12-24 — Sadd. §30, §149, §180, §1153 |
+| *nāmanāma* / *anukaraṇanāma* | nombre propiamente dicho / nombre de imitación | Con el derivado primario, el compuesto, el derivado secundario y el pronombre, las seis clases del nombre. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 879–880 (Smith) |
+| *sāmūhika* / *pacceka* / *vikappa* / *pāṭipakkhika* | de agregación / individual / conceptual / de contrarios | Las cuatro clases del *nāmanāma*. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 879–880 (Smith) |
+| *asatvavācaka* | que no expresa sustancia | Definición de la partícula; *dabba*, «sustancia». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 887 (Smith) |
+| *itarītarayoga* / *samāhāra* (sentidos de *ca*) | conexión mutua / conjunto | Con *samuccaya*, «colección», y *anvācaya*, «adición secundaria». El compuesto *itarītarayoga-dvanda* sigue siendo «individual». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 887–888 (Smith) |
+| *byatireka* / *vikappana* / *avadhāraṇa* / *vavatthitavibhāsā* (sentidos de partículas) | contraste / alternativa / restricción / alternativa fija |  | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, pp. 887–889 (Smith) |
+| *pūraṇa* / *atthapūraṇa* / *padapūraṇa* (partículas) | relleno / que completan el significado / expletivas | Como en la página «Indeclinables». *Pūraṇa* de los ordinales es «compleción». | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 890 (Smith) |
+| *ussukkana* | expectativa | Sentido de ‘tuna’, ‘tvāna’ y ‘tvā’: pide otra palabra que lo complete. Conspectus de Smith. | Saddanīti, IEBH 2026-12-23 — Sadd. XXVII, p. 903 (Smith) |
+| *kusala* / *akusala* | sano / insano | Uniforme en todos los capítulos de Saddanīti. | Saddanīti, IEBH 2026-12-24 |
+| *pāḷinaya* | método del texto canónico | *Pāḷinayādisaṅgaha*: «compendio del método del texto canónico, etc.». | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 906 (Smith) |
+| *byañjanapada* / *byañjanachakka* | término de la expresión / grupo de seis de la expresión | *Akkhara* letra, *pada* palabra, *byañjana* frase, *ākāra* modo, *nirutti* derivación, *niddesa* exposición detallada. Sólo en este sentido técnico. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 907 (Smith) |
+| *atthapada* / *atthachakka* | término del significado / grupo de seis del significado | *saṅkāsanā* indicación breve, *pakāsanā* declaración inicial, *vivaraṇa* explicación, *vibhajana* análisis, *uttānīkaraṇa* aclaración, *paññatti* presentación variada. Primero el pāḷi, y el español entre paréntesis. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 907 (Smith) |
+| *ugghaṭitaññū* / *vipañcitaññū* / *neyya* | el que comprende de inmediato / el que comprende con la explicación / el que ha de ser guiado |  | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 910 (Smith) |
+| *neruttika* (opuesto a *akkharacintaka*) | sin traducir | Sólo donde el texto opone los dos nombres; *akkharacintaka*, «gramático». | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 911 (Smith) |
+| *byāsa* / *āya* / *apāya* / *sampaṭipādana* (habilidades) | frase / aumento / pérdida / formar \[la palabra\] | En la lista de las dieciséis habilidades. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 912 (Smith) |
+| *ñāya* (en *ñāyassa adhigamāya*) | Sendero Noble | Como en la traducción del Mahāsatipaṭṭhānasutta de Nandisena. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 918 (Smith) |
+| *vāda* / *jappa* / *vitaṇḍā* | debate / disputa / argucia | Las tres clases de discusión (*kathā*). | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 919 (Smith) |
+| *chala* / *jāti* / *niggahaṭṭhāna* | equívoco / falsa réplica / motivo de derrota |  | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 919 (Smith) |
+| *vākya* (de cinco miembros) | argumento | *Paṭiññā* aserción, *hetu* razón, *diṭṭhanta* ejemplo, *upanaya* aplicación, *nigama* conclusión. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 919 (Smith) |
+| *tantayutti* | recurso del tratado | Los treinta y dos; Smith, *tantiyutti*. | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 920 (Smith) |
+| *pariyatti* / *paṭipatti* / *paṭivedha* | estudio / práctica / penetración |  | Saddanīti, IEBH 2026-12-24 — Sadd. XXVIII, p. 927 (Smith) |
+| *samudāya* | conjunto |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, pp. 16–17 (Smith) |
+| *nissita* | dependiente; lo apoyado | La primera, del Glosario de Nandisena, va en el texto. *Nissaya*, «soporte». | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, pp. 16–17 (Smith) |
+| *ekatta* | unidad |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, pp. 16–17 (Smith) |
+| *apariccheda* | no delimitación |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, p. 18 (Smith) |
+| *pucchāsabhāga* | correspondencia con la pregunta |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, pp. 16–17 (Smith) |
+| *tayogo* / *mayogo* / *aññayogo* | asociación con “tumha” / con “amha” / con otro \[nombre\] |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, p. 26 (Smith) |
+| *avibhattikaniddesa* / *adiṭṭhavibhattika* | exposición sin inflexión / con inflexión no visible |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, p. 15 (Smith) |
+| *vacanasaṅgaha* | recopilación de desinencias |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 30–31 (Smith) |
+| *samānasutika* | de igual sonido |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, p. 31 (Smith) |
+| *padajāti* | clase de palabra |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, p. 31 (Smith) |
+| *atthasaddacintā* | consideración del significado y de la palabra |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 30–31 (Smith) |
+| *visesasadda* / *sāmaññasadda* | palabra particular / palabra general |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 34–35 (Smith) |
+| *sannidhāna* (Padamālā) | proximidad | Sólo en ese pasaje; en Kacc. §351, «ubicación». | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 38–39 (Smith) |
+| *āmeḍita* | repetición; repetición enfática | La primera, del Glosario de Nandisena, va en el texto. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 38–39 (Smith) |
+| *atthātisayayoga* | unión con un significado excedente |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 30–31 (Smith) |
+| *siliṭṭhakathana* | enunciación armoniosa; lenguaje fácil | «Enunciación armoniosa» en la Padamālā, donde se trata del orden habitual de las palabras (“mātāpitaro”). «Lenguaje fácil; facilidad de pronunciación»: Glosario de Nandisena, Rū. §13. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, pp. 53–54 (Smith) |
+| *abhidheyyakathana* | exposición de lo denotado |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 64 (Smith) |
+| *atthasādhakavacana* | cita que prueba el significado |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 64 (Smith) |
+| *pariyāyavacana* | sinónimo |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 64 (Smith) |
+| *abhisaṅkhata* / *anabhisaṅkhata* (formas) | elaborada / no elaborada |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, pp. 75–76 (Smith) |
+| *gotrabhu* | cambio de linaje |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 61 (Smith) |
+| *vippakatapaccattavacana* | primera inflexión de acción inacabada |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, pp. 80–81 (Smith) |
+| *orodha* | mujeres del harén |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, p. 94 (Smith) |
+| *saddhaṃ* (neutro) | ofrenda a los difuntos |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, pp. 96–97 (Smith) |
+| *atthavasena* / *pakaraṇavasena* / *saddantarābhisambandhavasena* | por el significado / por el contexto / por la conexión con otra palabra | *Liṅgavasena*, «por el género» o «por la señal», según el pasaje. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, p. 129 (Smith) |
+| *acinteyya* (de una forma) | inconcebible |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VI, p. 140 (Smith) |
+| *āhaccapāṭha* | lectura expresa |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VI, pp. 147–148 (Smith) |
+| *bhinnasattisamaveta* | reunión de capacidades distintas |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VI, pp. 148–149 (Smith) |
+| *gūḷhaninnaya* | de decisión oculta |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VI, pp. 149–150 (Smith) |
+| *sabbatomukha* | orientado a todas partes |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VI, pp. 149–150 (Smith) |
+| *guṇīpada* | sustantivo; palabra cualificada | La primera, del Glosario de Nandisena, va en el texto. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VII, pp. 171–172 (Smith) |
+| *tassīlattha* | que tiene el sentido de hábito |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā VII, pp. 192–193 (Smith) |
+| *uttarādhika* | con lo que hay de más en la palabra siguiente |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā X, p. 238 (Smith) |
+| *liṅgabyattaya* | trueque de género | *Liṅgavipallāsa*, «cambio de género». | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā X, p. 238 (Smith) |
+| *sambhava* (en el pasaje sobre *karajo*) | semen |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā X, p. 239 (Smith) |
+| *chandovicitisattha* | el tratado del estudio de la métrica |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, p. 118 (Smith) |
+| *saṅketasiddha* | establecida por convenio |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 67 (Smith) |
+| *phalavohāra* | expresión del fruto |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, p. 66 (Smith) |
+| *byañjana* (sentidos) | condimento; órgano sexual; frase; rasgo distintivo; aspecto del cuerpo | Según el pasaje, en la enumeración de sus significados. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XI, pp. 251–252 (Smith) |
+| *abhisandhāna* / *vacībheda* | intención / emisión de la palabra |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XI, pp. 255–256 (Smith) |
+| *dhammato* / *puggalato* | según el estado / según la persona |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XI, pp. 256–257 (Smith) |
+| *amama* / *mamatta* | sin “mío” / el sentido de lo mío |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XI, pp. 260–261 (Smith) |
+| *sabbasabba* / *padesasabba* / *āyatanasabba* / *sakkāyasabba* | el todo de todo / el todo parcial / el todo de las bases / el todo de la identidad |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XII, pp. 266–267 (Smith) |
+| *nipātapatirūpakā saddagatiyo* | modos de la palabra semejantes a partículas |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XII, pp. 282–283 (Smith) |
+| *paccattavacana* / *upayogavacana* / *karaṇavacana* / *sampadānavacana* / *nissakkavacana* / *sāmivacana* / *bhummavacana* / *ālapana* | primera inflexión / segunda / tercera / cuarta / quinta / sexta / séptima / vocativo | Nombres antiguos de las inflexiones; las definiciones, en el Glosario de Nandisena, van en nota en su primer uso en cada capítulo. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā II, p. 21 (Smith) |
+| *kāmabhava* / *rūpabhava* | existencia sensorial / existencia de la materia sutil |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā IV, pp. 65–66 (Smith) |
+| *kammabhava* / *upapattibhava* | proceso activo de la existencia / proceso pasivo de la existencia |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā III, p. 34 (Smith) |
+| *upadhi* | sustrato | Base o sustrato de existencia. Los cuatro: *kāmūpadhi*, *khandhūpadhi*, *kilesūpadhi*, *abhisaṅkhārūpadhi*. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XII, pp. 274–275 (Smith) |
+| *vāccaliṅga* / *abhidheyyaliṅga* | género de lo expresado / género de lo denotado | Adjetivo y sustantivo. En Sadd. XXIII, *abhidheyyaliṅga* es «sustantivo». | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, pp. 100–101 (Smith) |
+| *padhānaliṅga* / *appadhānaliṅga* | género principal / género no principal |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā V, pp. 102–103 (Smith) |
+| *saṅkhyeyya* / *saṅkhyā* (de los numerales) | lo contado / la cuenta |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XIII, p. 298 (Smith) |
+| *appasiddha* | no conocido | Como en §481. | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XII, pp. 268–269 (Smith) |
+| *atthattika* | tríada de significados |  | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā XIV, pp. 308–309 (Smith) |
+| *saṃkilesika* | tomado por impurezas | Como en la traducción de la Dhammasaṅgaṇī de Nandisena (§997–998): *saṃkiliṭṭha-saṃkilesikā*, «con impurezas y tomados por impurezas»; *asaṃkiliṭṭha-saṃkilesikā*, «sin impurezas pero tomados por impurezas». | Saddanīti, IEBH 2026-12-25 — Sadd. Padamālā I, estrofa 49 |
+| *apavāda* | excepción | La regla particular que impide otra en casos en que ésa correspondería. | Rūpasiddhi, IEBH 2026-12-29 — Rū. §58 |
+| *atidesa* | extensión | La regla que aplica a otros casos un método ya enunciado. | Rūpasiddhi, IEBH 2026-12-29 — Rū. §59 |
+| *abhisamaya* | realización |  | Rūpasiddhi, IEBH 2026-12-29 — Ṭīkā, verso (a) |
+| *pāramī* | perfecciones |  | Rūpasiddhi, IEBH 2026-12-29 — Ṭīkā, verso (a) |
+| *sammāsambodhi* | perfecta iluminación |  | Rūpasiddhi, IEBH 2026-12-29 — Ṭīkā, verso (a) |
+| *sāmañña* / *guṇa* / *kriyā* / *yadicchā* (las cuatro clases del nombre) | sustantivo / adjetivo / [nombre] de acción / [nombre] arbitrario | A la letra, «común, de cualidad, de acción, arbitrario». | Rūpasiddhi, IEBH 2026-12-29 — antes de Rū. §60 |
+| *dabba* (en Rūpasiddhi) | entidad | En Saddanīti, «sustancia». | Rūpasiddhi, IEBH 2026-12-29 — antes de Rū. §60 |
+| *bhāva* (en los derivados primarios) | nombre de acción | El *bhāva-sādhana*: “pāko” (cocción), de «paccate, pacanaṃ vā». Sólo cuando va sin *kamma*; la pareja *bhāva-kamma* es «impersonal y pasivo». En los derivados secundarios, «estado» (Kacc. §360–§362). | Kibbidhāna, IEBH 2027-01-01 — Kacc. §529, §559, §590 · Sadd. §1111, §1146, §1194, §1268 |
+| *cāga* | abandono | De la raíz *caja*, «hānimhi», abandonar (Rū. §580): “cajate” (la acción de abandonar), “cajanaṃ” (el abandonar). Donde se trata de dar, «generosidad»: «cāgāya vipulaṃ dhanaṃ» (Sadd. §672). | Kibbidhāna, IEBH 2027-01-01 — Kacc. §529, §621 · Sadd. §1111 |
 
 ## En discusión
 
-- **niyutta** vacila en el Taddhita entre «ocupado en» (§351) y
-  «dedicado a» (§353, §399); unificar con el IEBH.
 - **tappakativacana**: la entrada de la cosecha s. 57 dice «hecho de
   eso»; el capítulo publicado dice «expresión de la naturaleza de eso»
   con la nota 21 («Hecho de/con eso») como puente. Armonizar.

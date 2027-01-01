@@ -51,6 +51,7 @@ TEXTOS = {
         "inicio": "Inicio · Gramáticas Pāḷi",
         "nav": "Principal",
         "kaccayana": "Kaccāyana",
+        "saddaniti": "Saddanīti",
         "recursos": "Recursos",
         "glosario": "Glosario",
         "clases": "Clases",
@@ -70,6 +71,7 @@ TEXTOS = {
         "inicio": "Home · Pāḷi Grammars",
         "nav": "Main",
         "kaccayana": "Kaccāyana",
+        "saddaniti": "Saddanīti",
         "recursos": "Resources",
         "glosario": "Glossary",
         "clases": "Classes",
@@ -141,6 +143,9 @@ PAGINAS = {
     "sandhi":      dict(raiz="../../", seccion="recursos", indice=False,
                         idioma="alterna", ctl_idioma="#en-btn",
                         tema="atributo", ctl_tema="#theme"),
+    # la tabla breve del sandhi: la escribe generar_sandhi.py; sólo en español
+    "sandhi-breve": dict(raiz="../../../", seccion="recursos", indice=False,
+                         idioma="solo-es", tema="atributo", ctl_tema="#theme"),
     "solucionador": dict(raiz="../../", seccion="recursos", indice=False,
                          idioma="alterna", ctl_idioma="#en-btn",
                          tema="atributo", ctl_tema="#theme"),
@@ -190,7 +195,7 @@ PAGINAS = {
                         idioma="solo-es", tema="clase", ctl_tema="#dark-btn"),
 }
 
-NAV = (("kaccayana", "kaccayana/"), ("recursos", "recursos/"),
+NAV = (("kaccayana", "kaccayana/"), ("saddaniti", "saddaniti/"), ("recursos", "recursos/"),
        ("glosario", "recursos/glosario/"), ("clases", "guia-clases/"))
 
 # En inglés de dos URL (los capítulos de /en/) los destinos que tienen

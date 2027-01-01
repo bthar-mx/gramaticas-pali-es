@@ -8,27 +8,163 @@
   "11": "Lista completa de las consonantes conjuntas con ‘y’",
   "12": "En qué casos se aplica"
  },
- "omitidos": ["pakati 1.1", "pakati 1.2", "pakati 1.3"],
+ "omitidos": [
+  "pakati 1.1",
+  "pakati 1.2",
+  "pakati 1.3"
+ ],
  "erratas": [
-  {"de": "cuanda una vocal", "a": "cuando una vocal"},
-  {"de": "insersión", "a": "inserción"},
-  {"de": "se convierte en en la", "a": "se convierte en la"},
-  {"de": "la voces que", "a": "las voces que"},
-  {"de": "NIGGAHITA-SANDHI", "a": "NIGGAHĪTA-SANDHI"},
-  {"de": "chayā", "a": "chāyā"},
-  {"de": "chay ā", "a": "chāy ā"},
-  {"de": "ati + iritaṃ", "a": "ati + īritaṃ"}
+  {
+   "de": "cuanda una vocal",
+   "a": "cuando una vocal"
+  },
+  {
+   "de": "insersión",
+   "a": "inserción"
+  },
+  {
+   "de": "se convierte en en la",
+   "a": "se convierte en la"
+  },
+  {
+   "de": "la voces que",
+   "a": "las voces que"
+  },
+  {
+   "de": "NIGGAHITA-SANDHI",
+   "a": "NIGGAHĪTA-SANDHI"
+  },
+  {
+   "de": "chayā",
+   "a": "chāyā"
+  },
+  {
+   "de": "chay ā",
+   "a": "chāy ā"
+  },
+  {
+   "de": "ati + iritaṃ",
+   "a": "ati + īritaṃ"
+  },
+  {
+   "de": "la segunda a veces se elide",
+   "a": "la segunda opcionalmente se elide"
+  },
+  {
+   "de": "A veces, cuando una vocal sigue, “i”, “ī” y “u”, “ū”, se convierten en “iya”",
+   "a": "Opcionalmente, cuando una vocal sigue, “i”, “ī” y “u”, “ū”, se convierten en “iya”"
+  },
+  {
+   "de": "A veces, cuando una vocal sigue, se inserta alguna",
+   "a": "Opcionalmente, cuando una vocal sigue, se inserta alguna"
+  },
+  {
+   "de": "A veces, cuando va seguida por una consonante agrupada",
+   "a": "Opcionalmente, cuando va seguida por una consonante agrupada"
+  },
+  {
+   "de": "A veces, cuando “eva” y “hi” siguen",
+   "a": "Opcionalmente, cuando “eva” y “hi” siguen"
+  },
+  {
+   "de": "A veces, cuando “y” sigue",
+   "a": "Opcionalmente, cuando “y” sigue"
+  },
+  {
+   "de": "A veces, cuando una vocal sigue, la “niggahīta” se convierte en “m”",
+   "a": "Opcionalmente, cuando una vocal sigue, la “niggahīta” se convierte en “m”"
+  },
+  {
+   "de": "A veces, la vocal después de la “niggahīta”",
+   "a": "Opcionalmente, la vocal después de la “niggahīta”"
+  },
+  {
+   "de": "A veces cuando una vocal sigue, “i”, “ī” se convierten en “y”",
+   "a": "Ocasionalmente, cuando una vocal sigue, “i”, “ī” se convierten en “y”"
+  },
+  {
+   "de": "A veces, después de “yathā” y “tathā”",
+   "a": "Ocasionalmente, después de “yathā” y “tathā”"
+  },
+  {
+   "de": "A veces, cuando la consonante “l” sigue, la “niggahīta” del prefijo",
+   "a": "Opcionalmente, cuando la consonante “l” sigue, la “niggahīta” del prefijo"
+  },
+  {
+   "de": "A veces, después de una vocal, la consonante siguiente se duplica",
+   "a": "En el lugar apropiado, después de una vocal, la consonante siguiente se duplica"
+  },
+  {
+   "de": "A veces, después de una vocal, la segunda y cuarta",
+   "a": "En el lugar apropiado, después de una vocal, la segunda y cuarta"
+  },
+  {
+   "de": "A veces, las consonantes conjuntas “ty”",
+   "a": "Opcionalmente, las consonantes conjuntas “ty”"
+  },
+  {
+   "de": "A veces, cuando la vocal siguiente a la “niggahīta” se elide",
+   "a": "Cuando la vocal siguiente a la “niggahīta” se elide"
+  },
+  {
+   "de": "A veces hay transposición",
+   "a": "Hay transposición"
+  },
+  {
+   "de": "A veces, la vocal que precede, cuando va seguida por una consonante",
+   "a": "Por lo general, la vocal que precede, cuando va seguida por una consonante"
+  },
+  {
+   "de": "A veces, cuando una consonante sigue, la “niggahīta” permanece",
+   "a": "Por lo general, cuando una consonante sigue, la “niggahīta” permanece"
+  },
+  {
+   "de": "“eva”, a veces, se eliden",
+   "a": "“eva”, opcionalmente, se eliden"
+  },
+  {
+   "de": "las vocales largas a veces se eliden",
+   "a": "las vocales largas opcionalmente se eliden"
+  },
+  {
+   "de": "A veces cuando va seguido por las vocales “i”, “ī”",
+   "a": "Opcionalmente, cuando va seguido por las vocales “i”, “ī”"
+  }
  ],
  "_grafias": "Reglas del IEBH del 2026-12-22: apóstrofo donde se pierde una vocal; guiones a los dos lados de la consonante insertada; forma unida cuando el sandhi alarga o cambia la vocal siguiente.",
  "grafias": [
-  {"de": "puthag eva", "a": "putha-g-eva"},
-  {"de": "pag eva", "a": "pa-g-eva"},
-  {"de": "appassut' āyaṃ (EM)", "a": "appassutāyaṃ (EM)"},
-  {"de": "my āyaṃ (EM)", "a": "myāyaṃ (EM)"},
-  {"de": "ty āhaṃ (EM)", "a": "tyāhaṃ (EM)"},
-  {"de": "'me (EM)", "a": "’me (EM)"},
-  {"de": "n' opeti (EM)", "a": "nopeti (EM)"},
-  {"de": "bhāgirath’ odakaṃ", "a": "bhāgirathodakaṃ"}
+  {
+   "de": "puthag eva",
+   "a": "putha-g-eva"
+  },
+  {
+   "de": "pag eva",
+   "a": "pa-g-eva"
+  },
+  {
+   "de": "appassut' āyaṃ (EM)",
+   "a": "appassutāyaṃ (EM)"
+  },
+  {
+   "de": "my āyaṃ (EM)",
+   "a": "myāyaṃ (EM)"
+  },
+  {
+   "de": "ty āhaṃ (EM)",
+   "a": "tyāhaṃ (EM)"
+  },
+  {
+   "de": "'me (EM)",
+   "a": "’me (EM)"
+  },
+  {
+   "de": "n' opeti (EM)",
+   "a": "nopeti (EM)"
+  },
+  {
+   "de": "bhāgirath’ odakaṃ",
+   "a": "bhāgirathodakaṃ"
+  }
  ],
  "_formas_em": "Formas que en la edición moderna no se escriben como el último paso de su secuencia: se cambia el nombre de la forma y se añade el paso (EM). Las de «iti» y «vijjū ’va» son la excepción a la regla que decidió el IEBH (2026-12-22): se separan aunque la vocal se alargue.",
  "formas_em": {
