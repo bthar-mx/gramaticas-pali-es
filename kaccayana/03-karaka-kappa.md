@@ -16,7 +16,7 @@ Taṃ yathā? Gāmā apenti munayo; nagarā niggato rājā; corā bhayaṃ jāya
 
 Aquello de lo cual \[uno\] se aparta, \[de lo que surge\] peligro o temor, o de lo que toma: eso es “apādāna”.
 
-Aquello de lo cual \[uno\] se aparta, aquello de lo cual surge peligro o temor, o aquello de lo cual \[uno\] toma: ese caso recibe el nombre “ablativo”.[^1]
+Aquello de lo cual \[uno\] se aparta, aquello de lo cual surge peligro o temor, o aquello de lo cual \[uno\] toma: ese caso recibe el nombre “apādāna” (punto de partida).[^1]
 
 ---
 
@@ -29,7 +29,7 @@ Ejemplos:
 3. **Corā** bhayaṃ jāyate (peligro o temor surge del ladrón).  
 4. **Ācariyupajjhāyehi** sikkhaṃ gaṇhāti sisso (el discípulo toma el entrenamiento de los maestros y preceptores).
 
-¿Cuál es la utilidad del nombre “apādāna” (ablativo)?[^2] Para el uso del nombre “apādāna” en el sutta “Apādāne pañcamī” (§295). En el ablativo, la quinta \[inflexión\].
+¿Cuál es la utilidad del nombre “apādāna” (punto de partida)?[^2] Para el uso del nombre “apādāna” en el sutta “Apādāne pañcamī” (§295). En el punto de partida, la quinta \[inflexión\].
 
 ---
 
@@ -61,11 +61,11 @@ Taṃ yathā? Apasālāya āyanti vāṇijā; ābrahmalokā saddo abbhuggacchati
 
 ---
 
-\[Cuando hay conexión con\] raíces y nombres, y cuando hay conexión con prefijos y otros, también \[hay ablativo\].
+\[Cuando hay conexión con\] raíces y nombres, y cuando hay conexión con prefijos y otros, también \[hay punto de partida\].
 
-Cuando hay conexión con raíces y nombres, y cuando hay conexión con prefijos y otros, ese caso también recibe el nombre “ablativo”.
+Cuando hay conexión con raíces y nombres, y cuando hay conexión con prefijos y otros, ese caso también recibe el nombre “apādāna” (punto de partida).
 
-Primero, **cuando hay conexión con raíces**: en conexión con la raíz ‘**ji**’ precedida de ‘**parā**’, aquello que no puede ser vencido[^8] recibe el nombre “ablativo”.
+Primero, **cuando hay conexión con raíces**: en conexión con la raíz ‘**ji**’ precedida de ‘**parā**’, aquello que no puede ser vencido[^8] recibe el nombre “apādāna” (punto de partida).
 
 ---
 
@@ -75,7 +75,7 @@ Ejemplos:
 
 1. **Buddhasmā** parājenti aññatitthiyā (los adherentes de otros maestros fueron vencidos por el Buddha).
 
-En conexión con la raíz ‘**bhū**’ precedida de ‘**pa**’, aquello desde lo cual hay un fluir ininterrumpido recibe el nombre “ablativo”.
+En conexión con la raíz ‘**bhū**’ precedida de ‘**pa**’, aquello desde lo cual hay un fluir ininterrumpido recibe el nombre “apādāna” (punto de partida).
 
 ¿Cómo qué?
 
@@ -85,7 +85,7 @@ Ejemplos:
 2. **Anavatattamhā** pabhavanti mahāsarā (los grandes lagos se originan en el \[lago\] Anavatatta).  
 3. **Aciravatiyā** pabhavanti kunnadiyo (los ríos pequeños se originan en el \[río\] Aciravatī).
 
-También **en conexión con nombres**, ese caso recibe el nombre “ablativo”.
+También **en conexión con nombres**, ese caso recibe el nombre “apādāna” (punto de partida).
 
 ¿Cómo qué?
 
@@ -95,7 +95,7 @@ Ejemplos:
 2. **Bhūmito** niggato raso (la esencia sale de la tierra).  
 3. **Ubhato** sujāto putto **mātito** ca **pitito** ca (un hijo bien nacido de ambos, de la madre y del padre).
 
-**En conexión con prefijos**,[^9] ese caso recibe el nombre “ablativo”.
+**En conexión con prefijos**,[^9] ese caso recibe el nombre “apādāna” (punto de partida).
 
 ¿Cómo qué?
 
@@ -147,7 +147,7 @@ Kāke rakkhanti taṇḍulā; yavā paṭisedhenti gāvo.
 
 Lo deseado \[en conexión con\] esas que significan protección.
 
-Cuando hay conexión con raíces que tienen el significado de protección, aquello que se desea, ese caso recibe el nombre “ablativo”.
+Cuando hay conexión con raíces que tienen el significado de protección, aquello que se desea, ese caso recibe el nombre “apādāna” (punto de partida).
 
 ---
 
@@ -170,7 +170,7 @@ Upajjhāyā antaradhāyati sisso; mātarā ca pitarā ca antaradhāyati putto.
 
 Opcionalmente por quien \[se desea\] no ser visto.
 
-Opcionalmente aquel por quien se desea no ser visto: ese caso recibe el nombre “ablativo”.
+Opcionalmente aquel por quien se desea no ser visto: ese caso recibe el nombre “apādāna” (punto de partida).
 
 ---
 
@@ -233,7 +233,7 @@ Dūratthe, antikatthe, addhanimmāne, kālanimmāne, tvālope, disāyoge, vibhat
 
 Lejos, cerca, medición de la distancia y del tiempo, elisión de ‘tvā’, en conexión con dirección, comparación, abstención, pureza, liberación, causa, aislamiento, medición, en conexión con el pasado, confinamiento, expresión de cualidad, pregunta, conversación, poco y no agente.
 
-En el significado de lejos, en el significado de cerca, en la medición de la distancia, en la medición del tiempo, cuando hay elisión de ‘tvā’, en conexión con la dirección, en comparación, en conexión con abstención, en la pureza, en la liberación, en el significado de causa, en el significado de aislamiento, en la medición, en conexión con el pasado, en el significado de confinamiento, en la expresión de cualidad, en la pregunta, en la conversación, en poco y en el no agente; en estos significados y en estas conexiones, ese caso recibe el nombre “ablativo”.
+En el significado de lejos, en el significado de cerca, en la medición de la distancia, en la medición del tiempo, cuando hay elisión de ‘tvā’, en conexión con la dirección, en comparación, en conexión con abstención, en la pureza, en la liberación, en el significado de causa, en el significado de aislamiento, en la medición, en conexión con el pasado, en el significado de confinamiento, en la expresión de cualidad, en la pregunta, en la conversación, en poco y en el no agente; en estos significados y en estas conexiones, ese caso recibe el nombre “apādāna” (punto de partida).
 
 ---
 
@@ -267,7 +267,7 @@ Ejemplos:
 1. **Ito** bhikkhave ekanavutikappe Vipassī nāma Bhagavā loke udapādi (bhikkhus, hace noventa y un eones a partir de éste, el Bienaventurado Vipassī surgió en el mundo).  
 2. **Ito** tiṇṇaṃ māsānaṃ accayena parinibbāyissati (al cabo de tres meses a partir de ahora, \[el Buddha\] alcanzará el Parinibbāna), etc.
 
-(5) **Cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el acusativo (kamma) y en el locativo (adhikaraṇa):
+(5) **Cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el objeto (kamma) y en el lugar (adhikaraṇa):
 
 Ejemplos:
 
@@ -357,7 +357,7 @@ Ejemplos:
 3. **Paññāya** vimuttimano (por la sabiduría, es uno cuya mente está liberada).  
 4. **Issariyāya** janaṃ rakkhati rājā (por su poderío, el rey protege a la gente), etc.
 
-(17) **Con relación a preguntas, cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el acusativo (kamma) y en el locativo (adhikaraṇa):
+(17) **Con relación a preguntas, cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el objeto (kamma) y en el lugar (adhikaraṇa):
 
 Ejemplos:
 
@@ -365,7 +365,7 @@ Ejemplos:
 2. **Vinayā** pucchanti (preguntan sobre el Vinaya), vinayaṃ sutvā, vinaye ṭhatvā (pucchanti) vā (habiendo escuchado el Vinaya, o habiéndose establecido en el Vinaya, preguntan).  
 3. También la segunda y la tercera \[inflexión\]. Abhidhammaṃ, abhidhammena vā. Vinayaṃ, vinayena vā. Así con los suttas, los geyyas, las gāthās, los veyyākaraṇas, los udānas, los itivuttakas, los jātakas, los abbhutadhammas y los vedallas, etc.
 
-(18) **En conversación, cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el kamma (acusativo) y en el adhikaraṇa (locativo):
+(18) **En conversación, cuando hay elisión de \[una palabra terminada en\] ‘tvā’**, \[también se utiliza\] en el kamma (objeto) y en el adhikaraṇa (lugar):
 
 Ejemplos:
 
@@ -404,7 +404,7 @@ Samaṇassa cīvaraṃ dadāti; samaṇassa rocate saccaṃ; Devadattassa suva�
 
 A quien \[uno\] desea dar, a quien \[algo\] agrada, o para quien \[uno\] sostiene \[algo\]: eso es “sampadāna”.
 
-A quien \[uno\] desea dar, o a quien \[algo\] agrada, o para quien \[uno\] sostiene \[algo\]: ese caso recibe el nombre “dativo”.[^19]
+A quien \[uno\] desea dar, o a quien \[algo\] agrada, o para quien \[uno\] sostiene \[algo\]: ese caso recibe el nombre “sampadāna” (destinatario).[^19]
 
 ---
 
@@ -414,7 +414,7 @@ Ejemplos:
 2. **Samaṇassa** rocate saccaṃ (la verdad agrada al asceta).  
 3. **Devadattassa** suvaṇṇacchattaṃ dhārayate Yaññadatto (Yaññadatta sostiene el parasol dorado para Devadatta).
 
-¿Cuál es la utilidad del nombre “sampadāna” (dativo)? Para el uso del nombre “sampadāna” en el sutta “Sampadāne catutthī” (§293). En el dativo, la cuarta \[inflexión\].
+¿Cuál es la utilidad del nombre “sampadāna” (destinatario)? Para el uso del nombre “sampadāna” en el sutta “Sampadāne catutthī” (§293). En el destinatario, la cuarta \[inflexión\].
 
 “Vā” es con el sentido de alternativa (vikappana). Cuando hay conexión con raíces y nombres, o conexión con prefijos, o conexión con partículas, la palabra “vā” se emplea como alternativa de significado.
 
@@ -499,9 +499,9 @@ Taṃ yathā? Bhikkhusaṃghassa pabhū ayaṃ Bhagavā. Desassa pabhū ayaṃ r
 
 ---
 
-‘Silāgha’, ‘hanu’, ‘ṭhā’, ‘sapa’, ‘dhāra’, ‘piha’, ‘kudha’, ‘duha’, ‘issa’ y ‘usūya’, ‘rādha’ e ‘ikkha’, en el sujeto anterior de ‘paccāsuṇa’ y de ‘anupatigiṇa’, en el significado de anunciar, en el propósito de aquello, en el significado de ‘tuṃ’, en el significado de “alaṃ”, con ‘mañña’ en el desprecio y en un ser no sintiente, en el objeto \[de raíces\] con significado de ir, y en el significado de bendición, con “sammuti”, con “bhiyya” y en los significados de la séptima \[inflexión\], también \[hay “dativo”\].
+‘Silāgha’, ‘hanu’, ‘ṭhā’, ‘sapa’, ‘dhāra’, ‘piha’, ‘kudha’, ‘duha’, ‘issa’ y ‘usūya’, ‘rādha’ e ‘ikkha’, en el sujeto anterior de ‘paccāsuṇa’ y de ‘anupatigiṇa’, en el significado de anunciar, en el propósito de aquello, en el significado de ‘tuṃ’, en el significado de “alaṃ”, con ‘mañña’ en el desprecio y en un ser no sintiente, en el objeto \[de raíces\] con significado de ir, y en el significado de bendición, con “sammuti”, con “bhiyya” y en los significados de la séptima \[inflexión\], también \[hay “sampadāna” (destinatario)\].
 
-En conexión con estas raíces: ‘silāgha’ (elogiar), ‘hanu’ (engañar/remover), ‘ṭhā’ (estar de pie), ‘sapa’ (jurar/insultar), ‘dhāra’ (mantener/deber), ‘piha’ (querer/amar), ‘kudha’ (enojarse), ‘duha’ (deseo de dañar), ‘issa’ (envidiar), en conexión con \[raíces\] que tienen el significado de ‘usūya’ (mostrar enojo), en conexión con \[las raíces\] ‘rādha’ (complacer) e ‘ikkha’ (ver), en el sujeto de la \[oración\] anterior \[cuando se usan\] la raíz ‘su’ (escuchar), precedida de ‘pati’ y ‘ā’, y la raíz ‘ge’ (emitir sonido) precedida de ‘anu’ y ‘pati’; en el significado de anunciar; en el propósito de aquello; en el significado de ‘tuṃ’; en el significado de “alaṃ”; en conexión con \[la raíz\] ‘mana’ en \[la expresión de\] desprecio y hacia un ser no sintiente; en el objeto de las raíces que tienen el significado de ir; en el significado de bendición; \[en conexión\] con “sammuti” y “bhiyya”; y en el significado del locativo: ese caso recibe el nombre “dativo”.
+En conexión con estas raíces: ‘silāgha’ (elogiar), ‘hanu’ (engañar/remover), ‘ṭhā’ (estar de pie), ‘sapa’ (jurar/insultar), ‘dhāra’ (mantener/deber), ‘piha’ (querer/amar), ‘kudha’ (enojarse), ‘duha’ (deseo de dañar), ‘issa’ (envidiar), en conexión con \[raíces\] que tienen el significado de ‘usūya’ (mostrar enojo), en conexión con \[las raíces\] ‘rādha’ (complacer) e ‘ikkha’ (ver), en el sujeto de la \[oración\] anterior \[cuando se usan\] la raíz ‘su’ (escuchar), precedida de ‘pati’ y ‘ā’, y la raíz ‘ge’ (emitir sonido) precedida de ‘anu’ y ‘pati’; en el significado de anunciar; en el propósito de aquello; en el significado de ‘tuṃ’; en el significado de “alaṃ”; en conexión con \[la raíz\] ‘mana’ en \[la expresión de\] desprecio y hacia un ser no sintiente; en el objeto de las raíces que tienen el significado de ir; en el significado de bendición; \[en conexión\] con “sammuti” y “bhiyya”; y en el significado de la séptima \[inflexión\]: ese caso recibe el nombre “sampadāna” (destinatario).
 
 ---
 
@@ -557,7 +557,7 @@ Ejemplos:
 4. Titthiyā **samaṇānaṃ** issayanti guṇagiddhena; titthiyā **samaṇānaṃ** issayanti lābhagiddhena (por codicia de honores, los seguidores de \[otras\] enseñanzas envidian a los ascetas; por codicia de ganancias, los seguidores de \[otras\] enseñanzas envidian a los ascetas).  
 5. Dujjanā **guṇavantānaṃ** usūyanti guṇagiddhena (por codicia de honores, las malas personas critican a los virtuosos); kā usūyā **vijānataṃ** (¿cuál es la crítica de los que saben?), etc.
 
-(8) **En conexión con las raíces ‘rādha’** (complacer) **e ‘ikkha’** (ver), aquel de quien no se ha hablado y sobre el que se pregunta, y para dar a conocer la acción: ese caso recibe el nombre “dativo”; también \[se utiliza\] la segunda \[inflexión\].
+(8) **En conexión con las raíces ‘rādha’** (complacer) **e ‘ikkha’** (ver), aquel de quien no se ha hablado y sobre el que se pregunta, y para dar a conocer la acción: ese caso recibe el nombre “sampadāna” (destinatario); también \[se utiliza\] la segunda \[inflexión\].
 
 Ejemplos:
 
@@ -566,11 +566,11 @@ Ejemplos:
 3. Cakkhuṃ **janassa** dassanāya taṃ viya maññe (considero el ojo para ver a la gente tal como te considero a ti \[= te considero como el ojo\]).  
 4. **Āyasmato** **Upālittherassa** upasampadāpekkho Upatisso (el Venerable Upatissa desea la ordenación con el Venerable Upāli), āyasmantaṃ vā, etc.
 
-(9) **En el sujeto anterior de ‘paccāsuṇa’ y ‘anupatigiṇa’**: cuando la raíz ‘su’ (escuchar) está en conexión con **‘paccā’** \[= ‘pati’ \+ ‘ā’\], aquel que es el sujeto del objeto anterior recibe el nombre “dativo”.
+(9) **En el sujeto anterior de ‘paccāsuṇa’ y ‘anupatigiṇa’**: cuando la raíz ‘su’ (escuchar) está en conexión con **‘paccā’** \[= ‘pati’ \+ ‘ā’\], aquel que es el sujeto del objeto anterior recibe el nombre “sampadāna” (destinatario).
 
 ¿Cómo qué? Bhagavā bhikkhū etad avoca (el Bienaventurado dijo esto a los bhikkhus).
 
-\[Aquí\] **“bhikkhū”** es el **objeto indirecto** (akathitakamma) y **“etaṃ”** es el **objeto directo** (kathitakamma). El sujeto del objeto anterior (“etaṃ”), “Bhagavā”, recibe el nombre “kattu” por el sutta “Yo karoti sa kattā” (§281). Así, aquel que es el sujeto del objeto anterior recibe el nombre “dativo”.
+\[Aquí\] **“bhikkhū”** es el **objeto indirecto** (akathitakamma) y **“etaṃ”** es el **objeto directo** (kathitakamma). El sujeto del objeto anterior (“etaṃ”), “Bhagavā”, recibe el nombre “kattu” por el sutta “Yo karoti sa kattā” (§281). Así, aquel que es el sujeto del objeto anterior recibe el nombre “sampadāna” (destinatario).
 
 ¿Cómo qué?
 
@@ -579,7 +579,7 @@ Ejemplos:
 1. Te bhikkhū **Bhagavato** paccassosuṃ (esos bhikkhus respondieron al Bienaventurado).  
 2. Āsuṇanti **Buddhassa** bhikkhū (los bhikkhus escuchan al Buddha).
 
-(10) **En conexión con ‘anu’ y ‘pati’ de la raíz ‘ge’** (emitir sonido), aquel que es el sujeto del objeto anterior recibe el nombre “dativo”.
+(10) **En conexión con ‘anu’ y ‘pati’ de la raíz ‘ge’** (emitir sonido), aquel que es el sujeto del objeto anterior recibe el nombre “sampadāna” (destinatario).
 
 ¿Cómo qué? Bhikkhu janaṃ dhammaṃ sāveti (el bhikkhu hace que la gente escuche el Dhamma).
 
@@ -590,7 +590,7 @@ Ejemplos:
     
   El que habla, ése es el “sujeto” (kattā);   
   Lo dicho se llama “objeto” (kamma);   
-  El que lo recibe debe entenderse como “dativo”. 
+  El que lo recibe debe entenderse como “sampadāna” (destinatario). 
 
 Etcétera.
 
@@ -698,7 +698,7 @@ Ejemplos:
 
 También en las restantes construcciones de palabras, otros ejemplos deben ser construidos por aquellos que son expertos en dar ejemplos.
 
-**El tomar “ca” es para el arrastre de “vā”, que tiene el significado de alternativa** (vikappana). Aquí la palabra “vā” se emplea para arrastrar (incluir) cualesquiera palabras con función del dativo que yo no he mostrado.
+**El tomar “ca” es para el arrastre de “vā”, que tiene el significado de alternativa** (vikappana). Aquí la palabra “vā” se emplea para arrastrar (incluir) cualesquiera palabras con función del destinatario que yo no he mostrado.
 
 ¿Cómo qué?
 
@@ -731,7 +731,7 @@ Tattha **byāpiko** tāva: Jalesu khīraṃ tiṭṭhati, tilesu telaṃ, ucchū
 
 Eso que es el receptáculo, eso es “okāsa”.[^37]
 
-Eso que es un receptáculo recibe el nombre “locativo”. 
+Eso que es un receptáculo recibe el nombre “okāsa” (lugar). 
 
 Ese receptáculo es cuádruple: (1) el que abarca (byāpika), (2) el de contacto (opasilesika), (3) el de ámbito (vesayika) y (4) el de cercanía (sāmīpika).
 
@@ -767,7 +767,7 @@ Ejemplos:
 3. **Vaje** gāvo duhanti (ordeñan las vacas cerca del establo).  
 4. **Sāvatthiyaṃ** viharati Jetavane (\[el Bienaventurado\] reside cerca de Sāvatthī, en el Parque de Jeta).
 
-¿Cuál es la utilidad del nombre “okāsa” (locativo)? Para el uso del nombre “okāsa” en el sutta “Okāse sattamī” (§302). En el locativo, la séptima \[inflexión\].
+¿Cuál es la utilidad del nombre “okāsa” (lugar)? Para el uso del nombre “okāsa” en el sutta “Okāse sattamī” (§302). En el lugar, la séptima \[inflexión\].
 
 ---
 
@@ -783,7 +783,7 @@ Dattena vīhiṃ lunāti; vāsiyā kaṭṭhaṃ tacchati; pharasunā rukkhaṃ 
 
 Por medio de esto \[uno\] hace, eso es “karaṇa”.[^39]
 
-Por medio de esto \[uno\] hace, por medio de esto \[uno\] ve, por medio de esto \[uno\] oye: ese caso recibe el nombre “instrumental”.
+Por medio de esto \[uno\] hace, por medio de esto \[uno\] ve, por medio de esto \[uno\] oye: ese caso recibe el nombre “karaṇa” (instrumento).
 
 ---
 
@@ -797,7 +797,7 @@ Ejemplos:
 6. **Cakkhunā** rūpaṃ passati (ve una forma con el ojo).  
 7. **Sotena** saddaṃ suṇāti (oye el sonido con el oído).
 
-¿Cuál es la utilidad del nombre “karaṇa” (instrumental)? Para el uso del nombre “karaṇa” en el sutta “Karaṇe tatiyā” (§286). En el instrumental, la tercera \[inflexión\].
+¿Cuál es la utilidad del nombre “karaṇa” (instrumento)? Para el uso del nombre “karaṇa” en el sutta “Karaṇe tatiyā” (§286). En el instrumento, la tercera \[inflexión\].
 
 ---
 
@@ -894,7 +894,7 @@ Tassa bhikkhuno paṭivīso;[^45] bhikkhuno patto; tassa bhikkhuno cīvaraṃ; a
 
 La posesión de ese, esto es “sāmī”.
 
-La posesión de ese, esto recibe el nombre “posesivo”.[^46]
+La posesión de ese, esto recibe el nombre “sāmī” (poseedor).[^46]
 
 ---
 
@@ -905,7 +905,7 @@ Ejemplos:
 3. **Tassa bhikkhuno** cīvaraṃ (la túnica de ese bhikkhu).  
 4. **Attano** mukhaṃ (la boca de uno mismo).
 
-¿Cuál es la utilidad del nombre “sāmī” (posesivo)? Para el uso del nombre “sāmī” en el sutta “Sāmismiṃ chaṭṭhī” (§301). En el posesivo, la sexta \[inflexión\].
+¿Cuál es la utilidad del nombre “sāmī” (poseedor)? Para el uso del nombre “sāmī” en el sutta “Sāmismiṃ chaṭṭhī” (§301). En el poseedor, la sexta \[inflexión\].
 
 ---
 
@@ -961,7 +961,7 @@ Agginā kuṭiṃ jhāpeti; manasā ce paduṭṭhena (Khu. i, 13); manasā ce p
 
 En el instrumento, la tercera \[inflexión\].
 
-En el caso instrumental hay la tercera inflexión.
+En el instrumento hay la tercera inflexión.
 
 ---
 
@@ -1117,9 +1117,9 @@ Buddhassa vā Dhammassa vā Saṃghassa vā dānaṃ deti; dātā hoti samaṇas
 
 ---
 
-En el dativo, la cuarta \[inflexión\].
+En el destinatario, la cuarta \[inflexión\].
 
-En el caso dativo hay la cuarta inflexión.
+En el destinatario hay la cuarta inflexión.
 
 ---
 
@@ -1161,9 +1161,9 @@ Pāpā cittaṃ nivāraye (Khu. i, 30); abbhā mutto ’va candimā (Khu. i, 39)
 
 ---
 
-En el ablativo, la quinta \[inflexión\].
+En el punto de partida, la quinta \[inflexión\].
 
-En el caso ablativo hay la quinta inflexión.
+En el punto de partida hay la quinta inflexión.
 
 ---
 
@@ -1326,9 +1326,9 @@ Gambhīre odakantike (Khu. i, 9); pāpasmiṃ ramati mano (Khu. i, 30); bhagavat
 
 ---
 
-En el locativo, la séptima \[inflexión\].
+En el lugar, la séptima \[inflexión\].
 
-En el caso locativo hay la séptima inflexión.
+En el lugar hay la séptima inflexión.
 
 ---
 
@@ -1582,9 +1582,9 @@ Saṃghe dinnaṃ mahapphalaṃ (Khu. ii, 49); saṃghe Gotami dehi (M. iii, 296
 
 ---
 
-Y en el sampadāna (dativo).
+Y en el sampadāna (destinatario).
 
-También hay la séptima inflexión en el dativo.
+También hay la séptima inflexión en el destinatario.
 
 ---
 
@@ -1691,7 +1691,7 @@ Ejemplos:
 
 **Fin del capítulo de casos gramaticales**
 
-[^1]: Nota del traductor: A partir de ahora el término “apādāna” se traduce como “ablativo”.
+[^1]: Nota del traductor: Nandisena traduce “apādāna” como “ablativo”; aquí, “punto de partida”.
 
 [^2]: Nota al pie: “Kvattho” puede leerse como “ko attho” (¿cuál es la utilidad?) o como “kva attho” (¿dónde está la utilidad?).
 
@@ -1727,7 +1727,7 @@ Ejemplos:
 
 [^18]: Nota al pie: Hay dos agentes: (1) el agente causativo y (2) el agente puro. “Akattari” significa agente no causativo.
 
-[^19]: Nota del traductor: A partir de ahora el término “sampadāna” se traduce como “dativo”.
+[^19]: Nota del traductor: Nandisena traduce “sampadāna” como “dativo”; aquí, “destinatario”.
 
 [^20]: Nota al pie: Nāyaṃ pāṭho Sīhaḷapotthakesu dissati. (Esta lectura no se encuentra en los manuscritos cingaleses.)
 
@@ -1763,11 +1763,11 @@ Ejemplos:
 
 [^36]: Nota al pie: Pakkhanti (K).
 
-[^37]: Nota del traductor: A partir de ahora el término “okāsa” se traduce como “locativo”.
+[^37]: Nota del traductor: Nandisena traduce “okāsa” como “locativo”; aquí, “lugar”.
 
 [^38]: Nota al pie: Āvāṭaṃ (Sī).
 
-[^39]: Nota del traductor: A partir de ahora el término “karaṇa” se traduce como “instrumental”.
+[^39]: Nota del traductor: Nandisena traduce “karaṇa” como “instrumental”; aquí, “instrumento”.
 
 [^40]: Nota del traductor: A partir de ahora el término “kamma” se traduce como “objeto”.
 
@@ -1781,7 +1781,7 @@ Ejemplos:
 
 [^45]: Nota al pie: Paṭivīso ca koṭṭhāso (Abhidhā. 485-gāthā). (“Paṭivīsa” es una porción.)
 
-[^46]: Nota del traductor: A partir de ahora el término “sāmī” se traduce como “posesivo” (también genitivo).
+[^46]: Nota del traductor: Nandisena traduce “sāmī” como “posesivo” (también genitivo); aquí, “poseedor”.
 
 [^47]: Nota del traductor: Traducimos “attha” por «significado», como en el resto del proyecto.
 

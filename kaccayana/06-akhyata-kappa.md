@@ -631,45 +631,45 @@ Ejemplos:
 
 Secuencia de **titikkhati**:
 
-1. tija (§457)  
-2. tij (§521)  
-3. tij \+ kha (§433)  
-4. ti \+ tij \+ kha (§458)  
-5. ti \+ tik \+ kha (§473)  
-6. ti \+ tik \+ kha \+ ti (§414) \= **titikkhati** (§11)
+1. √tija (§457)  
+2. √tij (§521)  
+3. √tij \+ kha (§433)  
+4. ti \+ √tij \+ kha (§458)  
+5. ti \+ √tik \+ kha (§473)  
+6. ti \+ √tik \+ kha \+ ti (§414) \= **titikkhati** (§11)
 
 Secuencia de **jigucchati**:
 
-1. gupa (§457)  
-2. gup (§521)  
-3. gup \+ cha (§433)  
-4. gu \+ gup \+ cha (§458)  
-5. gi \+ gup \+ cha  
-6. ji \+ gup \+ cha  
-7. ji \+ guc \+ cha (§472)  
-8. ji \+ guc \+ cha \+ ti (§414) \= **jigucchati** (§11)
+1. √gupa (§457)  
+2. √gup (§521)  
+3. √gup \+ cha (§433)  
+4. gu \+ √gup \+ cha (§458)  
+5. gi \+ √gup \+ cha  
+6. ji \+ √gup \+ cha  
+7. ji \+ √guc \+ cha (§472)  
+8. ji \+ √guc \+ cha \+ ti (§414) \= **jigucchati** (§11)
 
 Secuencia de **tikicchati**:
 
-1. kita (§457)  
-2. kit (§521)  
-3. kit \+ cha (§433)  
-4. ki \+ kit \+ cha (§458)  
-5. ta \+ kit \+ cha  
-6. ti \+ kit \+ cha  
-7. ti \+ kic \+ cha (§472)  
-8. ti \+ kic \+ cha \+ ti (§414) \= **tikicchati** (§11)
+1. √kita (§457)  
+2. √kit (§521)  
+3. √kit \+ cha (§433)  
+4. ki \+ √kit \+ cha (§458)  
+5. ta \+ √kit \+ cha  
+6. ti \+ √kit \+ cha  
+7. ti \+ √kic \+ cha (§472)  
+8. ti \+ √kic \+ cha \+ ti (§414) \= **tikicchati** (§11)
 
 Secuencia de **vīmaṃsati**:
 
-1. māna (§457)  
-2. mān (§521)  
-3. mān \+ sa (§433)  
-4. mā \+ mān \+ sa (§458)  
-5. mī \+ mān \+ sa  
-6. vī \+ mān \+ sa  
-7. vī \+ maṃ \+ sa  
-8. vī \+ maṃ \+ sa \+ ti (§414) \= **vīmaṃsati** (§11)
+1. √māna (§457)  
+2. √mān (§521)  
+3. √mān \+ sa (§433)  
+4. mā \+ √mān \+ sa (§458)  
+5. mī \+ √mān \+ sa  
+6. vī \+ √mān \+ sa  
+7. vī \+ √maṃ \+ sa  
+8. vī \+ √maṃ \+ sa \+ ti (§414) \= **vīmaṃsati** (§11)
 
 ¿Con qué fin se dice “vā” (opcionalmente)? Para admitir excepciones a la regla, como en los ejemplos siguientes: **tejati** (\[él\] afila), **gopati** (\[él\] protege), **māneti** (\[él\] honra).
 
@@ -992,20 +992,20 @@ Ejemplos:
 
 Secuencia de **bhavati**:
 
-1. **bhū** (§457)  
-2. bhū \+ **ti** (§414)  
-3. bhū \+ **a** \+ ti (§445)  
-4. bh**o** \+ a \+ ti (§485)  
-5. bh**ava** \+ a \+ ti (§513)  
-6. bhav \+ a \+ ti (§83)  
+1. √**bhū** (§457)  
+2. √bhū \+ **ti** (§414)  
+3. √bhū \+ **a** \+ ti (§445)  
+4. √bh**o** \+ a \+ ti (§485)  
+5. √bh**ava** \+ a \+ ti (§513)  
+6. √bhav \+ a \+ ti (§83)  
 7. **bhavati** (§11)
 
 Secuencia de **pacati**:
 
-1. **paca** (§457)  
-2. paca \+ **ti** (§414)  
-3. pac (§521)  
-4. pac \+ **a** \+ ti (§445)  
+1. √**paca** (§457)  
+2. √paca \+ **ti** (§414)  
+3. √pac (§521)  
+4. √pac \+ **a** \+ ti (§445)  
 5. **pacati** (§11)
 
 ---
@@ -1038,12 +1038,12 @@ Al tomar “ca”, hay también los sufijos ‘i’, ‘ī’, ‘e’ y ‘o’
 
 Secuencia de **rundhati** (\[él\] obstruye):
 
-1. **rudha** (§457)  
-2. rudh (§521)  
-3. rudh \+ **ti** (§414)  
-4. rudh \+ **a** \+ ti (§445)  
-5. ru**ṃ**dh \+ a \+ ti (§446)  
-6. ru**n**dh \+ a \+ ti (§31)  
+1. √**rudha** (§457)  
+2. √rudh (§521)  
+3. √rudh \+ **ti** (§414)  
+4. √rudh \+ **a** \+ ti (§445)  
+5. √ru**ṃ**dh \+ a \+ ti (§446)  
+6. √ru**n**dh \+ a \+ ti (§31)  
 7. **rundhati** (§11)
 
 ---
@@ -1068,13 +1068,13 @@ Ejemplos:
 
 Secuencia de **dibbati**:
 
-1. **divu** (§457)  
-2. div (§521)  
-3. div \+ **ti** (§414)  
-4. div \+ **ya** \+ ti (§447)  
-5. div \+ **~~y~~**a \+ ti (§444)  
-6. div**v** \+ a \+ ti (§28)  
-7. di**bb** \+ a \+ ti (§20)  
+1. √**divu** (§457)  
+2. √div (§521)  
+3. √div \+ **ti** (§414)  
+4. √div \+ **ya** \+ ti (§447)  
+5. √div \+ **~~y~~**a \+ ti (§444)  
+6. √div**v** \+ a \+ ti (§28)  
+7. √di**bb** \+ a \+ ti (§20)  
 8. **dibbati** (§11)
 
 ---
@@ -1102,17 +1102,17 @@ Ejemplos:
 
 Secuencia de **suṇoti** (\[él\] oye):
 
-1. **su** (§457)  
-2. su \+ **ti** (§414)  
-3. su \+ **ṇu** \+ ti (§448)  
-4. su \+ ṇ**o** \+ ti (§485)  
+1. √**su** (§457)  
+2. √su \+ **ti** (§414)  
+3. √su \+ **ṇu** \+ ti (§448)  
+4. √su \+ ṇ**o** \+ ti (§485)  
 5. **suṇoti** (§11)
 
 Secuencia de **suṇāti** (\[él\] oye):
 
-1. **su** (§457)  
-2. su \+ **ti** (§414)  
-3. su \+ **ṇā** \+ ti (§448)  
+1. √**su** (§457)  
+2. √su \+ **ti** (§414)  
+3. √su \+ **ṇā** \+ ti (§448)  
 4. **suṇāti** (§448)
 
 ---
@@ -1137,11 +1137,11 @@ Ejemplos:
 
 Secuencia de **kiṇāti**:
 
-1. **kī** (§457)  
-2. kī \+ **ti** (§414)  
-3. kī \+ **nā** \+ ti (§449)  
-4. k**i** \+ nā \+ ti (§517)  
-5. ki \+ **ṇ**ā \+ ti (§449)   
+1. √**kī** (§457)  
+2. √kī \+ **ti** (§414)  
+3. √kī \+ **nā** \+ ti (§449)  
+4. √k**i** \+ nā \+ ti (§517)  
+5. √ki \+ **ṇ**ā \+ ti (§449)   
 6. **kiṇāti** (§11)
 
 ---
@@ -1166,10 +1166,10 @@ Ejemplos:
 
 Secuencia de **gaṇhāti**:
 
-1. **gaha** (§457)  
-2. gaha \+ **ti** (§414)  
-3. gaha \+ **ṇhā** \+ ti (§450)  
-4. ga \+ ṇhā \+ ti (§490)  
+1. √**gaha** (§457)  
+2. √gaha \+ **ti** (§414)  
+3. √gaha \+ **ṇhā** \+ ti (§450)  
+4. √ga \+ ṇhā \+ ti (§490)  
 5. **gaṇhāti** (§11)
 
 ---
@@ -1196,10 +1196,10 @@ Ejemplos:
 
 Secuencia de **tanoti**:
 
-1. **tanu** (§457)  
-2. tan (§521)  
-3. tan \+ **ti** (§414)  
-4. tan \+ **o** \+ ti (§451)  
+1. √**tanu** (§457)  
+2. √tan (§521)  
+3. √tan \+ **ti** (§414)  
+4. √tan \+ **o** \+ ti (§451)  
 5. **tanoti** (§11)
 
 ---
@@ -1226,22 +1226,22 @@ Ejemplos:
 
 Secuencia de **coreti**:
 
-1. **cura** (§457)  
-2. cur (§521)  
-3. cur \+ **ti** (§414)  
-4. cur \+ **ṇe** \+ ti (§452)  
-5. cur \+ **~~ṇ~~**e \+ ti (§523)  
-6. c**o**r \+ e \+ ti (§483)  
+1. √**cura** (§457)  
+2. √cur (§521)  
+3. √cur \+ **ti** (§414)  
+4. √cur \+ **ṇe** \+ ti (§452)  
+5. √cur \+ **~~ṇ~~**e \+ ti (§523)  
+6. √c**o**r \+ e \+ ti (§483)  
 7. **coreti** (§11)
 
 Secuencia de **corayati**:
 
-1. **cura** (§457)  
-2. cur (§521)  
-3. cur \+ **ti** (§414)  
-4. cur \+ **ṇaya** \+ ti (§452)  
-5. cur \+ **~~ṇ~~**aya \+ ti (§523)  
-6. c**o**r \+ aya \+ ti (§483)  
+1. √**cura** (§457)  
+2. √cur (§521)  
+3. √cur \+ **ti** (§414)  
+4. √cur \+ **ṇaya** \+ ti (§452)  
+5. √cur \+ **~~ṇ~~**aya \+ ti (§523)  
+6. √c**o**r \+ aya \+ ti (§483)  
 7. **corayati** (§11)
 
 ---
@@ -2091,11 +2091,11 @@ Ejemplos:
 
 Secuencia de **vuyhati**, que viene de la raíz ‘vaha’ (llevar):
 
-1. **vaha** (§457)  
-2. vah (§521)  
-3. vah \+ **ti** (§414)  
-4. vah \+ **ya** \+ ti  
-5. v**u**h \+ ya \+ ti (§487)  
+1. √**vaha** (§457)  
+2. √vah (§521)  
+3. √vah \+ **ti** (§414)  
+4. √vah \+ **ya** \+ ti  
+5. √v**u**h \+ ya \+ ti (§487)  
 6. vu**y** \+ **h**a \+ ti (§488)  
 7. **vuyhati** (§11)
 
