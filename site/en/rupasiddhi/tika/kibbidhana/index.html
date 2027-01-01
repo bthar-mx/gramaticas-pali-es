@@ -12,17 +12,15 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../../../assets/base.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../../assets/base.css?v=38c3fd0c" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../../../assets/pali.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../../assets/pali.css?v=38c3fd0c" rel="stylesheet"/>
 <style>
 /* Lo propio de Rūpasiddhi; los colores y las letras son los de base.css. */
 .rs-aviso{font:600 13px/1.45 var(--sans);color:var(--rakta);border:1px solid;border-radius:6px;padding:.5rem .8rem;margin:0 0 1rem}
 .rs-parte,.rs-sub,.rs-pasaje,.rs-ancla{scroll-margin-top:calc(var(--cabecera-h,0px) + 3.5rem)}
 .kanda-heading{text-transform:none;letter-spacing:0}.kanda-heading i{font-family:var(--serif);font-style:normal}
 .rs-sub{font:600 13px/1.4 var(--sans);color:var(--text2);margin:1.4rem 0 .5rem}
-.rs-pasaje{margin:0 0 .8rem;padding:.8rem 1.25rem;border-left:3px solid var(--border2)}
-.rs-pasaje .pali-block,.sutta-body .pali-block{margin-bottom:.5rem}
 .rs-trad p,.rs-trad li{font:400 15px/1.7 var(--serif);margin:0 0 .5rem}
 .rs-trad ul{margin:0 0 .5rem;padding-left:1.3rem}
 .rs-trad .gloss-p{font-weight:600}
@@ -49,13 +47,13 @@ details.rs-como ul{margin:.5rem 0 0;padding-left:1.2rem}
 .rs-cola{font:13px var(--sans);color:var(--text2);margin-left:.4rem}
 .fn-tip-box,.fn-item{overflow-wrap:anywhere}
 .sad-notas,.fn-block{font-size:14px}
-@media(max-width:760px){.rs-pasaje{padding:.7rem .8rem}}
 @media print{.rs-aviso,.rs-ir{display:none}}
 </style>
 <!-- cabecera:inicio -->
-<link href="../../../../assets/cabecera.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../../assets/cabecera.css?v=38c3fd0c" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
+<script>try{var v=localStorage.getItem('pali_ver');if(v==='pali'||v==='trad')document.documentElement.dataset.ver=v}catch(e){}</script>
 <!-- seo:inicio -->
 <link rel="canonical" href="https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/kibbidhana/"/>
 <link rel="alternate" hreflang="es" href="https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/kibbidhana/"/>
@@ -64,7 +62,7 @@ details.rs-como ul{margin:.5rem 0 0;padding-left:1.2rem}
 <meta name="description" content="Padarūpasiddhiṭīkā · 7. Kibbidhānakaṇḍa. Bilingual Pāḷi–English edition · 62 suttas · 2 sections ES"/>
 <!-- seo:fin -->
 </head>
-<body>
+<body class="dos-textos">
 <!-- cabecera:inicio -->
 <header class="cab" id="cab" data-raiz="../../../../" data-idioma="en" data-modo-idioma="enlace" data-ctl-idioma="#lang-btn" data-tema="clase" data-ctl-tema="#dark-btn" data-textos="{&quot;es&quot;:{&quot;marca&quot;:&quot;Gramáticas Pāḷi&quot;,&quot;inicio&quot;:&quot;Inicio · Gramáticas Pāḷi&quot;,&quot;nav&quot;:&quot;Principal&quot;,&quot;kaccayana&quot;:&quot;Kaccāyana&quot;,&quot;saddaniti&quot;:&quot;Saddanīti&quot;,&quot;recursos&quot;:&quot;Recursos&quot;,&quot;glosario&quot;:&quot;Glosario&quot;,&quot;clases&quot;:&quot;Clases&quot;,&quot;rupasiddhi&quot;:&quot;Rūpasiddhi&quot;,&quot;ir&quot;:&quot;Ir a un sutta por su número o buscar en el sitio&quot;,&quot;ir_ph&quot;:&quot;Buscar…&quot;,&quot;idioma&quot;:&quot;Idioma&quot;,&quot;es&quot;:&quot;Español&quot;,&quot;en&quot;:&quot;English&quot;,&quot;solo_es&quot;:&quot;Solo en español&quot;,&quot;tema&quot;:&quot;Modo oscuro&quot;,&quot;menu&quot;:&quot;Menú&quot;,&quot;no_publicado&quot;:&quot;§{n} aún no está publicado&quot;,&quot;sin_indice&quot;:&quot;No se pudo cargar el índice de los suttas&quot;},&quot;en&quot;:{&quot;marca&quot;:&quot;Pāḷi Grammars&quot;,&quot;inicio&quot;:&quot;Home · Pāḷi Grammars&quot;,&quot;nav&quot;:&quot;Main&quot;,&quot;kaccayana&quot;:&quot;Kaccāyana&quot;,&quot;saddaniti&quot;:&quot;Saddanīti&quot;,&quot;recursos&quot;:&quot;Resources&quot;,&quot;glosario&quot;:&quot;Glossary&quot;,&quot;clases&quot;:&quot;Classes&quot;,&quot;rupasiddhi&quot;:&quot;Rūpasiddhi&quot;,&quot;ir&quot;:&quot;Go to a sutta by its number or search the site&quot;,&quot;ir_ph&quot;:&quot;Search…&quot;,&quot;idioma&quot;:&quot;Language&quot;,&quot;es&quot;:&quot;Español&quot;,&quot;en&quot;:&quot;English&quot;,&quot;solo_es&quot;:&quot;Spanish only&quot;,&quot;tema&quot;:&quot;Dark mode&quot;,&quot;menu&quot;:&quot;Menu&quot;,&quot;no_publicado&quot;:&quot;§{n} is not published yet&quot;,&quot;sin_indice&quot;:&quot;The sutta index could not be loaded&quot;}}">
 <div class="cab-in">
@@ -119,12 +117,13 @@ return /^en\b/i.test(n)?'en':'es';}</script>
 <p class="rs-ir rs-ir-cap"><a href="../../kibbidhana/" aria-label="The text of this chapter: Padarūpasiddhi, with the same numbers" data-tip="The text of this chapter: Padarūpasiddhi, with the same numbers">Rūpasiddhi</a></p>
 <details class="rs-como"><summary>How to read it</summary><div><ul><li>The translation is ours. The class of Venerable U Sīlānanda does not read the Ṭīkā line by line.</li><li>Words in bold are the words of Rūpasiddhi that the Ṭīkā explains.</li><li><strong>UB</strong> is U Budh’s Burmese nissaya of the Ṭīkā (Rangoon, 1913), with its page. <strong>S1964</strong> is the Sinhalese edition of 1964.</li><li><strong>[p. 213]</strong> marks the page of the printed edition. Square brackets in the English: words supplied.</li><li>The four opening verses that the Ṭīkā explains here are not in Rūpasiddhi: they open the chapter in the vutti of Kaccāyana.</li><li>The Ṭīkā has nothing on Rū. <a class="sutta-xref" href="../../../../en/rupasiddhi/kibbidhana/#s552">§552</a>.</li></ul></div></details>
 <div class="cap-barra" id="kanda-nav"><span class="cap-donde">7. Kibbidhānakaṇḍa</span><button type="button" class="cap-filtro" aria-label="Clear the search filter" hidden></button>
-<details class="cap-menu"><summary>Tools</summary><div class="cap-panel">
+<button type="button" class="cap-filtro cap-solo" aria-label="Show Pāḷi and translation" title="Show Pāḷi and translation" hidden></button><details class="cap-menu"><summary>Tools</summary><div class="cap-panel">
 <div class="search-wrap">
 <input class="search-input" id="search-box" oninput="doSearch(this.value)" placeholder="Search sutta (Pāḷi or English)…" type="search"/>
 <svg class="search-icon" fill="none" height="14" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20" width="14"><circle cx="8" cy="8" r="5"></circle><path d="M13 13l4 4"></path></svg>
 <div id="search-count"></div>
 </div>
+<div class="cap-ver" role="group" aria-label="What to read"><p>What to read</p><button type="button" class="ctrl-btn" data-v="ambos">Pāḷi and translation</button><button type="button" class="ctrl-btn" data-v="pali">Only Pāḷi</button><button type="button" class="ctrl-btn" data-v="trad">Only translation</button></div>
 <div class="cap-fila dos"><button class="ctrl-btn" onclick="expandAll()">Expand all</button><button class="ctrl-btn" onclick="collapseAll()">Collapse all</button></div>
 <div class="cap-fila"><span class="cap-rot">Text size</span><button class="ctrl-btn" onclick="changeFont(-1)" title="Smaller text">A−</button><span id="font-lbl">100%</span><button class="ctrl-btn" onclick="changeFont(1)" title="Larger text">A+</button></div>
 <div class="cap-fila"><span class="done-count" id="done-count" title="Suttas studied">0 / 62 studied</span></div><div class="cap-fila"><span class="cap-rot">Opened in this visit</span><span id="pbadge"></span></div>
@@ -1628,12 +1627,12 @@ Translation by IEBH. Licence <a href="https://creativecommons.org/licenses/by-nc
    inglesas `window.PALI_CAPITULO` no llegaba a existir y pali.js caía en
    sus cadenas españolas de reserva —el contador decía «estudiados»—
    (sesión 63). Con json.dumps no vuelve a pasar con ningún carácter. */
-window.PALI_CAPITULO = {"id": "rupasiddhi-tika-kibbidhana", "doneKey": "rupasiddhi_tika_kibbidhana_en_done", "obra": "Padarūpasiddhiṭīkā", "obraSubtitulo": "Buddhappiya's Ṭīkā on his Padarūpasiddhi", "capituloPali": "7. Kibbidhānakaṇḍa", "capituloEs": "Primary derivatives", "idioma": "en", "textos": {"estudiados": "studied", "abiertos": "open", "ocultar_notas": "Hide notes", "ver_notas": "Show notes", "ocultar": "Hide", "mostrar_mas": "Show more (formation, etc.)", "encontrados": "sutta(s) found", "copiado": "✓ Copied", "copiar": "Copy §"}};
+window.PALI_CAPITULO = {"id": "rupasiddhi-tika-kibbidhana", "doneKey": "rupasiddhi_tika_kibbidhana_en_done", "obra": "Padarūpasiddhiṭīkā", "obraSubtitulo": "Buddhappiya's Ṭīkā on his Padarūpasiddhi", "capituloPali": "7. Kibbidhānakaṇḍa", "capituloEs": "Primary derivatives", "idioma": "en", "textos": {"estudiados": "studied", "abiertos": "open", "ocultar_notas": "Hide notes", "ver_notas": "Show notes", "ocultar": "Hide", "mostrar_mas": "Show more (formation, etc.)", "encontrados": "sutta(s) found", "pasajes": "passage(s) found", "copiado": "✓ Copied", "copiar": "Copy §"}};
 </script>
-<script src="../../../../assets/pali.js?v=0f5456c6"></script>
+<script src="../../../../assets/pali.js?v=38c3fd0c"></script>
 <!-- cabecera:inicio -->
-<script defer src="../../../../assets/cabecera.js?v=0f5456c6"></script>
-<script defer src="../../../../assets/menus.js?v=0f5456c6"></script>
+<script defer src="../../../../assets/cabecera.js?v=38c3fd0c"></script>
+<script defer src="../../../../assets/menus.js?v=38c3fd0c"></script>
 <!-- cabecera:fin -->
 </body>
 </html>

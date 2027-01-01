@@ -13,9 +13,9 @@ pali.js («El menú del capítulo»).
 import re
 
 TX = {"es": dict(menu="Herramientas", letra="Tamaño de la letra", partes="Ir a una parte",
-                 vistos="Abiertos en esta visita", quitar="Quitar el filtro de la búsqueda"),
+                 capitulo="Buscar en el capítulo (pāḷi o español)…", vistos="Abiertos en esta visita", quitar="Quitar el filtro de la búsqueda"),
       "en": dict(menu="Tools", letra="Text size", partes="Go to a part",
-                 vistos="Opened in this visit", quitar="Clear the search filter")}
+                 capitulo="Search the chapter (Pāḷi or English)…", vistos="Opened in this visit", quitar="Clear the search filter")}
 
 
 def _uno(patron, html):
@@ -34,6 +34,9 @@ def componer(html, idioma):
     nav = _uno(r'<div class="chapter-nav">(.*?)<div class="chapter-nav-title"><strong>(.*?)</strong><br/>'
                r'<span[^>]*>(.*?)</span></div>', html)
     _uno(r'<div id="pbadge"></div>\n?', html)
+    if 'class="sutta-card' not in html:   # sin suttas numerados se buscan los pasajes
+        entero, bus = bus, re.sub(r'placeholder="[^"]*"', 'placeholder="{0}"'.format(L["capitulo"]), bus)
+        html = html.replace(entero, bus, 1)
     bot = re.findall(r'<button class="(?:ctrl|epub)-btn".*?</button>', ctl, re.S)
     if len(bot) not in (5, 6):          # imprimir, expandir, colapsar, A−, A+ y, en Kaccāyana, EPUB
         raise ValueError("menu_capitulo: {0} mandos en lugar de 5 o 6".format(len(bot)))

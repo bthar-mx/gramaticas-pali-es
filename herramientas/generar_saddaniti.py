@@ -49,6 +49,7 @@ import unicodedata
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
+import lectura
 import cabecera  # noqa: E402
 import generar_capitulo as GC  # noqa: E402
 import generar_hub as HUB  # noqa: E402
@@ -307,9 +308,7 @@ CSS = """<meta content="noindex, nofollow" name="robots"/>
 .sad-sub{font:600 13px/1.4 var(--sans);color:var(--text2);margin:1.4rem 0 .5rem;scroll-margin-top:calc(var(--cabecera-h,0px) + 3.5rem)}
 .sad-sub i,.kanda-heading i{font-family:var(--serif);font-style:normal}
 .kanda-heading{text-transform:none;letter-spacing:0}
-.sad-pasaje{margin:0 0 .8rem;padding:.8rem 1.25rem;border-left:3px solid var(--border2)}
 .sad-pasaje .sad-concord{margin:0 0 .5rem}
-.sad-pasaje .pali-block{background:none;border:0;padding:0;margin-bottom:.5rem}
 .sad-rotulo{font:700 16px/1.5 var(--serif);text-align:center;margin:0 0 .6rem}
 .sad-trad p{font:400 15px/1.7 var(--serif);margin:0 0 .5rem}
 .sad-verso{display:grid;grid-template-columns:1.8rem minmax(0,1fr);margin:0 0 .6rem}
@@ -343,7 +342,7 @@ CSS = """<meta content="noindex, nofollow" name="robots"/>
 .sad-notas .fn-block{font-size:14px}
 .fn-tip-box,.fn-item{overflow-wrap:anywhere}
 abbr.hub-cita{text-decoration:none}
-@media(max-width:760px){.sad-pasaje{padding:.7rem .8rem}.hub-titulo-fila{flex-wrap:wrap}}
+@media(max-width:760px){.hub-titulo-fila{flex-wrap:wrap}}
 @media print{.sad-aviso{display:none}}
 </style>
 """
@@ -456,6 +455,9 @@ def leer(ruta):
     estado = dict(re.findall(r"<!-- §(\d+[A-Z]?), [^>]*?(APROBADO|PROPUESTO)", txt))
     dudas = len(re.findall(r"DUDA \w+:", txt))
     txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
+    if re.search(r"\[\^[^\]\s]*[^\d\]\s][^\]\s]*\]", txt):   # hay notas con nombre: se renumeran todas
+        orden = list(dict.fromkeys(re.findall(r"\[\^([^\]\s]+)\](?!:)", txt)))
+        txt = re.sub(r"\[\^([^\]\s]+)\]", lambda m: "[^{0}]".format(orden.index(m[1]) + 1), txt)
     notas, lineas = {}, []
     for l in txt.split("\n"):
         m = RE_NOTA.match(l)
@@ -672,9 +674,24 @@ class Render:
     def pali(self, ps):
         if not ps:
             return ""
-        return '<div class="pali-block" lang="pi">{0}</div>'.format("".join(
-            self.verso(p) if p["t"] == "v" else self.tabla(p) if p["t"] == "tabla" else
-            '<p class="pali-para">{0}</p>'.format(self.inline(p["x"])) for p in ps))
+        out, caja = [], []
+
+        def cerrar():
+            if caja:
+                out.append('<div class="pali-block" lang="pi">{0}</div>'.format("".join(caja)))
+                caja.clear()
+        for p in ps:
+            if p["t"] == "v":
+                caja.append(self.verso(dict(p, tr="")))
+                if p["tr"]:             # su traducción, fuera del recuadro
+                    cerrar()
+                    out.append('<div class="sad-trad"><div class="sad-verso sad-verso-tr"><span class="num"></span>'
+                               '<div>{0}</div></div></div>'.format(self.inline(p["tr"])))
+            else:
+                caja.append(self.tabla(p) if p["t"] == "tabla" else
+                            '<p class="pali-para">{0}</p>'.format(self.inline(p["x"])))
+        cerrar()
+        return "".join(out)
 
     def tabla(self, p):
         """Tabla en markdown («| a | b |»): la primera fila es la cabecera."""
@@ -1142,7 +1159,7 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
     html = cabecera.insertar(html, "saddaniti", idioma=lengua, otra_url=otra_url, raiz=raiz)
-    return html
+    return lectura.poner(html, lengua)
 
 
 # ---------------------------------------------------------------- el menú

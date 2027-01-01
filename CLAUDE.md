@@ -201,6 +201,16 @@ vista el anterior y el siguiente; lo demás va en el menú «Herramientas»
 («Tools»), que compone `herramientas/menu_capitulo.py`, llamado por
 `cabecera.insertar`.
 
+**El pāḷi en recuadro** (IEBH, 2027-01-01). En Padamālā, Suttamālā, Rūpasiddhi
+y su Ṭīkā, el pāḷi va en un recuadro con filete y la traducción en la página
+lisa; Kaccāyana sólo comparte el fondo del recuadro. El menú «Herramientas» de
+esos capítulos deja elegir pāḷi y traducción, sólo pāḷi o sólo traducción
+(`localStorage pali_ver`). El marcado lo pone `herramientas/lectura.py`, que
+llama `barra_comun()` de los dos generadores y que se detiene si una página
+enseña una llamada de nota en crudo; el aspecto está en `pali.css` y el
+comportamiento en `pali.js`. En los maestros de Saddanīti una nota puede llevar
+nombre (`[^saliṅga]`): el generador renumera entonces todas las del capítulo.
+
 **La página de cada sutta** (etapa 2, 2026-10-08): `/s/N/` y `/en/s/N/`, 810
 páginas indexadas que escribe `herramientas/generar_hub.py` con el mismo
 análisis del markdown que los capítulos. «Ir a §» lleva ahí. **No llevan

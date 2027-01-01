@@ -61,7 +61,7 @@ var T = CAP.textos || {
   estudiados: 'estudiados', abiertos: 'abiertos',
   ocultar_notas: 'Ocultar notas', ver_notas: 'Ver notas',
   ocultar: 'Ocultar', mostrar_mas: 'Mostrar más (formación, etc.)',
-  encontrados: 'sutta(s) encontrado(s)', copiado: '✓ Copiado', copiar: 'Copiar §'
+  encontrados: 'sutta(s) encontrado(s)', pasajes: 'pasaje(s) encontrado(s)', copiado: '✓ Copiado', copiar: 'Copiar §'
 };
 var DONE_KEY = CAP.doneKey || 'pali_done';
 
@@ -514,12 +514,25 @@ function toggleSeq(seqId, btn) {
 }
 
 // ─── Search ──────────────────────────────────────────────────────
+/* Lo que se busca: los suttas o, en los capítulos que no los tienen (Padamālā),
+   los pasajes. Con sólo el pāḷi o sólo la traducción a la vista, en lo que se ve. */
+function buscables() {
+  var s = document.querySelectorAll('.sutta-card');
+  return s.length ? s : document.querySelectorAll('.sad-pasaje');
+}
+function textoALaVista(el) {
+  var v = document.documentElement.dataset.ver;
+  if (!v) return textoBuscable(el);
+  var dice = function (q) { return [].map.call(el.querySelectorAll(q), function (x) { return x.textContent; }); };
+  if (v === 'pali') return plegar(dice('.sutta-header, .pali-block, .sad-trad .sad-tabla-par, .rs-trad .rs-tabla').join(' '));
+  return plegar(dice('.pali-block, .sutta-enlaces').reduce(function (t, x) { return t.replace(x, ' '); }, el.textContent));
+}
 function doSearch(q) {
-  var cards = document.querySelectorAll('.sutta-card');
+  var cards = buscables(), pasajes = cards.length && cards[0].classList.contains('sad-pasaje');
   var count = 0;
   q = q.trim().toLowerCase();
   cards.forEach(function(card) {
-    if (!q || casan(textoBuscable(card), q)) {
+    if (!q || casan(textoALaVista(card), q)) {
       card.classList.remove('search-hidden');
       count++;
     } else {
@@ -527,7 +540,7 @@ function doSearch(q) {
     }
   });
   var el = document.getElementById('search-count');
-  if (el) el.textContent = q ? (count + ' ' + T.encontrados) : '';
+  if (el) el.textContent = q ? (count + ' ' + (pasajes ? T.pasajes : T.encontrados)) : '';
 }
 
 // ─── Font size ───────────────────────────────────────────────────
@@ -710,14 +723,27 @@ document.addEventListener('click', function(e) {
         e.preventDefault(); e.stopPropagation(); menu.open = true; caja.focus();
       } else if (e.key === 'Escape' && menu.open) {
         e.stopPropagation(); cerrar(); menu.querySelector('summary').focus();
-      } else if (e.key === 'Enter' && en === caja) { cerrar(); }
+      } else if (e.key === 'Enter' && en === caja) {
+        cerrar();                          // y al primero de los encontrados
+        var uno = caja.value.trim() && [].find.call(buscables(), function (x) { return !x.classList.contains('search-hidden'); });
+        if (uno) { uno.scrollIntoView({ behavior: 'instant' }); caja.blur(); }
+      }
     }, true);
     // El filtro puesto se ve en la barra aunque el menú esté cerrado.
     new MutationObserver(function () {
       filtro.hidden = !cuenta.textContent;
-      filtro.textContent = (parseInt(cuenta.textContent, 10) || 0) + ' § ✕';
+      filtro.textContent = (parseInt(cuenta.textContent, 10) || 0) + (document.querySelector('.sutta-card') ? ' § ✕' : ' ✕');
     }).observe(cuenta, { childList: true, characterData: true, subtree: true });
     filtro.addEventListener('click', function () { caja.value = ''; doSearch(''); });
+    // un enlace del índice a algo que la búsqueda tiene oculto quita la búsqueda
+    function mostrar(id) { var x = id && document.getElementById(id); if (x && x.classList.contains('search-hidden')) { caja.value = ''; doSearch(''); } }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) mostrar(a.getAttribute('href').slice(1));
+    }, true);
+    addEventListener('hashchange', function () {
+      var id = location.hash.slice(1), x = document.getElementById(id);
+      if (x && x.classList.contains('search-hidden')) { mostrar(id); x.scrollIntoView(); }
+    });
     menu.querySelectorAll('.cap-parte').forEach(function (b) { b.addEventListener('click', cerrar); });
     // La barra dice en qué parte se está: la última cuyo encabezado ya pasó.
     var barra = document.querySelector('.cap-barra'), titulo = donde.textContent, pedido = false;
@@ -743,3 +769,33 @@ document.addEventListener('click', function(e) {
   addEventListener('beforeprint', function () { oscuro = document.body.classList.contains('dark'); document.body.classList.remove('dark'); });
   addEventListener('afterprint', function () { if (oscuro) document.body.classList.add('dark'); });
 })();
+
+/* ══ Qué se lee: pāḷi y traducción, sólo pāḷi o sólo traducción (2027-01-01; marcado: herramientas/lectura.py) ══ */
+document.addEventListener('DOMContentLoaded', function () {
+  var R = document.documentElement, bs = [].slice.call(document.querySelectorAll('.cap-ver button')), solo = document.querySelector('.cap-solo');
+  if (!solo) return;
+  function pintar() {
+    var v = R.dataset.ver || 'ambos';
+    bs.forEach(function (b) {
+      var si = b.dataset.v === v;
+      b.setAttribute('aria-pressed', si ? 'true' : 'false');
+      if (si) solo.innerHTML = b.textContent.replace(/^(Sólo|Only) /, '<span>$1 </span>') + ' ×';
+    });
+    solo.hidden = v === 'ambos';
+  }
+  function poner(v) {
+    /* lo que se está leyendo sigue en su sitio */
+    var ps = document.querySelectorAll('.sutta-card, .sad-pasaje, .rs-pasaje'), p = null, antes = 0;
+    for (var i = 0; i < ps.length && ps[i].getBoundingClientRect().top <= innerHeight * 0.3; i++) if (ps[i].offsetHeight) p = ps[i];
+    if (p) antes = Math.max(p.getBoundingClientRect().top, 124);
+    if (v === 'ambos') delete R.dataset.ver; else R.dataset.ver = v;
+    try { localStorage.setItem('pali_ver', v); } catch (e) {}
+    pintar();
+    var caja = document.getElementById('search-box');
+    if (caja && caja.value.trim()) { doSearch(caja.value); return; }
+    if (p && window.scrollY > 0) window.scrollBy({ top: p.getBoundingClientRect().top - antes, behavior: 'instant' });
+  }
+  bs.forEach(function (b) { b.addEventListener('click', function () { poner(b.dataset.v); }); });
+  solo.addEventListener('click', function () { poner('ambos'); });
+  pintar();
+});

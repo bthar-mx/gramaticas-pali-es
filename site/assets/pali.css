@@ -414,7 +414,7 @@ body.dark .sutta-card { background: var(--bg2); }
 
 /* ── Pāḷi block ──────────────────────────────────────────────────── */
 .pali-block {
-  background: var(--bg2); border-left: 3px solid var(--border2);
+  background: color-mix(in srgb, var(--text) 7%, transparent); border-left: 3px solid var(--border2);
   border-radius: 0 var(--r) var(--r) 0; padding: .75rem 1rem;
   margin-bottom: 1rem; font: 16px/1.9 var(--serif); color: var(--text);
 }
@@ -1526,3 +1526,42 @@ body, #main { overflow-x: clip; }
 .kc-caps .e { font: 600 13px var(--sans); color: var(--text2); white-space: nowrap; }
 .kc-caps .t { grid-column: 2 / -1; font: 13.5px/1.45 var(--sans); color: var(--text2); }
 .kc-caps .pend .p { color: var(--text2); }
+
+/* ══ El pāḷi y su traducción (muestra A, aprobada por el IEBH el 2027-01-01; marcado: herramientas/lectura.py) ══
+   En Padamālā, Suttamālā, Rūpasiddhi y su Ṭīkā. Kaccāyana sólo comparte el fondo del recuadro. */
+.dos-textos .pali-block { border-left: 4px solid var(--accent-mid); padding: .75rem 1.1rem; margin: 0 0 1.1rem; }
+.dos-textos :is(.sad-trad, .rs-trad, .gloss, .vutti) { background: none; border: 0; border-radius: 0; padding: 0 1.1rem 0 calc(1.1rem + 4px); }
+.dos-textos .gloss { font: 600 16px/1.6 var(--serif); margin: 0 0 .5rem; }
+.dos-textos .vutti { font: 400 15px/1.7 var(--serif); margin: 0 0 .5rem; }
+.dos-textos .gloss .fn-tip { font-weight: 400; }
+/* el pāḷi que sigue a una traducción empieza otra unidad */
+.dos-textos :is(.sad-trad, .rs-trad, .gloss, .vutti) + .pali-block { margin-top: 1.9rem; }
+.dos-textos :is(.sad-pasaje, .rs-pasaje) { border-left: 0; padding: 0; margin: 0 0 2.4rem; }
+.dos-textos .sad-pasaje { scroll-margin-top: 124px; }
+.dos-textos .sad-pasaje + .sad-pasaje, .dos-textos .rs-pasaje + .rs-pasaje:has(.pali-block) { border-top: 1px solid var(--border2); padding-top: 1.5rem; }
+.dos-textos .sad-pasaje > hr.divider { display: none; }
+.dos-textos .sad-pasaje > :is(.sad-concord, .collapsible-btn, .collapsible-content) { margin-left: calc(1.1rem + 4px); }
+
+/* Qué se lee. Con sólo el pāḷi quedan las tablas, porque sus formas son pāḷi, y lo que no tiene pāḷi al lado. */
+html[data-ver="trad"] .dos-textos :is(.sutta-body, .sad-pasaje, .rs-pasaje) .pali-block { display: none; }
+html[data-ver="pali"] .dos-textos .sutta-body :is(.gloss, .vutti) { display: none; }
+html[data-ver="pali"] .dos-textos :is(.sutta-body, .sad-pasaje, .rs-pasaje):has(.pali-block) :is(.sad-trad, .rs-trad) > :not(.sad-tabla-par, .rs-tabla) { display: none; }
+.cap-ver { border-top: 1px solid var(--border); padding: 10px 0; margin: 0; }
+.cap-ver p { margin: 0 0 6px; font: 14.5px/1.3 var(--sans); color: var(--text); }
+.cap-ver .ctrl-btn { width: 100%; justify-content: flex-start; margin-bottom: 6px; }
+.cap-ver .ctrl-btn::before { content: "○"; margin-right: 9px; }
+.cap-ver .ctrl-btn[aria-pressed="true"]::before { content: "●"; }
+.cap-ver .ctrl-btn[aria-pressed="true"] { background: var(--accent-bg); border-color: var(--accent-mid); }
+.cap-solo { white-space: nowrap; }
+@media (max-width: 760px) {
+  .cap-solo span { display: none; }
+  .cap-solo { text-transform: capitalize; }
+  .dos-textos .pali-block { font-size: 15px; padding: .7rem .8rem; }
+  .dos-textos :is(.sad-trad, .rs-trad, .gloss, .vutti) { padding: 0 .2rem 0 calc(.8rem + 4px); }
+  .dos-textos .gloss { font-size: 15px; }
+  .dos-textos .sad-pasaje > :is(.sad-concord, .collapsible-btn, .collapsible-content) { margin-left: calc(.8rem + 4px); }
+}
+@media print {
+  .dos-textos .sad-concord { break-after: avoid; }
+  .dos-textos :is(.gloss, .vutti) { background: none !important; }
+}

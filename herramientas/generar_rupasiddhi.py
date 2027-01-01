@@ -43,6 +43,7 @@ from collections import Counter
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
+import lectura
 import cabecera  # noqa: E402
 import generar_capitulo as GC  # noqa: E402
 
@@ -172,8 +173,6 @@ CSS = """<meta content="noindex, nofollow" name="robots"/>
 .rs-parte,.rs-sub,.rs-pasaje,.rs-ancla{scroll-margin-top:calc(var(--cabecera-h,0px) + 3.5rem)}
 .kanda-heading{text-transform:none;letter-spacing:0}.kanda-heading i{font-family:var(--serif);font-style:normal}
 .rs-sub{font:600 13px/1.4 var(--sans);color:var(--text2);margin:1.4rem 0 .5rem}
-.rs-pasaje{margin:0 0 .8rem;padding:.8rem 1.25rem;border-left:3px solid var(--border2)}
-.rs-pasaje .pali-block,.sutta-body .pali-block{margin-bottom:.5rem}
 .rs-trad p,.rs-trad li{font:400 15px/1.7 var(--serif);margin:0 0 .5rem}
 .rs-trad ul{margin:0 0 .5rem;padding-left:1.3rem}
 .rs-trad .gloss-p{font-weight:600}
@@ -200,7 +199,6 @@ details.rs-como ul{margin:.5rem 0 0;padding-left:1.2rem}
 .rs-cola{font:13px var(--sans);color:var(--text2);margin-left:.4rem}
 .fn-tip-box,.fn-item{overflow-wrap:anywhere}
 .sad-notas,.fn-block{font-size:14px}
-@media(max-width:760px){.rs-pasaje{padding:.7rem .8rem}}
 @media print{.rs-aviso,.rs-ir{display:none}}
 </style>
 """
@@ -809,7 +807,7 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
     html = cabecera.insertar(html, "rupasiddhi", idioma=lengua, otra_url=otra_url, raiz=raiz)
-    return html
+    return lectura.poner(html, lengua)
 
 
 # ---------------------------------------------------------------- el menú de la barra

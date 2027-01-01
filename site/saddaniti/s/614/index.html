@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../../assets/base.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../assets/base.css?v=38c3fd0c" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../../assets/pali.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../assets/pali.css?v=38c3fd0c" rel="stylesheet"/>
 <style>
 /* Lo propio de la Suttamālā; los colores y las letras son los de base.css. */
 .sad-aviso{font:600 13px/1.45 var(--sans);color:var(--rakta);border:1px solid;border-radius:6px;padding:.5rem .8rem;margin:0 0 1rem}
@@ -21,9 +21,7 @@
 .sad-sub{font:600 13px/1.4 var(--sans);color:var(--text2);margin:1.4rem 0 .5rem;scroll-margin-top:calc(var(--cabecera-h,0px) + 3.5rem)}
 .sad-sub i,.kanda-heading i{font-family:var(--serif);font-style:normal}
 .kanda-heading{text-transform:none;letter-spacing:0}
-.sad-pasaje{margin:0 0 .8rem;padding:.8rem 1.25rem;border-left:3px solid var(--border2)}
 .sad-pasaje .sad-concord{margin:0 0 .5rem}
-.sad-pasaje .pali-block{background:none;border:0;padding:0;margin-bottom:.5rem}
 .sad-rotulo{font:700 16px/1.5 var(--serif);text-align:center;margin:0 0 .6rem}
 .sad-trad p{font:400 15px/1.7 var(--serif);margin:0 0 .5rem}
 .sad-verso{display:grid;grid-template-columns:1.8rem minmax(0,1fr);margin:0 0 .6rem}
@@ -57,11 +55,11 @@
 .sad-notas .fn-block{font-size:14px}
 .fn-tip-box,.fn-item{overflow-wrap:anywhere}
 abbr.hub-cita{text-decoration:none}
-@media(max-width:760px){.sad-pasaje{padding:.7rem .8rem}.hub-titulo-fila{flex-wrap:wrap}}
+@media(max-width:760px){.hub-titulo-fila{flex-wrap:wrap}}
 @media print{.sad-aviso{display:none}}
 </style>
 <!-- cabecera:inicio -->
-<link href="../../../assets/cabecera.css?v=0f5456c6" rel="stylesheet"/>
+<link href="../../../assets/cabecera.css?v=38c3fd0c" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <!-- seo:inicio -->
@@ -71,7 +69,7 @@ abbr.hub-cita{text-decoration:none}
 <link rel="alternate" hreflang="x-default" href="https://gramaticas.buddha-dhamma.net/saddaniti/s/614/"/>
 <!-- seo:fin -->
 </head>
-<body>
+<body class="dos-textos">
 <!-- cabecera:inicio -->
 <header class="cab" id="cab" data-raiz="../../../" data-idioma="es" data-modo-idioma="enlace" data-ctl-idioma="#lang-btn" data-tema="clase" data-ctl-tema="#dark-btn" data-textos="{&quot;es&quot;:{&quot;marca&quot;:&quot;Gramáticas Pāḷi&quot;,&quot;inicio&quot;:&quot;Inicio · Gramáticas Pāḷi&quot;,&quot;nav&quot;:&quot;Principal&quot;,&quot;kaccayana&quot;:&quot;Kaccāyana&quot;,&quot;saddaniti&quot;:&quot;Saddanīti&quot;,&quot;recursos&quot;:&quot;Recursos&quot;,&quot;glosario&quot;:&quot;Glosario&quot;,&quot;clases&quot;:&quot;Clases&quot;,&quot;rupasiddhi&quot;:&quot;Rūpasiddhi&quot;,&quot;ir&quot;:&quot;Ir a un sutta por su número o buscar en el sitio&quot;,&quot;ir_ph&quot;:&quot;Buscar…&quot;,&quot;idioma&quot;:&quot;Idioma&quot;,&quot;es&quot;:&quot;Español&quot;,&quot;en&quot;:&quot;English&quot;,&quot;solo_es&quot;:&quot;Solo en español&quot;,&quot;tema&quot;:&quot;Modo oscuro&quot;,&quot;menu&quot;:&quot;Menú&quot;,&quot;no_publicado&quot;:&quot;§{n} aún no está publicado&quot;,&quot;sin_indice&quot;:&quot;No se pudo cargar el índice de los suttas&quot;},&quot;en&quot;:{&quot;marca&quot;:&quot;Pāḷi Grammars&quot;,&quot;inicio&quot;:&quot;Home · Pāḷi Grammars&quot;,&quot;nav&quot;:&quot;Main&quot;,&quot;kaccayana&quot;:&quot;Kaccāyana&quot;,&quot;saddaniti&quot;:&quot;Saddanīti&quot;,&quot;recursos&quot;:&quot;Resources&quot;,&quot;glosario&quot;:&quot;Glossary&quot;,&quot;clases&quot;:&quot;Classes&quot;,&quot;rupasiddhi&quot;:&quot;Rūpasiddhi&quot;,&quot;ir&quot;:&quot;Go to a sutta by its number or search the site&quot;,&quot;ir_ph&quot;:&quot;Search…&quot;,&quot;idioma&quot;:&quot;Language&quot;,&quot;es&quot;:&quot;Español&quot;,&quot;en&quot;:&quot;English&quot;,&quot;solo_es&quot;:&quot;Spanish only&quot;,&quot;tema&quot;:&quot;Dark mode&quot;,&quot;menu&quot;:&quot;Menu&quot;,&quot;no_publicado&quot;:&quot;§{n} is not published yet&quot;,&quot;sin_indice&quot;:&quot;The sutta index could not be loaded&quot;}}">
 <div class="cab-in">
@@ -129,8 +127,8 @@ fetch('/api/preguntar?json=1',{redirect:'manual',credentials:'same-origin'})
 else{st.innerHTML='<a href="/api/preguntar">'+""+'</a>';}st.hidden=false;});})();
 </script>
 <!-- cabecera:inicio -->
-<script defer src="../../../assets/cabecera.js?v=0f5456c6"></script>
-<script defer src="../../../assets/menus.js?v=0f5456c6"></script>
+<script defer src="../../../assets/cabecera.js?v=38c3fd0c"></script>
+<script defer src="../../../assets/menus.js?v=38c3fd0c"></script>
 <!-- cabecera:fin -->
 </body>
 </html>
