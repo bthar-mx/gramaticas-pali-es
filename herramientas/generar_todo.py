@@ -176,6 +176,12 @@ def main():
     # de buscadores, que las mete en sitemap.xml
     fallos += correr("generar_hub.py")
 
+    # Padarūpasiddhi y su Ṭīkā (desde el 1 de enero de 2027). Los borradores
+    # están en docs/privado/rupasiddhi/; lo que sale lo dice PUBLICAR en el
+    # generador. Antes de la búsqueda, los índices y el sitemap.
+    if os.path.isdir(os.path.join(RAIZ, "docs", "privado", "rupasiddhi")):
+        fallos += correr("generar_rupasiddhi.py", "--sitio")
+
     # Saddanīti (desde el 1 de enero de 2027): las páginas de la Suttamālā y,
     # en /s/N/, el enlace a su sutta. Tras generar_hub.py, que rehace /s/N/;
     # antes de la búsqueda, los índices y los buscadores. Los maestros están

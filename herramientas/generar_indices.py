@@ -79,7 +79,7 @@ OBRAS = [
      "Kaccāyana: recorre los aforismos uno a uno y suple lo que la brevedad "
      "del aforismo calla. El proyecto ya lo consulta y utiliza como fuente "
      "de segunda capa."),
-    (None, "Padarūpasiddhi y su Ṭīkā",
+    ("rupasiddhi/", "Padarūpasiddhi y su Ṭīkā",
      "De Buddhappiya (siglos XII–XIII), llamado también Dīpaṅkara. Reordena por temas, en "
      "siete secciones, el material de Kaccāyana, y forma cada palabra "
      "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"

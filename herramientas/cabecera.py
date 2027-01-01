@@ -55,6 +55,7 @@ TEXTOS = {
         "recursos": "Recursos",
         "glosario": "Glosario",
         "clases": "Clases",
+        "rupasiddhi": "Rūpasiddhi",
         "ir": "Ir a un sutta por su número o buscar en el sitio",
         "ir_ph": "Buscar…",
         "idioma": "Idioma",
@@ -75,6 +76,7 @@ TEXTOS = {
         "recursos": "Resources",
         "glosario": "Glossary",
         "clases": "Classes",
+        "rupasiddhi": "Rūpasiddhi",
         "ir": "Go to a sutta by its number or search the site",
         "ir_ph": "Search…",
         "idioma": "Language",
@@ -197,6 +199,10 @@ PAGINAS = {
 
 NAV = (("kaccayana", "kaccayana/"), ("saddaniti", "saddaniti/"), ("recursos", "recursos/"),
        ("glosario", "recursos/glosario/"), ("clases", "guia-clases/"))
+
+# Rūpasiddhi (desde el 1 de enero de 2027): tras Saddanīti si está, si no tras Kaccāyana
+_i = [s for s, _ in NAV].index("saddaniti" if "saddaniti" in [s for s, _ in NAV] else "kaccayana") + 1
+NAV = NAV[:_i] + (("rupasiddhi", "rupasiddhi/"),) + NAV[_i:]
 
 # En inglés de dos URL (los capítulos de /en/) los destinos que tienen
 # conmutador en la propia página se abren en inglés con ?lang=en. Antes el

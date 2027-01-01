@@ -5,6 +5,7 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/guia-clases/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/kaccayana/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/recursos/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/kaccayana/akhyata/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/kaccayana/karaka/</loc></url>
@@ -19,6 +20,14 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/recursos/sandhi/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/recursos/solucionador/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/recursos/verbo/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/akhyata/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/introduccion/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/karaka/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/kibbidhana/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/nama/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/samasa/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/sandhi/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/taddhita/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/s/1/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/s/10/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/s/100/</loc></url>
@@ -546,6 +555,13 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/padamala/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/recursos/sandhi/tabla-breve/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/akhyata/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/karaka/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/kibbidhana/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/nama/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/samasa/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/sandhi/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/taddhita/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/padamala/akarantapullinganamikapadamala/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/padamala/atthattikavibhaga/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/padamala/bhavatikriyapadamalavibhaga/</loc></url>
@@ -1920,6 +1936,7 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/sandhi/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/taddhita/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/sandhi/tabla/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/kaccayana/akhyata/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/kaccayana/karaka/</loc></url>
@@ -1927,6 +1944,14 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/en/kaccayana/samasa/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/kaccayana/sandhi/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/kaccayana/taddhita/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/akhyata/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/introduccion/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/karaka/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/kibbidhana/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/nama/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/samasa/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/sandhi/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/taddhita/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/s/1/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/s/10/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/s/100/</loc></url>
@@ -2453,6 +2478,13 @@
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/introduccion/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/padamala/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/suttamala/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/akhyata/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/karaka/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/kibbidhana/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/nama/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/samasa/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/sandhi/</loc></url>
+  <url><loc>https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/taddhita/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/s/1/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/s/10/</loc></url>
   <url><loc>https://gramaticas.buddha-dhamma.net/en/saddaniti/s/100/</loc></url>
