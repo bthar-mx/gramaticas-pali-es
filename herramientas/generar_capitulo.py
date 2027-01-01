@@ -1371,15 +1371,10 @@ def render(cap, meta, notas):
                     .format(alt_url, otra["lang"], L["lang_btn_aria"], L["lang_btn"],
                             " lang-cur" if L["lang"] == "es" else "",
                             " lang-cur" if L["lang"] == "en" else ""))
-        # La elección viaja con el lector (clave «pali_lang», la misma de la
-        # portada y los recursos): si eligió la otra lengua, se le lleva a la
-        # otra página, con su ancla. Pulsar el botón cambia la elección.
-        # Y si no ha elegido todavía, `paliLang()` mira la lengua del
-        # navegador, de modo que a quien tiene el sistema en inglés se le
-        # abre la edición inglesa sin que tenga que pedirla (sesión 63).
-        lang_script = ('<script>try{{if(paliLang()===\'{1}\')'
-                       'location.replace(\'{0}\'+location.hash)}}catch(e){{}}</script>'
-                       .format(alt_url, otra["lang"]))
+        # A quién se lleva a la otra lengua, y a quién no: cabecera.guion_lengua
+        # (un enlace compartido conserva su lengua; IEBH, 2027-01-01).
+        import cabecera
+        lang_script = "<script>{0}</script>".format(cabecera.guion_lengua(L["lang"], alt_url))
     # El «← Kaccāyana-Byākaraṇaṃ» de la cabecera se fue con la barra común
     # (2026-10-08): ahora lo hace su «Kaccāyana», que en inglés abre el
     # índice en inglés (antes llevaba a la URL española sin más).
@@ -1488,9 +1483,8 @@ if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}}catch(e){{}}
 /* Lengua de arranque, la misma función en todo el sitio (sesión 63): manda
    la elección del lector si la hizo, y si no la hizo manda la lengua de su
-   navegador, que es la de su sistema operativo. Aquí decide además a cuál de
-   las dos páginas —ésta o su hermana— se le lleva; el conmutador ES|EN sigue
-   estando, y pulsarlo guarda la elección, que a partir de entonces manda. */
+   navegador, que es la de su sistema operativo. Un enlace compartido conserva
+   su lengua: véase cabecera.guion_lengua(). Pulsar ES|EN guarda la elección. */
 function paliLang(){{var g=null;
 try{{g=localStorage.getItem('pali_lang');}}catch(e){{}}
 if(g==='en'||g==='es')return g;

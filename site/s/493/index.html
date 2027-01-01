@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../assets/base.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../assets/base.css?v=02653870" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../assets/pali.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../assets/pali.css?v=02653870" rel="stylesheet"/>
 <!-- cabecera:inicio -->
-<link href="../../assets/cabecera.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../assets/cabecera.css?v=02653870" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <!-- seo:inicio -->
@@ -44,13 +44,13 @@
 try{var _d=localStorage.getItem('pali_dark');
 if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}catch(e){}
-/* Lengua: la misma regla y la misma redirección que los capítulos. */
+/* Lengua: la misma regla que los capítulos (cabecera.guion_lengua). */
 function paliLang(){var g=null;
 try{g=localStorage.getItem('pali_lang');}catch(e){}
 if(g==='en'||g==='es')return g;
 var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\b/i.test(n)?'en':'es';}
-try{if(paliLang()==='en')location.replace('/en/s/493/'+location.hash)}catch(e){}</script>
+try{var _r=document.referrer?new URL(document.referrer):null,_g=localStorage.getItem('pali_lang'),_q=_r&&/[?&]lang=(en|es)(&|$)/.exec(_r.search);if(_r&&_r.origin===location.origin&&/^\/(index\.html|(kaccayana|guia-clases)\/(index\.html)?|recursos\/.*)?$/.test(_r.pathname)&&(_g||(_q&&_q[1])||(/^en/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'en':'es'))==='en')location.replace('/en/s/493/'+location.hash)}catch(e){}</script>
 <button id="dark-btn" type="button" aria-label="Modo oscuro" onclick="document.body.classList.toggle('dark');try{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}catch(e){}">◐</button>
 <a id="lang-btn" href="/en/s/493/" onclick="try{localStorage.setItem('pali_lang','en')}catch(e){};this.href='/en/s/493/'+location.hash">EN</a>
 <button aria-label="Volver al inicio" id="top-btn" type="button" onclick="volverArriba()" title="Volver al inicio">↑</button>
@@ -96,8 +96,8 @@ fetch('/api/preguntar?json=1',{redirect:'manual',credentials:'same-origin'})
 else{st.innerHTML='<a href="/api/preguntar">'+"Iniciar sesión para preguntar"+'</a>';}st.hidden=false;});})();
 </script>
 <!-- cabecera:inicio -->
-<script defer src="../../assets/cabecera.js?v=38c3fd0c"></script>
-<script defer src="../../assets/menus.js?v=38c3fd0c"></script>
+<script defer src="../../assets/cabecera.js?v=02653870"></script>
+<script defer src="../../assets/menus.js?v=02653870"></script>
 <!-- cabecera:fin -->
 </body>
 </html>

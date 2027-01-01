@@ -799,3 +799,194 @@ document.addEventListener('DOMContentLoaded', function () {
   solo.addEventListener('click', function () { poner('ambos'); });
   pintar();
 });
+
+// ─── Índice por temas ────────────────────────────────────────────
+/* Qué tema se está leyendo: lo marca en el índice y lo dice en la barra. */
+document.addEventListener('DOMContentLoaded', function () {
+  var en = [].slice.call(document.querySelectorAll('#toc .toc-tema')).map(function (a) {
+    return { a: a, p: document.getElementById(a.getAttribute('href').slice(1)) };
+  });
+  if (!en.length) return;
+  var donde = document.querySelector('.cap-donde'), antes = donde && donde.textContent, ult = null, pend = false;
+  function mirar() {
+    pend = false;
+    var lim = window.innerHeight * 0.3, x = null;
+    for (var i = 0; i < en.length && en[i].p.getBoundingClientRect().top <= lim; i++) x = en[i];
+    if (x === ult) return;
+    ult = x;
+    en.forEach(function (o) {
+      o.a.classList.toggle('active', o === x);
+      if (o === x) o.a.setAttribute('aria-current', 'true'); else o.a.removeAttribute('aria-current');
+    });
+    if (x) {
+      openTocGroupOf(x.a);
+      var t = document.getElementById('toc');
+      if (t && t.scrollHeight > t.clientHeight) {
+        var r = x.a.getBoundingClientRect(), c = t.getBoundingClientRect();
+        if (r.top < c.top + 60 || r.bottom > c.bottom - 20) t.scrollTop += r.top - c.top - t.clientHeight / 3;
+      }
+    }
+    if (donde) donde.textContent = x ? (window.innerWidth > 640 ? x.a.dataset.grupo + ' · ' : '') + x.a.textContent : antes;
+  }
+  function pedir() { if (!pend) { pend = true; requestAnimationFrame(mirar); } }
+  window.addEventListener('scroll', pedir, { passive: true });
+  window.addEventListener('resize', pedir);
+  /* el rótulo del grupo abre y cierra; lo dice también a los lectores de pantalla */
+  document.querySelectorAll('#toc .toc-tema-b').forEach(function (b) {
+    new MutationObserver(function () {
+      b.setAttribute('aria-expanded', b.parentNode.classList.contains('open') ? 'true' : 'false');
+    }).observe(b.parentNode, { attributes: true, attributeFilter: ['class'] });
+  });
+  pedir();
+});
+
+// ─── Citar, copiar, enlazar y compartir ──────────────────────────
+/* El botón «···» de cada sutta y de cada pasaje (IEBH, 2027-01-01), en los capítulos
+   de Saddanīti, Rūpasiddhi y su Ṭīkā. CITA (obra, versión, dirección pública), el ancla
+   y la referencia de cada botón los escribe herramientas/citar.py. */
+document.addEventListener('DOMContentLoaded', function () {
+  if (!window.CITA) return;
+  document.body.classList.add('con-cita');
+  var d = document, en = d.documentElement.lang === 'en', C = window.CITA;
+  var T = en ? {
+    b: 'Quote, copy or share', pali: 'Copy the Pāḷi', tr: 'Copy the translation', cita: 'Quote',
+    citas: 'Pāḷi, translation and reference', link: 'Copy the link', share: 'Share…', ok: '✓ Copied', mal: 'It could not be copied'
+  } : {
+    b: 'Citar, copiar o compartir', pali: 'Copiar el pāḷi', tr: 'Copiar la traducción', cita: 'Citar',
+    citas: 'Pāḷi, traducción y referencia', link: 'Copiar el enlace', share: 'Compartir…', ok: '✓ Copiado', mal: 'No se pudo copiar'
+  };
+  var FUERA = '.fn-tip,.fn-sup,.cit-b,.cit-anc,.sad-concord,.collapsible-btn,.collapsible-content,.sutta-enlaces,.sutta-footer,.rs-ir,.rs-sin,.rs-sub,hr,script,style,svg';
+  var BLOQUE = /^(P|DIV|LI|UL|OL|TABLE|BLOCKQUOTE|H[1-6]|DL|DT|DD|FIGURE|CAPTION)$/;
+
+  /* Texto corrido: sin llamadas de nota, un renglón por verso o fila. */
+  function plano(n) {
+    var s = '';
+    (function f(x) {
+      if (x.nodeType === 3) { s += x.data.replace(/\s+/g, ' '); return; }
+      if (x.nodeType !== 1 || x.matches(FUERA)) return;
+      if (x.tagName === 'BR') { s += '\n'; return; }
+      if (x.tagName === 'TR') {
+        s += '\n' + [].map.call(x.cells, function (c) { return plano(c).replace(/\s*\n\s*/g, ' / '); }).join('\t'); return;
+      }
+      if (x.classList.contains('num')) { s += x.textContent.trim() + ' '; return; }
+      /* el número de la estrofa va en el renglón de su primer verso */
+      var tras = x.previousElementSibling && x.previousElementSibling.classList.contains('num');
+      var b = BLOQUE.test(x.tagName) && !tras;
+      if (b) s += x.tagName === 'P' ? '\n\n' : '\n';
+      [].forEach.call(x.childNodes, f);
+      if (BLOQUE.test(x.tagName)) s += '\n';
+    })(n);
+    return s.replace(/[ \u00a0]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  }
+  function partes(o) {
+    var P = [], R = [], rot = 0 /* los rótulos van por pares: pāḷi y traducción */, t = o.querySelector('.sutta-pali-title'), c = o.querySelector('.sutta-body') || o;
+    if (t && !t.classList.contains('rs-dup')) P.push(plano(t));   // rs-dup: el cuerpo lo repite
+    [].forEach.call(c.children, function (x) {
+      if (x.matches(FUERA)) return;
+      var s = plano(x);
+      if (s) (x.classList.contains('pali-block') || (x.classList.contains('sad-rotulo') && rot++ % 2 === 0) ? P : R).push(s);
+    });
+    return { pali: P.join('\n\n'), tr: R.join('\n\n') };
+  }
+  function url() { return C.url + '#' + bot.dataset.a; }
+  function ref() { return C.obra + ', ' + bot.dataset.ref; }
+  function cita(o) {
+    var p = partes(o);
+    return [p.pali, p.tr, ref() + '. ' + C.trad + '\n' + url()].filter(Boolean).join('\n\n');
+  }
+
+  var m = d.createElement('div'), voz = d.createElement('div'), bot = null, obj = null, reloj = 0;
+  var tip = d.createElement('div'), mudo = false, espera = 0;
+  m.className = 'cit-m'; m.id = 'cit-menu'; m.hidden = true; m.setAttribute('role', 'menu'); m.setAttribute('aria-label', T.b);
+  voz.className = 'cit-voz'; voz.setAttribute('aria-live', 'polite');
+  var IT = [['cita', T.cita, T.citas], ['pali', T.pali], ['tr', T.tr], ['link', T.link]];
+  if (navigator.share) IT.push(['share', T.share]);
+  IT.forEach(function (i) {
+    var b = d.createElement('button'); b.type = 'button'; b.dataset.m = i[0]; b.tabIndex = -1; b.setAttribute('role', 'menuitem');
+    m.appendChild(b);
+  });
+  function rotula() {
+    [].forEach.call(m.children, function (b, k) {
+      b.className = ''; b.textContent = IT[k][1];
+      if (IT[k][2]) { var s = d.createElement('small'); s.textContent = IT[k][2]; b.appendChild(s); }
+    });
+  }
+  tip.className = 'cit-tip'; tip.hidden = true; tip.setAttribute('aria-hidden', 'true');   // ya es el nombre del botón
+  d.body.appendChild(m); d.body.appendChild(voz); d.body.appendChild(tip);
+
+  function cierra(foco) {
+    if (m.hidden) return;
+    clearTimeout(reloj); m.hidden = true; bot.setAttribute('aria-expanded', 'false');
+    if (foco) { mudo = true; bot.focus({ preventScroll: true }); mudo = false; }
+  }
+  function abre(b) {
+    calla(); bot = b; obj = b.closest('.sad-pasaje,.rs-pasaje,.sutta-card') || b.parentNode.nextElementSibling /* en el título de una parte */; rotula();
+    var p = partes(obj);
+    m.querySelector('[data-m=pali]').hidden = !p.pali; m.querySelector('[data-m=tr]').hidden = !p.tr;
+    m.hidden = false; b.setAttribute('aria-expanded', 'true');
+    var r = b.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight, ancho = d.documentElement.clientWidth;
+    var x = Math.max(8, Math.min(r.left, ancho - w - 8)), y = r.bottom + 4;
+    if (y + h > window.innerHeight - 60 && r.top - h - 4 > 120) y = r.top - h - 4;
+    m.style.left = x + window.scrollX + 'px'; m.style.top = y + window.scrollY + 'px';
+    visibles()[0].focus({ preventScroll: true });
+  }
+  function visibles() { return [].filter.call(m.children, function (b) { return !b.hidden; }); }
+  function copia(x, b) {
+    function dice(bien) {
+      rotula();
+      b.textContent = bien ? T.ok : T.mal; b.className = bien ? 'ok' : ''; voz.textContent = '';
+      setTimeout(function () { voz.textContent = b.textContent; }, 30);
+      reloj = setTimeout(function () { cierra(true); }, bien ? 1100 : 2500);
+    }
+    function otra() {
+      var a = d.createElement('textarea'), k = false; a.value = x; a.style.cssText = 'position:fixed;opacity:0'; d.body.appendChild(a); a.select();
+      try { k = d.execCommand('copy'); } catch (e) {} a.remove(); b.focus({ preventScroll: true }); dice(k);
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(x).then(function () { dice(true); }, otra); else otra();
+  }
+  m.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    clearTimeout(reloj); rotula();
+    var k = b.dataset.m;
+    if (k === 'share') {
+      navigator.share({ title: ref(), text: ref() + '. ' + C.trad, url: url() }).catch(function () {}); cierra(true); return;
+    }
+    copia(k === 'link' ? url() : k === 'cita' ? cita(obj) : partes(obj)[k], b);
+  });
+  m.addEventListener('keydown', function (e) {
+    var v = visibles(), i = v.indexOf(d.activeElement), n = null;
+    if (e.key === 'ArrowDown') n = (i + 1) % v.length; else if (e.key === 'ArrowUp') n = (i - 1 + v.length) % v.length;
+    else if (e.key === 'Home') n = 0; else if (e.key === 'End') n = v.length - 1;
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); cierra(true); return; }
+    else if (e.key === 'Tab') { cierra(true); return; }
+    if (n !== null) { e.preventDefault(); v[n].focus(); }
+  });
+  d.addEventListener('click', function (e) {
+    var b = e.target.closest('.cit-b');
+    if (b) { e.stopPropagation(); if (!m.hidden && bot === b) cierra(true); else { cierra(); abre(b); } return; }
+    if (!m.contains(e.target)) cierra();
+  }, true);
+  window.addEventListener('resize', function () { cierra(); });
+
+  /* El rótulo emergente, al pasar el ratón y al llegar con el teclado. Es una sola caja,
+     fuera de la tarjeta, que recorta lo que sobresale. */
+  function calla() { clearTimeout(espera); tip.hidden = true; }
+  function dice(b) {
+    if (!m.hidden && bot === b) return;
+    tip.textContent = b.dataset.tip; tip.hidden = false;
+    var r = b.getBoundingClientRect(), x = r.left + r.width / 2 - tip.offsetWidth / 2, y = r.top - tip.offsetHeight - 6;
+    x = Math.max(8, Math.min(x, d.documentElement.clientWidth - tip.offsetWidth - 8));
+    if (y < 110) y = r.bottom + 6;      // arriba está la barra
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  d.querySelectorAll('.cit-b').forEach(function (b) {
+    b.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'touch') { clearTimeout(espera); espera = setTimeout(function () { dice(b); }, 150); }
+    });
+    b.addEventListener('pointerleave', calla);
+    b.addEventListener('focus', function () { if (!mudo && b.matches(':focus-visible')) dice(b); });
+    b.addEventListener('blur', calla);
+    b.addEventListener('keydown', function (e) { if (e.key === 'Escape') calla(); });
+  });
+  addEventListener('scroll', calla, { passive: true });
+});

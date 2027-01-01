@@ -12,11 +12,11 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../../assets/base.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../assets/base.css?v=02653870" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../../assets/pali.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../assets/pali.css?v=02653870" rel="stylesheet"/>
 <!-- cabecera:inicio -->
-<link href="../../../assets/cabecera.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../assets/cabecera.css?v=02653870" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <!-- seo:inicio -->
@@ -49,9 +49,8 @@ if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}catch(e){}
 /* Lengua de arranque, la misma función en todo el sitio (sesión 63): manda
    la elección del lector si la hizo, y si no la hizo manda la lengua de su
-   navegador, que es la de su sistema operativo. Aquí decide además a cuál de
-   las dos páginas —ésta o su hermana— se le lleva; el conmutador ES|EN sigue
-   estando, y pulsarlo guarda la elección, que a partir de entonces manda. */
+   navegador, que es la de su sistema operativo. Un enlace compartido conserva
+   su lengua: véase cabecera.guion_lengua(). Pulsar ES|EN guarda la elección. */
 function paliLang(){var g=null;
 try{g=localStorage.getItem('pali_lang');}catch(e){}
 if(g==='en'||g==='es')return g;
@@ -59,7 +58,7 @@ var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\b/i.test(n)?'en':'es';}</script>
 <div id="pbar-wrap"><div id="pbar"></div></div>
 <button aria-label="Toggle dark mode" id="dark-btn" onclick="toggleDark()" title="Dark/light mode">🌓</button>
-<script>try{if(paliLang()==='es')location.replace('/kaccayana/taddhita/'+location.hash)}catch(e){}</script>
+<script></script>
 <button aria-label="Back to top" id="top-btn" onclick="volverArriba()" title="Back to top">↑</button>
 <nav aria-label="Contents" id="toc">
 <p class="toc-title">Taddhita-Kappa</p><div class="toc-jump-wrap"><input aria-label="Go to a sutta or filter by title" class="toc-jump" id="toc-jump" oninput="filterToc(this.value)" onkeydown="tocJumpKey(event)" placeholder="Go to §… / filter" type="search"/></div><div class="toc-group" id="tocg-1"><button class="toc-kanda toc-kanda-btn" onclick="toggleTocGroup(1)"><span class="toc-caret">▸</span><span>Aṭṭhama-Kaṇḍa</span><span class="toc-kanda-range">§344–§405</span></button><div class="toc-group-items"><a class="toc-item" id="toc-s344" onclick="jumpTo('s344')">§344 Vā ṇ’ apacce</a><a class="toc-item" id="toc-s345" onclick="jumpTo('s345')">§345 Ṇāyana-ṇāna Vacchādito</a><a class="toc-item" id="toc-s346" onclick="jumpTo('s346')">§346 Ṇeyyo Kattikādīhi</a><a class="toc-item" id="toc-s347" onclick="jumpTo('s347')">§347 Ato ṇi vā</a><a class="toc-item" id="toc-s348" onclick="jumpTo('s348')">§348 Ṇavo ’pakvādīhi</a><a class="toc-item" id="toc-s349" onclick="jumpTo('s349')">§349 Ṇera vidhavādito</a><a class="toc-item" id="toc-s350" onclick="jumpTo('s350')">§350 Yena vā saṃsaṭṭhaṃ tarat…</a><a class="toc-item" id="toc-s351" onclick="jumpTo('s351')">§351 Tam adhīte tena-katādi s…</a><a class="toc-item" id="toc-s352" onclick="jumpTo('s352')">§352 Ṇa rāgā tassedam aññatth…</a><a class="toc-item" id="toc-s353" onclick="jumpTo('s353')">§353 Jātādīnam im’-iyā ca</a><a class="toc-item" id="toc-s354" onclick="jumpTo('s354')">§354 Samūhatthe kaṇ-ṇā</a><a class="toc-item" id="toc-s355" onclick="jumpTo('s355')">§355 Gāma-jana-bandhu-sahāyād…</a><a class="toc-item" id="toc-s356" onclick="jumpTo('s356')">§356 Tad assa ṭhānam iyo</a><a class="toc-item" id="toc-s357" onclick="jumpTo('s357')">§357 Upamatth’ āyitattaṃ</a><a class="toc-item" id="toc-s358" onclick="jumpTo('s358')">§358 Tannissitatthe lo</a><a class="toc-item" id="toc-s359" onclick="jumpTo('s359')">§359 Ālu tabbahule</a><a class="toc-item" id="toc-s360" onclick="jumpTo('s360')">§360 Ṇya-tta-tā bhāve tu</a><a class="toc-item" id="toc-s361" onclick="jumpTo('s361')">§361 Ṇa visamādīhi</a><a class="toc-item" id="toc-s362" onclick="jumpTo('s362')">§362 Ramaṇīyādito kaṇ</a><a class="toc-item" id="toc-s363" onclick="jumpTo('s363')">§363 Visese tara-tam’-isik’-i…</a><a class="toc-item" id="toc-s364" onclick="jumpTo('s364')">§364 Tad ass’ atthī ti vī ca</a><a class="toc-item" id="toc-s365" onclick="jumpTo('s365')">§365 Tapādito sī</a><a class="toc-item" id="toc-s366" onclick="jumpTo('s366')">§366 Daṇḍādito ika-ī</a><a class="toc-item" id="toc-s367" onclick="jumpTo('s367')">§367 Madhvādito ro</a><a class="toc-item" id="toc-s368" onclick="jumpTo('s368')">§368 Guṇādito vantu</a><a class="toc-item" id="toc-s369" onclick="jumpTo('s369')">§369 Satyādīhi mantu</a><a class="toc-item" id="toc-s370" onclick="jumpTo('s370')">§370 Saddhādito ṇa</a><a class="toc-item" id="toc-s371" onclick="jumpTo('s371')">§371 Āyuss’ ukār’ āsa mantumhi</a><a class="toc-item" id="toc-s372" onclick="jumpTo('s372')">§372 Tappakativacane mayo</a><a class="toc-item" id="toc-s373" onclick="jumpTo('s373')">§373 Saṅkhyāpūraṇe mo</a><a class="toc-item" id="toc-s374" onclick="jumpTo('s374')">§374 Sa chassa vā</a><a class="toc-item" id="toc-s375" onclick="jumpTo('s375')">§375 Ekādito dasass’ ī</a><a class="toc-item" id="toc-s376" onclick="jumpTo('s376')">§376 Dase so niccañ ca</a><a class="toc-item" id="toc-s377" onclick="jumpTo('s377')">§377 Ante niggahitañ ca</a><a class="toc-item" id="toc-s378" onclick="jumpTo('s378')">§378 Ti ca</a><a class="toc-item" id="toc-s379" onclick="jumpTo('s379')">§379 La da-rānaṃ</a><a class="toc-item" id="toc-s380" onclick="jumpTo('s380')">§380 Vīsati-dasesu bā dvissa tu</a><a class="toc-item" id="toc-s381" onclick="jumpTo('s381')">§381 Ekādito dassa</a><a class="toc-item" id="toc-s382" onclick="jumpTo('s382')">§382 Aṭṭhādito ca</a><a class="toc-item" id="toc-s383" onclick="jumpTo('s383')">§383 Dv’-ek’-aṭṭhānam ākāro vā</a><a class="toc-item" id="toc-s384" onclick="jumpTo('s384')">§384 Catu-cchehi tha ṭhā</a><a class="toc-item" id="toc-s385" onclick="jumpTo('s385')">§385 Dvi-tīhi tiyo</a><a class="toc-item" id="toc-s386" onclick="jumpTo('s386')">§386 Tiye du-tā pi ca</a><a class="toc-item" id="toc-s387" onclick="jumpTo('s387')">§387 Tesam aḍḍhūpapadena aḍḍh…</a><a class="toc-item" id="toc-s388" onclick="jumpTo('s388')">§388 Sarūpānam ekasesv asakiṃ</a><a class="toc-item" id="toc-s389" onclick="jumpTo('s389')">§389 Gaṇane dasassa dvi-ti-ca…</a><a class="toc-item" id="toc-s390" onclick="jumpTo('s390')">§390 Catūpapadassa lopo t’ ut…</a><a class="toc-item" id="toc-s391" onclick="jumpTo('s391')">§391 Yad anupapannā nipātanā…</a><a class="toc-item" id="toc-s392" onclick="jumpTo('s392')">§392 Dvādito ko ’nekatthe ca</a><a class="toc-item" id="toc-s393" onclick="jumpTo('s393')">§393 Dasadasakaṃ sataṃ dasakā…</a><a class="toc-item" id="toc-s394" onclick="jumpTo('s394')">§394 Yāva taduttari</a><a class="toc-item" id="toc-s395" onclick="jumpTo('s395')">§395 Sakanāmehi</a><a class="toc-item" id="toc-s396" onclick="jumpTo('s396')">§396 Tesaṃ ṇo lopaṃ</a><a class="toc-item" id="toc-s397" onclick="jumpTo('s397')">§397 Vibhāge dhā ca</a><a class="toc-item" id="toc-s398" onclick="jumpTo('s398')">§398 Sabbanāmehi pakāravacane…</a><a class="toc-item" id="toc-s399" onclick="jumpTo('s399')">§399 Kim-imehi thaṃ</a><a class="toc-item" id="toc-s400" onclick="jumpTo('s400')">§400 Vuddh’ ādisarassa vā ’sa…</a><a class="toc-item" id="toc-s401" onclick="jumpTo('s401')">§401 Mā y-ūnam āgamo ṭhāne</a><a class="toc-item" id="toc-s402" onclick="jumpTo('s402')">§402 Āttañ ca</a><a class="toc-item" id="toc-s403" onclick="jumpTo('s403')">§403 Kvac’ ādi-majjh’-uttarān…</a><a class="toc-item" id="toc-s404" onclick="jumpTo('s404')">§404 Tesu vuddhi-lopāgama-vik…</a><a class="toc-item" id="toc-s405" onclick="jumpTo('s405')">§405 A-y-uvaṇṇānañ c’ ā-y-o v…</a></div></div>
@@ -2166,10 +2165,10 @@ window.PALI_CAPITULO = {
 };
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<script src="../../../assets/pali.js?v=38c3fd0c"></script>
+<script src="../../../assets/pali.js?v=02653870"></script>
 <!-- cabecera:inicio -->
-<script defer src="../../../assets/cabecera.js?v=38c3fd0c"></script>
-<script defer src="../../../assets/menus.js?v=38c3fd0c"></script>
+<script defer src="../../../assets/cabecera.js?v=02653870"></script>
+<script defer src="../../../assets/menus.js?v=02653870"></script>
 <!-- cabecera:fin -->
 </body>
 </html>

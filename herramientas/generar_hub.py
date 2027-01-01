@@ -429,13 +429,13 @@ PAGINA = """<!DOCTYPE html>
 try{{var _d=localStorage.getItem('pali_dark');
 if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}}catch(e){{}}
-/* Lengua: la misma regla y la misma redirección que los capítulos. */
+/* Lengua: la misma regla que los capítulos (cabecera.guion_lengua). */
 function paliLang(){{var g=null;
 try{{g=localStorage.getItem('pali_lang');}}catch(e){{}}
 if(g==='en'||g==='es')return g;
 var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\\b/i.test(n)?'en':'es';}}
-try{{if(paliLang()==='{otra_lang}')location.replace('{otra_url}'+location.hash)}}catch(e){{}}</script>
+{guion_lengua}</script>
 <button id="dark-btn" type="button" aria-label="{tema}" onclick="document.body.classList.toggle('dark');try{{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}}catch(e){{}}">◐</button>
 <a id="lang-btn" href="{otra_url}" onclick="try{{localStorage.setItem('pali_lang','{otra_lang}')}}catch(e){{}};this.href='{otra_url}'+location.hash">{otra_lang_may}</a>
 <button aria-label="{volver_inicio}" id="top-btn" type="button" onclick="volverArriba()" title="{volver_inicio}">↑</button>
@@ -573,6 +573,7 @@ def pagina(n, lengua, s, conc_s, info, prev, sig, citas_html, hubs, kanda_nombre
     html = PAGINA.format(
         lang=lengua, titulo=e(titulo), descripcion=e(re.sub(r"\s+", " ", descripcion)),
         raiz=raiz, v=cabecera.version_assets(), otra_lang=otra, otra_url=otra_url,
+        guion_lengua=cabecera.guion_lengua(lengua, otra_url),
         otra_lang_may=otra.upper(), tema=e(cabecera.TEXTOS[lengua]["tema"]),
         volver_inicio=e(t["volver_inicio"]),
         cuerpo=cuerpo,

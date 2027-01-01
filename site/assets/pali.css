@@ -1565,3 +1565,44 @@ html[data-ver="pali"] .dos-textos :is(.sutta-body, .sad-pasaje, .rs-pasaje):has(
   .dos-textos .sad-concord { break-after: avoid; }
   .dos-textos :is(.gloss, .vutti) { background: none !important; }
 }
+
+/* Índice lateral por temas (herramientas/indice_temas.py; IEBH, 2027-01-01). */
+#toc .toc-tema-b { align-items: baseline; margin: 2px 0 0; padding: 7px 4px; font: 600 14px/1.35 var(--serif); letter-spacing: 0; text-transform: none; color: var(--text); border-bottom: 0; border-radius: 5px; }
+#toc .toc-tema-b:hover { background: var(--bg3); }
+#toc .toc-group-items { margin: 0 0 6px 9px; border-left: 1px solid var(--border); padding-left: 5px; }
+#toc .toc-tema { white-space: normal; line-height: 1.35; padding: 5px 6px; }
+#toc .toc-temas-nota { margin: 8px 4px 6px; font: 400 12px/1.4 var(--sans); color: var(--text3); }
+@media (pointer: coarse) { #toc .toc-tema-b, #toc .toc-tema { padding-top: 10px; padding-bottom: 10px; } #toc .toc-tema { font-size: 14px; } #toc .toc-tema-b { font-size: 15px; } }
+.toc-title { overflow-wrap: anywhere; }   /* los nombres largos de la Padamālā */
+.dos-textos :is(.pali-block, .sad-trad, .rs-trad, .gloss, .vutti, .collapsible-content) { overflow-wrap: break-word; }   /* un compuesto más largo que el renglón del teléfono se cortaba en el borde */
+
+/* Copiar, citar, enlazar y compartir un pasaje o un sutta : el botón «···» (2027-01-01).
+   El marcado, en herramientas/citar.py; el menú, en pali.js. */
+.cit-anc { display: block; height: 0; scroll-margin-top: 124px; }
+.cit-b { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 24px; margin: 0; padding: 0; vertical-align: middle; background: none; border: 1px solid transparent; border-radius: 6px; color: var(--text2); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.cit-b svg { width: 16px; height: 16px; }
+.cit-b:hover, .cit-b[aria-expanded="true"] { background: var(--bg3); border-color: var(--border); color: var(--accent); }
+.cit-b:focus-visible, .cit-m button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sad-pasaje > .sad-concord .cit-b { margin-left: 6px; }
+.con-cita .sutta-card { position: relative; }
+.sutta-card > .cit-b { position: absolute; top: 9px; right: 42px; }
+.con-cita .sutta-card > .sutta-header .sutta-meta { padding-right: 36px; }
+.con-cita .sutta-footer :is(.share-btn, .copy-btn) { display: none; }   /* ya están en el menú; Kaccāyana conserva los suyos */
+.rs-sub .cit-b, .kanda-heading .cit-b, .rs-ir .cit-b { margin-left: 4px; }
+.cit-tip { position: fixed; z-index: 410; max-width: min(260px, calc(100vw - 16px)); padding: .35rem .6rem; font: 400 12px/1.35 var(--sans); color: var(--bg); background: var(--text); border-radius: 6px; pointer-events: none; }
+.cit-tip[hidden] { display: none; }
+.cit-m { position: absolute; z-index: 400; min-width: 236px; max-width: calc(100vw - 16px); padding: 5px; background: var(--bg2); border: 1px solid var(--border2); border-radius: 9px; box-shadow: 0 8px 28px rgba(0,0,0,.2); }
+.cit-m[hidden] { display: none; }
+.cit-m button { display: block; width: 100%; padding: 9px 11px; text-align: left; font: 500 14px/1.3 var(--sans); color: var(--text); background: none; border: 0; border-radius: 6px; cursor: pointer; }
+.cit-m button:hover, .cit-m button:focus { background: var(--bg3); }
+.cit-m button small { display: block; margin-top: 1px; font: 400 12px/1.35 var(--sans); color: var(--text2); }
+.cit-m button.ok { color: var(--accent); }
+.cit-voz { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (pointer: coarse) {
+  .cit-b { width: 44px; height: 44px; }
+  .sad-pasaje > .sad-concord .cit-b { margin: -12px 0 -12px 2px; }
+  .sutta-card > .cit-b { top: 2px; right: 36px; }
+  .con-cita .sutta-card > .sutta-header .sutta-meta { padding-right: 46px; }
+  .cit-m button { min-height: 46px; font-size: 15px; }
+}
+@media print { .cit-b, .cit-m, .cit-tip, .cit-voz { display: none !important; } .con-cita .sutta-card > .sutta-header .sutta-meta { padding-right: 0; } }

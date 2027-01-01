@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../../../assets/base.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../../assets/base.css?v=02653870" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../../../assets/pali.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../../assets/pali.css?v=02653870" rel="stylesheet"/>
 <style>
 /* Lo propio de la Suttamālā; los colores y las letras son los de base.css. */
 .sad-aviso{font:600 13px/1.45 var(--sans);color:var(--rakta);border:1px solid;border-radius:6px;padding:.5rem .8rem;margin:0 0 1rem}
@@ -59,7 +59,7 @@ abbr.hub-cita{text-decoration:none}
 @media print{.sad-aviso{display:none}}
 </style>
 <!-- cabecera:inicio -->
-<link href="../../../../assets/cabecera.css?v=38c3fd0c" rel="stylesheet"/>
+<link href="../../../../assets/cabecera.css?v=02653870" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <!-- seo:inicio -->
@@ -89,13 +89,13 @@ abbr.hub-cita{text-decoration:none}
 try{var _d=localStorage.getItem('pali_dark');
 if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}catch(e){}
-/* Lengua: la misma regla y la misma redirección que los capítulos. */
+/* Lengua: la misma regla que los capítulos (cabecera.guion_lengua). */
 function paliLang(){var g=null;
 try{g=localStorage.getItem('pali_lang');}catch(e){}
 if(g==='en'||g==='es')return g;
 var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\b/i.test(n)?'en':'es';}
-try{if(paliLang()==='es')location.replace('/saddaniti/s/898/'+location.hash)}catch(e){}</script>
+</script>
 <button id="dark-btn" type="button" aria-label="Dark mode" onclick="document.body.classList.toggle('dark');try{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}catch(e){}">◐</button>
 <a id="lang-btn" href="/saddaniti/s/898/" onclick="try{localStorage.setItem('pali_lang','es')}catch(e){};this.href='/saddaniti/s/898/'+location.hash">ES</a>
 <button aria-label="Back to top" id="top-btn" type="button" onclick="volverArriba()" title="Back to top">↑</button>
@@ -127,8 +127,8 @@ fetch('/api/preguntar?json=1',{redirect:'manual',credentials:'same-origin'})
 else{st.innerHTML='<a href="/api/preguntar">'+""+'</a>';}st.hidden=false;});})();
 </script>
 <!-- cabecera:inicio -->
-<script defer src="../../../../assets/cabecera.js?v=38c3fd0c"></script>
-<script defer src="../../../../assets/menus.js?v=38c3fd0c"></script>
+<script defer src="../../../../assets/cabecera.js?v=02653870"></script>
+<script defer src="../../../../assets/menus.js?v=02653870"></script>
 <!-- cabecera:fin -->
 </body>
 </html>

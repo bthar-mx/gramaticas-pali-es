@@ -211,6 +211,19 @@ enseña una llamada de nota en crudo; el aspecto está en `pali.css` y el
 comportamiento en `pali.js`. En los maestros de Saddanīti una nota puede llevar
 nombre (`[^saliṅga]`): el generador renumera entonces todas las del capítulo.
 
+**El botón «···», los enlaces y el índice por temas** (IEBH, 2027-01-01). En todos
+los capítulos de Saddanīti, Rūpasiddhi y su Ṭīkā, cada sutta y cada pasaje lleva
+un botón para citar, copiar y compartir: el marcado lo pone
+`herramientas/citar.py`; el menú está en `pali.js` y el aspecto en `pali.css`. El
+enlace de un pasaje de Saddanīti es la página y la línea de Smith
+(`#smith-99-12`). Kaccāyana conserva los botones del pie de la tarjeta. Un enlace
+compartido conserva su lengua: a quién se lleva a la otra lo decide
+`cabecera.guion_lengua`, y sólo desde las páginas de dos lenguas y una dirección.
+El índice lateral por temas lo pone `herramientas/indice_temas.py` en los
+capítulos de la Padamālā que tengan su lista en
+`docs/privado/saddaniti/indice-temas/` (por ahora, el V); los títulos son del
+IEBH y cada lista necesita su visto bueno.
+
 **La página de cada sutta** (etapa 2, 2026-10-08): `/s/N/` y `/en/s/N/`, 810
 páginas indexadas que escribe `herramientas/generar_hub.py` con el mismo
 análisis del markdown que los capítulos. «Ir a §» lleva ahí. **No llevan

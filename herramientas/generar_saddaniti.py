@@ -49,6 +49,8 @@ import unicodedata
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
+import citar
+import indice_temas
 import lectura
 import cabecera  # noqa: E402
 import generar_capitulo as GC  # noqa: E402
@@ -1040,8 +1042,7 @@ def capitulo(lengua, elems, notas, kacc, hay_otra):
     if hay_otra:
         alt = '<link href="{0}" hreflang="{1}" rel="alternate"/>'.format(otra_url, otra)
         lang_btn = boton_lengua(otra, otra_url)
-        lang_script = ("<script>try{{if(paliLang()==='{1}')location.replace('{0}'+location.hash)}}"
-                       "catch(e){{}}</script>").format(otra_url, otra)
+        lang_script = "<script>{0}</script>".format(cabecera.guion_lengua(lengua, otra_url))
     total = len(suttas)
     html = GC.PLANTILLA.format(
         lang=lengua, raiz=raiz, alt=alt, lang_btn=lang_btn, lang_script=lang_script,
@@ -1101,7 +1102,14 @@ antes(ev)}})})();
 </script>
 </body>""")
     html = cambiar(html, "</head>", CSS + "</head>")
-    return barra_comun(html, lengua, raiz, otra_url if hay_otra else None), r
+    html = barra_comun(html, lengua, raiz, otra_url if hay_otra else None)
+    temas = indice_temas.listas().get(CAPITULO["slug"]) if libro == "padamala" else None
+    if temas:
+        html = indice_temas.poner(html, lengua, temas)
+    html = citar.poner(html, lengua, "Aggavaṃsa, Saddanīti, {0}, {1}".format(nombre_libro if libro != "suttamala" else "Suttamālā", titulo),
+                       "/{0}saddaniti/{1}/{2}/".format("en/" if lengua == "en" else "", libro, CAPITULO["slug"]),
+                       VERSIONES[-1][0], borrador(lengua))
+    return html, r
 
 
 def borrador(lengua, cap=None):
@@ -1158,6 +1166,9 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         raiz=raiz, seccion=seccion, indice=indice,
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
+    g = cabecera.guion_lengua(lengua, otra_url) if otra_url else ""
+    if g and g not in html:             # portadas e introducciones; los capítulos ya lo traen
+        html = cambiar(html, "</head>", "<script>{0}</script>\n</head>".format(g))
     html = cabecera.insertar(html, "saddaniti", idioma=lengua, otra_url=otra_url, raiz=raiz)
     return lectura.poner(html, lengua)
 
@@ -1315,10 +1326,13 @@ def pagina_sutta(lengua, elems, notas, kacc, hay_otra, k, citas):
         lang=lengua, titulo=e("§{0} {1} · Saddanīti · {2}".format(n, s["pali"], HT["titulo_sitio"])),
         descripcion=e("§{0} {1} {2}".format(n, s["pali"], plano(s["tr"][0]["x"]))), raiz=raiz,
         v=cabecera.version_assets(), otra_lang=otra, otra_url=otra_url, otra_lang_may=otra.upper(),
+        guion_lengua=cabecera.guion_lengua(lengua, otra_url),
         tema=e(cabecera.TEXTOS[lengua]["tema"]), volver_inicio=e(HT["volver_inicio"]),
         cuerpo=cuerpo, copyright=t["credito"], preg_ok='""', preg_entrar='""')
     if not hay_otra:                    # sin la otra lengua no hay adónde redirigir
-        html, c1 = re.subn(r"try\{if\(paliLang\(\)===.*?catch\(e\)\{\}</script>", "</script>", html)
+        g = cabecera.guion_lengua(lengua, otra_url) + "</script>"
+        c1 = html.count(g)
+        html = html.replace(g, "</script>")
         html, c2 = re.subn(r'<a id="lang-btn".*?</a>\n', "", html)
         if (c1, c2) != (1, 1):
             raise Error("la plantilla de generar_hub.py ha cambiado")
@@ -1354,6 +1368,8 @@ if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark')}catch(e){}</script>
 <button id="dark-btn" type="button" onclick="document.body.classList.toggle('dark');try{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}catch(e){}">◐</button>
 """)
+    html = cambiar(html, "</head>", "<script>{0}</script>\n</head>".format(
+        cabecera.guion_lengua("es", "/en/saddaniti/suttamala/")))
     return barra_comun(html, "es", "../../", None, indice=True)
 
 
@@ -1511,6 +1527,18 @@ VERSIONES.append(
      "Corrections of form in the English of the Padamālā (chapters III, IV, V, VI, VIII, X, XI, "
      "XIII and XIV); on narrow screens, long chapter names no longer overflow the page, "
      "and on a phone the bar of the parts stays at the top when scrolling."))
+VERSIONES.append(
+    ("1.3", "2027-01-01",
+     "Diecisiete notas de la Suttamālā (capítulos XX–XXIII, XXV y XXVII) dicen ahora qué es incierto: "
+     "una lectura, un sentido o una cita sin localizar. Dos correcciones de términos en notas de la "
+     "Padamālā en español (capítulos V y X). En la página, cada sutta y cada pasaje lleva un botón para "
+     "citarlo, copiarlo o compartirlo; un enlace compartido conserva su lengua; y el índice lateral del "
+     "capítulo V de la Padamālā va por temas, con títulos del IEBH.",
+     "Seventeen notes of the Suttamālā (chapters XX–XXIII, XXV and XXVII) now say what is uncertain: "
+     "a reading, a sense or a quotation not located. Two corrections of terms in notes of the Spanish "
+     "Padamālā (chapters V and X). On the page, each sutta and each passage has a button to quote, copy "
+     "or share it; a shared link keeps its language; and the side list of chapter V of the Padamālā goes "
+     "by topics, with headings by the IEBH."))
 
 
 def fecha_larga(f, lengua):

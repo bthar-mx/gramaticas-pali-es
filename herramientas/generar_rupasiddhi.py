@@ -43,6 +43,7 @@ from collections import Counter
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
+import citar
 import lectura
 import cabecera  # noqa: E402
 import generar_capitulo as GC  # noqa: E402
@@ -723,8 +724,7 @@ def capitulo(cap, tipo, lengua, datos, otras):
     alt = lang_script = ""
     if hay_otra:
         alt = '<link href="{0}" hreflang="{1}" rel="alternate"/>'.format(otra_url, otra)
-        lang_script = ("<script>try{{if(paliLang()==='{1}')location.replace('{0}'+location.hash)}}"
-                       "catch(e){{}}</script>").format(otra_url, otra)
+        lang_script = "<script>{0}</script>".format(cabecera.guion_lengua(lengua, otra_url))
     lang_btn = boton_lengua(otra, otra_url)
     borr = not aprobado(cap["slug"], lengua)
     html = GC.PLANTILLA.format(
@@ -756,7 +756,10 @@ def capitulo(cap, tipo, lengua, datos, otras):
     html = cambiar(html, '<div class="page-hdr">', aviso + '<div class="page-hdr">')
     html = cambiar(html, "</head>", CSS + "</head>")
     cotejar(html, guia, cuerpo, corr, notas, "{0} {1} {2}".format(cap["slug"], tipo, lengua), tipo == "tika")
-    return barra_comun(html, lengua, raiz, otra_url), total, len(notas), borr
+    html = citar.poner(barra_comun(html, lengua, raiz, otra_url), lengua, "Buddhappiya, {0}, {1}".format(obra, titulo),
+                       "/{0}rupasiddhi/{1}{2}/".format("en/" if lengua == "en" else "", sub_t, cap["slug"]),
+                       VERSIONES[-1][0], borr)
+    return html, total, len(notas), borr
 
 
 def cotejar(html, guia, cuerpo, corr, notas, quien, tika):
@@ -806,6 +809,9 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         raiz=raiz, seccion="rupasiddhi", indice=indice,
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
+    g = cabecera.guion_lengua(lengua, otra_url) if otra_url else ""
+    if g and g not in html:             # portadas e introducciones; los capítulos ya lo traen
+        html = cambiar(html, "</head>", "<script>{0}</script>\n</head>".format(g))
     html = cabecera.insertar(html, "rupasiddhi", idioma=lengua, otra_url=otra_url, raiz=raiz)
     return lectura.poner(html, lengua)
 
@@ -967,6 +973,15 @@ def primera_version():
 
 VERSIONES = [
     primera_version(),
+    ("1.1", "2027-01-01",
+     "Tres notas, dos de la Ṭīkā (Taddhita y Ākhyāta) y una de Kibbidhāna (Rū. §671), dicen ahora qué es "
+     "incierto. Puestas al día la nota 2 y §5 de la introducción, sobre el cotejo del texto de la Ṭīkā, y "
+     "la nota 47 del inglés de Rū. §651–§684. En la página, cada sutta y cada pasaje lleva un botón para "
+     "citarlo, copiarlo o compartirlo, y un enlace compartido conserva su lengua.",
+     "Three notes, two of the Ṭīkā (Taddhita and Ākhyāta) and one of Kibbidhāna (Rū. §671), now say what "
+     "is uncertain. Note 2 and §5 of the introduction, on how the text of the Ṭīkā was compared, and note "
+     "47 of the English of Rū. §651–§684 are brought up to date. On the page, each sutta and each passage "
+     "has a button to quote, copy or share it, and a shared link keeps its language."),
 ]
 
 

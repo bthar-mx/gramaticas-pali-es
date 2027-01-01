@@ -595,14 +595,14 @@ PAGINA = """<!DOCTYPE html>
 try{{var _d=localStorage.getItem('pali_dark');
 if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))
 document.body.classList.add('dark');}}catch(e){{}}
-/* Lengua: la misma regla y la misma redirección que los capítulos y las
-   páginas de sutta; la búsqueda (?q=) viaja con ella. */
+/* Lengua: la misma regla que los capítulos y las páginas de sutta
+   (cabecera.guion_lengua); la búsqueda (?q=) viaja con ella. */
 function paliLang(){{var g=null;
 try{{g=localStorage.getItem('pali_lang');}}catch(e){{}}
 if(g==='en'||g==='es')return g;
 var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\\b/i.test(n)?'en':'es';}}
-try{{if(paliLang()==='{otra_lang}')location.replace('{otra_url}'+location.search+location.hash)}}catch(e){{}}</script>
+{guion_lengua}</script>
 <button id="dark-btn" type="button" aria-label="{tema}" onclick="document.body.classList.toggle('dark');try{{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}}catch(e){{}}">◐</button>
 <a id="lang-btn" href="{otra_url}" onclick="try{{localStorage.setItem('pali_lang','{otra_lang}')}}catch(e){{}};this.href='{otra_url}'+location.search+location.hash">{otra_lang_may}</a>
 <main class="busca" id="busca" data-indice="{raiz}assets/busqueda-{lang}.json?v={vi}" data-textos="{textos}">
@@ -643,7 +643,8 @@ def pagina(lengua, v_indice, n_suttas):
         lang=lengua, raiz=raiz, v=cabecera.version_assets(), vi=v_indice,
         vb=huella(buscar_js) if os.path.exists(buscar_js) else "0",
         titulo_pagina=H.escape(t["titulo_pagina"]), descripcion=H.escape(t["descripcion"]),
-        otra_lang=otra, otra_url=otra_url, otra_lang_may=otra.upper(),
+        otra_lang=otra, otra_url=otra_url,
+        guion_lengua=cabecera.guion_lengua(lengua, otra_url, True), otra_lang_may=otra.upper(),
         tema=H.escape(t["tema"]), titulo=H.escape(t["titulo"]),
         intro=H.escape(t["intro"].format(n=n_suttas)),
         etiqueta=H.escape(t["etiqueta"]), boton=H.escape(t["boton"]),

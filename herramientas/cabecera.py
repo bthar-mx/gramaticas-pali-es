@@ -214,6 +214,22 @@ ARCHIVOS_VERSION = ("base.css", "recursos.css", "pali.css", "pali.js",
                     "cabecera.css", "cabecera.js", "menus.js")
 
 
+def guion_lengua(lengua, otra_url, busqueda=False):
+    """El guion que lleva a la otra lengua. Un enlace compartido conserva la suya (IEBH,
+    2027-01-01): una página inglesa no redirige nunca, y una española lleva a la inglesa
+    sólo a quien llega desde una de las páginas de dos lenguas y una dirección (portada,
+    índice de Kaccāyana, Recursos, guía de las clases) leyendo en inglés. Ahí manda la
+    elección guardada; si no la hay, el ?lang= de esa página; si no, la lengua del
+    navegador."""
+    if lengua == "en":
+        return ""
+    return ("try{var _r=document.referrer?new URL(document.referrer):null,_g=localStorage.getItem('pali_lang'),"
+            "_q=_r&&/[?&]lang=(en|es)(&|$)/.exec(_r.search);"
+            "if(_r&&_r.origin===location.origin&&/^\\/(index\\.html|(kaccayana|guia-clases)\\/(index\\.html)?|recursos\\/.*)?$/"
+            ".test(_r.pathname)&&(_g||(_q&&_q[1])||(/^en/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'en':'es'))==='en')"
+            "location.replace('" + otra_url + "'" + ("+location.search" if busqueda else "") + "+location.hash)}catch(e){}")
+
+
 def version_assets():
     """Huella de los estilos y la lógica compartidos, para el ?v= que
     invalida la caché al cambiarlos. Una sola para todo el sitio."""
