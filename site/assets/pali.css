@@ -744,7 +744,7 @@ body.dark .pali-block strong { color: var(--haritala); }
 
 /* Prevent horizontal scroll */
 html { overflow-x: hidden; }
-body, #main { overflow-x: hidden; }
+body, #main { overflow-x: hidden; overflow-x: clip; }  /* clip: la barra de partes sigue arriba al desplazar (2027-01-01) */
 .nav-tip-box { max-width: min(280px, 80vw); white-space: normal; }
 .tip-box { max-width: min(200px, 70vw); white-space: normal; }
 .ref-tip-box { max-width: min(180px, 70vw); white-space: normal; }
@@ -860,6 +860,18 @@ body.dark .chapter-end-es { color: #C9C2B0; }
   flex: 1; text-align: center;
 }
 .chapter-nav-label { font-size: 10px; display: block; color: var(--text3); margin-bottom: 2px; }
+/* Nombres largos (Saddanīti, Rūpasiddhi, 2027-01-01): el botón no sale de la caja;
+   el texto se parte dentro de él, y el de «siguiente» se alinea a la derecha. */
+.chapter-nav-btn { min-width: 0; max-width: 38%; line-height: 1.3; }
+.chapter-nav-btn > span { min-width: 0; overflow-wrap: anywhere; }
+.chapter-nav-btn:last-child { text-align: right; }
+.chapter-nav-title { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .chapter-nav { flex-wrap: wrap; }
+  .chapter-nav-title { order: -1; flex: 1 1 100%; }
+  .chapter-nav-btn { flex: 1 1 0; max-width: none; }
+  .chapter-nav-btn:last-child { justify-content: flex-end; }
+}
 
 /* EPUB export button */
 .epub-btn {

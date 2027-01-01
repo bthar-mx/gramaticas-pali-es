@@ -154,8 +154,8 @@ header.cab {
 .cab .cab-tema[aria-pressed="true"] .cab-ico-luna { display: none; }
 .cab button.cab-menu { display: none; order: 4; }
 
-/* ── Entre 761 y 1000 px: lo mismo, más apretado ─────────────────── */
-@media (max-width: 1000px) {
+/* ── Entre 1001 y 1180 px: lo mismo, más apretado ────────────────── */
+@media (max-width: 1180px) {
   .cab-in { padding: 0 16px; gap: 0 12px; }
   .cab-nombre { font-size: 19px; }
   .cab a.cab-enlace { padding: 0 6px; font-size: 14.5px; }
@@ -170,10 +170,12 @@ header.cab {
   .cab-nombre { font-size: 17px; }
 }
 
-/* ── Teléfono (≤ 760 px): la navegación, al botón de menú ─────────
+/* ── Teléfono y tableta (≤ 1000 px; antes 760, pero con Saddanīti y
+   Rūpasiddhi la barra ya no cabía a 820 px, 2027-01-01): la navegación,
+   al botón de menú ─────────
    La caja del § se queda a la vista. Sin JavaScript el menú no se
    puede abrir, de modo que entonces el panel va abierto, en su fila. */
-@media (max-width: 760px) {
+@media (max-width: 1000px) {
   .cab-in { padding: 0 16px; gap: 0 8px; }
   .cab-marca { gap: 8px; }
   .cab .cab-marca .marca-arbol { width: 26px; height: 26px; }
@@ -209,7 +211,7 @@ header.cab {
 }
 /* Dianas de 44 px de verdad (lo de dentro del borde, no el borde) en el
    teléfono y en cualquier pantalla táctil. */
-@media (max-width: 760px), (pointer: coarse) {
+@media (max-width: 1000px), (pointer: coarse) {
   .cab-ir { height: 46px; }
   .cab input.cab-ir-n { height: 44px; }
   .cab-lengua, .cab-js .cab-lengua { height: 46px; }

@@ -3,7 +3,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../assets/base.css?v=00f18def" rel="stylesheet"/>
+<link href="../assets/base.css?v=d0b86f77" rel="stylesheet"/>
 <!-- cabecera:fin -->
 <style>
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 var(--serif)}
@@ -16,9 +16,9 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .rs-libro h2{font:700 1.5rem var(--serif);margin:1.8rem 0 .4rem}
 .obra-version{font:400 .9rem var(--sans);color:var(--text3);margin:-.6rem 0 1rem}.obra-version a{color:inherit}.obra-versiones{font:400 .95rem/1.5 var(--sans);color:var(--text2);padding-left:1.2em}
 .rs-caps{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
-.rs-caps>li{border-bottom:1px solid var(--border);display:grid;grid-template-columns:2.4em 1fr auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem}
+.rs-caps>li{border-bottom:1px solid var(--border);display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem}
 .rs-caps .n{font:600 13px var(--sans);color:var(--text2)}
-.rs-caps .p{font-size:1.1rem}
+.rs-caps .p{font-size:1.1rem;overflow-wrap:anywhere}
 .rs-caps .t{grid-column:2;font:13.5px var(--sans);color:var(--text2)}
 .rs-caps .l{grid-row:1;grid-column:3;font:600 13px var(--sans);white-space:nowrap}
 .rs-caps .l a{color:var(--accent);text-decoration:none;margin-left:.8rem}
@@ -27,9 +27,9 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .rs-caps .e.b{color:var(--rakta)}
 .rs-libro .mas{font:15px var(--sans)}.rs-libro .mas a{color:var(--accent)}
 #dark-btn{display:none}
-@media (max-width:600px){.rs-caps>li{grid-template-columns:2em 1fr}.rs-caps .l{grid-row:auto;grid-column:2}.rs-caps .l a:first-child{margin-left:0}}
+@media (max-width:600px){.rs-caps>li{grid-template-columns:2em minmax(0,1fr)}.rs-caps .l{grid-row:auto;grid-column:2}.rs-caps .l a:first-child{margin-left:0}}
 </style><!-- cabecera:inicio -->
-<link href="../assets/cabecera.css?v=00f18def" rel="stylesheet"/>
+<link href="../assets/cabecera.css?v=d0b86f77" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <style id="rs-menu-css">
@@ -65,7 +65,7 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .cab .rs-m-sin span{font:400 12px var(--sans);margin-left:6px}
 .cab .rs-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
 .cab .rs-m-nota a{color:var(--accent)}
-@media (max-width:760px){
+@media (max-width:1000px){
  .cab-js .cab .rs-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
  .cab-js .cab .rs-m>a.cab-enlace{flex:1;border-bottom:0}
  .cab-js .cab button.rs-m-b{width:48px;min-height:48px;font-size:15px}
@@ -102,7 +102,7 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 <script>try{var _d=localStorage.getItem('pali_dark');if(_d==='1'||(_d===null&&matchMedia('(prefers-color-scheme: dark)').matches))document.body.classList.add('dark')}catch(e){}</script><button id="dark-btn" type="button" onclick="document.body.classList.toggle('dark');try{localStorage.setItem('pali_dark',document.body.classList.contains('dark')?'1':'0')}catch(e){}">◐</button><span hidden><a href="/en/rupasiddhi/" id="lang-btn" onclick="try{localStorage.setItem('pali_lang','en')}catch(e){};this.href='/en/rupasiddhi/'+location.hash">EN</a></span>
 <main class="rs-libro"><h1>Padarūpasiddhi y su Ṭīkā</h1><p class="autor">de Buddhappiya (siglos XII–XIII)</p><p class="obra-version">Versión 1.0 · <time datetime="2027-01-01">1 de enero de 2027</time> · <a href="#versiones">Cambios</a></p><p class="intro">Traducción de Padarūpasiddhi, la gramática pāḷi de Buddhappiya, y de su Ṭīkā, capítulo por capítulo, con los mismos números y enlaces de una a otra. Se traduce primero al inglés y después al español.</p><p class="mas"><a href="introduccion/">Introducción a la traducción →</a></p><h2>Los siete capítulos</h2><ul class="rs-caps"><li><span class="n">1</span><span class="p" lang="pi">Sandhikaṇḍa</span><span class="l"><a href="../rupasiddhi/sandhi/">Texto</a><a href="../rupasiddhi/tika/sandhi/">Ṭīkā</a></span><span class="t">Combinación eufónica · §1–§59</span></li><li><span class="n">2</span><span class="p" lang="pi">Nāmakaṇḍa</span><span class="l"><a href="../rupasiddhi/nama/">Texto</a><a href="../rupasiddhi/tika/nama/">Ṭīkā</a></span><span class="t">El nombre, con los prefijos y las partículas · §60–§282</span></li><li><span class="n">3</span><span class="p" lang="pi">Kārakakaṇḍa</span><span class="l"><a href="../rupasiddhi/karaka/">Texto</a><a href="../rupasiddhi/tika/karaka/">Ṭīkā</a></span><span class="t">Los <i>kāraka</i> y los significados de las inflexiones · §283–§329</span></li><li><span class="n">4</span><span class="p" lang="pi">Samāsakaṇḍa</span><span class="l"><a href="../rupasiddhi/samasa/">Texto</a><a href="../rupasiddhi/tika/samasa/">Ṭīkā</a></span><span class="t">Compuestos · §330–§360</span></li><li><span class="n">5</span><span class="p" lang="pi">Taddhitakaṇḍa</span><span class="l"><a href="../rupasiddhi/taddhita/">Texto</a><a href="../rupasiddhi/tika/taddhita/">Ṭīkā</a></span><span class="t">Derivados secundarios · §361–§423</span></li><li><span class="n">6</span><span class="p" lang="pi">Ākhyātakaṇḍa</span><span class="l"><a href="../rupasiddhi/akhyata/">Texto</a><a href="../rupasiddhi/tika/akhyata/">Ṭīkā</a></span><span class="t">El verbo · §424–§544</span></li><li><span class="n">7</span><span class="p" lang="pi">Kibbidhānakaṇḍa</span><span class="l"><a href="../rupasiddhi/kibbidhana/">Texto</a><a href="../rupasiddhi/tika/kibbidhana/">Ṭīkā</a></span><span class="t">Derivados primarios · §545–§684</span></li></ul><h2 id="versiones">Versiones</h2><ul class="obra-versiones"><li><b>1.0</b> · <time datetime="2027-01-01">1 de enero de 2027</time>: Primera versión publicada: la obra entera, con la introducción y los siete capítulos, cada uno con su Ṭīkā, en español y en inglés.</li></ul></main>
 <!-- cabecera:inicio -->
-<script defer src="../assets/cabecera.js?v=00f18def"></script>
+<script defer src="../assets/cabecera.js?v=d0b86f77"></script>
 <!-- cabecera:fin -->
 <script>(function(){var m=document.querySelector('.rs-m');if(!m)return;var b=m.querySelector('.rs-m-b');
 b.addEventListener('click',function(ev){ev.stopPropagation();var a=!m.classList.contains('abierto');

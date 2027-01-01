@@ -388,7 +388,8 @@ def para_el_sitio(texto, ruta):
         texto = texto.replace('<meta content="noindex, nofollow" name="robots"/>\n', "")
         texto = texto.replace('<meta content="noindex, nofollow" name="robots"/>', "")
         texto = texto.replace("<meta name=robots content=noindex>", "")   # la tabla general
-    prohibido = ["Vista previa privada", "Private preview", "file://", "docs/privado", "DUDA"]
+    prohibido = ["Vista previa privada", "Private preview", "file://", "docs/privado", "DUDA",
+                 "Documento privado", "no publicar antes", "Private document"]
     if not publico("padamala"):
         prohibido.append("saddaniti/padamala/")
     if not publico("introduccion"):
@@ -1060,6 +1061,9 @@ def capitulo(lengua, elems, notas, kacc, hay_otra):
         # sin suttas numerados: se cuentan los pasajes
         np = sum(1 for x in elems if x["t"] == "p" and (x["pi"] or x["tr"]))
         html = cambiar(html, " · 0 suttas · ", " · {0} · ".format(t["pasajes"].format(np)))
+        if not ngrandes:        # «84 pasajes · 0 secciones» → «84 pasajes»
+            html = html.replace(" · {0} · 0 {1}".format(t["pasajes"].format(np), L["secciones"][1]),
+                                " · {0}".format(t["pasajes"].format(np)), 1)
         html = cambiar(html, " · 0 suttas (§–§).", " · {0}.".format(t["pasajes"].format(np)))
         html = re.sub(r'<span class="done-count".*?</span>\n', "", html, count=1)
         html = cambiar(html, "</head>", "<style>#pbadge{display:none}</style></head>")
@@ -1176,7 +1180,7 @@ MENU_CSS = """<style id="sad-menu-css">
 .cab .sad-m-sin span{font:400 12px var(--sans);margin-left:6px}
 .cab .sad-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
 .cab .sad-m-nota a{color:var(--accent)}
-@media (max-width:760px){
+@media (max-width:1000px){
  .cab-js .cab .sad-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
  .cab-js .cab .sad-m>a.cab-enlace{flex:1;border-bottom:0}
  .cab-js .cab button.sad-m-b{width:48px;min-height:48px;font-size:15px}
@@ -1379,6 +1383,8 @@ def pagina_indice(suttas):
     tema, y los enlaces a las páginas de los suttas ya traducidos."""
     html = open(os.path.join(FUENTE, "indice", "indice-suttamala.html"), encoding="utf-8").read()
     html = html.replace("https://gramaticas.buddha-dhamma.net/s/", "../../s/")
+    # el aviso de documento privado del índice aprobado ya no vale: está publicado (2027-01-01)
+    html = re.sub(r'<p class="aviso">Documento privado[^<]*</p>\n?', "", html)
     html = cambiar(html, "<h1>Saddanīti, Suttamālā: índice</h1>",
                    '<h1>Saddanīti, Suttamālā: índice</h1>\n<p class="sad-num" style="font-size:.95em;'
                    'color:var(--text2,#666)">{0}</p>'.format(T["es"]["numeracion"]))
@@ -1444,10 +1450,10 @@ main.sad-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .sad-libro .desc{color:var(--text2);font:14px/1.5 var(--sans);margin:0 0 .6rem}
 .sad-caps{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
 .sad-caps>li{border-bottom:1px solid var(--border)}
-.sad-caps>li>a{display:grid;grid-template-columns:4.2em 1fr auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem;color:var(--text);text-decoration:none}
+.sad-caps>li>a{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem;color:var(--text);text-decoration:none}
 .sad-caps>li>a:hover{background:var(--accent-bg)}
 .sad-caps .n{font:600 13px var(--sans);color:var(--text2)}
-.sad-caps .p{font-size:1.1rem}
+.sad-caps .p{font-size:1.1rem;overflow-wrap:anywhere}
 .sad-caps .t{grid-column:2;font:13.5px var(--sans);color:var(--text2)}
 .sad-caps .e{grid-row:1;grid-column:3;font:600 11px var(--sans);text-transform:uppercase;letter-spacing:.03em}
 .sad-caps .e.ok{color:var(--marakata)}.sad-caps .e.b{color:var(--rakta)}
@@ -1456,7 +1462,7 @@ main.sad-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .sad-libro .mas{font:14px var(--sans)}
 .sad-libro .mas a{color:var(--accent)}
 #dark-btn{display:none}
-@media (max-width:600px){.sad-caps>li>a{grid-template-columns:3.4em 1fr}.sad-caps .e{grid-row:auto;grid-column:2}.sad-cuad{margin-left:3.8em}}
+@media (max-width:600px){.sad-caps>li>a{grid-template-columns:3.4em minmax(0,1fr)}.sad-caps .e{grid-row:auto;grid-column:2}.sad-cuad{margin-left:3.8em}}
 </style>"""
 
 
@@ -1547,6 +1553,14 @@ def version_padamala_en():
 
 if version_padamala_en():
     VERSIONES.append(version_padamala_en())
+VERSIONES.append(
+    ("1.2", "2027-01-01",
+     "Correcciones de forma en el inglés de la Padamālā (capítulos III, IV, V, VI, VIII, X, XI, "
+     "XIII y XIV); en pantallas estrechas, los nombres largos de los capítulos ya no desbordan la página, "
+     "y en el teléfono la barra de las partes queda arriba al desplazarse.",
+     "Corrections of form in the English of the Padamālā (chapters III, IV, V, VI, VIII, X, XI, "
+     "XIII and XIV); on narrow screens, long chapter names no longer overflow the page, "
+     "and on a phone the bar of the parts stays at the top when scrolling."))
 
 
 def fecha_larga(f, lengua):

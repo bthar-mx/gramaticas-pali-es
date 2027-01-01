@@ -901,9 +901,9 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .rs-libro h2{font:700 1.5rem var(--serif);margin:1.8rem 0 .4rem}
 .obra-version{font:400 .9rem var(--sans);color:var(--text3);margin:-.6rem 0 1rem}.obra-version a{color:inherit}.obra-versiones{font:400 .95rem/1.5 var(--sans);color:var(--text2);padding-left:1.2em}
 .rs-caps{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
-.rs-caps>li{border-bottom:1px solid var(--border);display:grid;grid-template-columns:2.4em 1fr auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem}
+.rs-caps>li{border-bottom:1px solid var(--border);display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding:.55rem .4rem}
 .rs-caps .n{font:600 13px var(--sans);color:var(--text2)}
-.rs-caps .p{font-size:1.1rem}
+.rs-caps .p{font-size:1.1rem;overflow-wrap:anywhere}
 .rs-caps .t{grid-column:2;font:13.5px var(--sans);color:var(--text2)}
 .rs-caps .l{grid-row:1;grid-column:3;font:600 13px var(--sans);white-space:nowrap}
 .rs-caps .l a{color:var(--accent);text-decoration:none;margin-left:.8rem}
@@ -912,7 +912,7 @@ main.rs-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 .rs-caps .e.b{color:var(--rakta)}
 .rs-libro .mas{font:15px var(--sans)}.rs-libro .mas a{color:var(--accent)}
 #dark-btn{display:none}
-@media (max-width:600px){.rs-caps>li{grid-template-columns:2em 1fr}.rs-caps .l{grid-row:auto;grid-column:2}.rs-caps .l a:first-child{margin-left:0}}
+@media (max-width:600px){.rs-caps>li{grid-template-columns:2em minmax(0,1fr)}.rs-caps .l{grid-row:auto;grid-column:2}.rs-caps .l a:first-child{margin-left:0}}
 </style>"""
 
 INTRO_CSS = """<style>

@@ -317,8 +317,8 @@ EN = {
     "Traducción de Padamālā, la serie de las formas, y de Suttamālā, la "
     "parte de los aforismos, con ayuda del nissaya de Sayadaw U Budh.":
         "By Aggavaṃsa (12th century). The most extensive of the Pāḷi "
-        "grammars. Translation of Padamālā, the series of forms (in Spanish "
-        "for now), and of Suttamālā, the part with the aphorisms, with the "
+        "grammars. Translation of Padamālā, the series of forms, and of "
+        "Suttamālā, the part with the aphorisms, with the "
         "help of Sayadaw U Budh's nissaya.",
     "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
     "gramática de Moggallāna.":
