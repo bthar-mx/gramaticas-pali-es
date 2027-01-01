@@ -1425,13 +1425,13 @@ def render(cap, meta, notas):
     import cabecera
     pagina = cabecera.insertar(pagina, "capitulo", idioma=L["lang"],
                                otra_url=alt_url, raiz=raiz)
-    # El botón «···» de cada sutta (IEBH, 2027-01-01). El crédito es el del pie.
+    # El botón «···» de cada sutta (IEBH, 2027-01-01).
     import citar
     return citar.poner(
         pagina, L["lang"], "{0}, {1}".format(
             meta["obra"], re.sub(r"^(\d+)-", r"\1. ", meta["titulo_pali"])),
         "/{0}{1}/{2}/".format("en/" if es_en else "", meta["obra_slug"], meta["slug"]),
-        datos_version(meta)[0], traductor="Bhikkhu Nandisena (IEBH)")
+        datos_version(meta)[0])
 
 
 def ruta_salida(meta, idioma=None):

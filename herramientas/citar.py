@@ -17,9 +17,9 @@ import re
 
 BASE = "https://gramaticas.buddha-dhamma.net"
 T = {"es": dict(pasaje="Citar, copiar o compartir este pasaje", sutta="Citar, copiar o compartir este sutta",
-                trad="Traducción: {2}, versión {0}{1}.", borr=" (borrador)"),
+                trad="Traducción: Bhikkhu Nandisena (IEBH), versión {0}{1}.", borr=" (borrador)"),
      "en": dict(pasaje="Quote, copy or share this passage", sutta="Quote, copy or share this sutta",
-                trad="Translation: {2}, version {0}{1}.", borr=" (draft)")}
+                trad="Translation: Bhikkhu Nandisena (IEBH), version {0}{1}.", borr=" (draft)")}
 ICO = ('<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4.5" cy="10" r="1.6"/>'
        '<circle cx="10" cy="10" r="1.6"/><circle cx="15.5" cy="10" r="1.6"/></svg>')
 
@@ -35,7 +35,7 @@ def _boton(lengua, que, ancla, ref):
             'aria-label="{0}: {1}" data-tip="{0}" data-a="{2}" data-ref="{1}">{3}</button>').format(t, r, ancla, ICO)
 
 
-def poner(html, lengua, obra, url, version, borrador=False, traductor="IEBH"):
+def poner(html, lengua, obra, url, version, borrador=False):
     """obra: «Aggavaṃsa, Saddanīti, Padamālā, V. …»; url: «/en/saddaniti/…/»."""
     i = html.index("</head>")
     cab, c = html[:i], html[i:]
@@ -119,6 +119,6 @@ def poner(html, lengua, obra, url, version, borrador=False, traductor="IEBH"):
     if not vistos:
         raise ValueError("citar: capítulo sin pasajes ni suttas")
     t = T[lengua]
-    cita = {"obra": obra, "trad": t["trad"].format(version, t["borr"] if borrador else "", traductor), "url": BASE + url}
+    cita = {"obra": obra, "trad": t["trad"].format(version, t["borr"] if borrador else ""), "url": BASE + url}
     f = n.rindex("<script")              # antes del último guion de la página; pali.js lo lee al pulsar
     return cab + n[:f] + "<script>window.CITA=" + json.dumps(cita, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n" + n[f:]

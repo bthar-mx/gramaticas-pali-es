@@ -216,8 +216,8 @@ los capítulos de Kaccāyana, Rūpasiddhi, su Ṭīkā y Saddanīti, cada sutta 
 pasaje lleva un botón para citar, copiar y compartir: el marcado lo pone
 `herramientas/citar.py`; el menú está en `pali.js` y el aspecto en `pali.css`. El
 enlace de un pasaje de Saddanīti es la página y la línea de Smith
-(`#smith-99-12`). En Kaccāyana la cita acredita la traducción como el pie de sus
-páginas: Bhikkhu Nandisena (IEBH). Un enlace
+(`#smith-99-12`). La cita acredita la traducción, en todas las obras, a
+«Bhikkhu Nandisena (IEBH)» (decisión del IEBH; sólo la cita, no los pies). Un enlace
 compartido conserva su lengua: a quién se lleva a la otra lo decide
 `cabecera.guion_lengua`, y sólo desde las páginas de dos lenguas y una dirección.
 El índice lateral por temas lo pone `herramientas/indice_temas.py` en los
