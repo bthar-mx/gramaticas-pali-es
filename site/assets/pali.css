@@ -1393,3 +1393,136 @@ body.dark .sutta-concord { color: #D2CBB8; }
   .busca { padding: 1.2rem 16px 3rem; }
   .busca-fila button { flex: 1 1 100%; }
 }
+
+/* ══ Rediseño de la portada y de los capítulos, aprobado por el IEBH el 2027-01-01 ══ */
+
+/* 1. Portada: las tres obras, con la misma caja */
+.ini-obra + .ini-obra { margin-top: 16px; }
+.ini-obra-d a { color: var(--accent); white-space: nowrap; }
+.ini-estado .borrador { margin-left: .4em; }
+.ini .ini-libro { font: 700 18px/1.3 var(--display); margin: .35rem 0 -.35rem; }
+.ini-libro a { color: var(--text); text-decoration: none; }
+.ini-libro a:hover { color: var(--accent); }
+.ini-libro > span { font: 400 14px/1.3 var(--sans); color: var(--text2); margin-left: .35em; }
+.ini-caps > li { display: flex; }
+.ini-caps > li > * { flex: 1 1 auto; min-width: 0; }
+.ini-caps.n1 { grid-template-columns: 1fr; }
+.ini-cap.ancha { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.ini-cap.ancha .ini-cap-r { margin-left: auto; }
+/* capítulo con su Ṭīkā: dos enlaces en una celda */
+.ini-cap-doble { display: flex; flex-direction: column; background: var(--bg3); border: 1px solid var(--border2); border-radius: var(--r); overflow: hidden; }
+.ini-cap-doble .ini-cap { flex: 1; border: 0; border-radius: 0; background: none; }
+.ini-cap-doble .ini-cap:hover { background: var(--accent-bg); }
+.ini-tika { display: flex; align-items: center; min-height: 34px; padding: 0 12px; border-top: 1px solid var(--border); font: 500 14px/1 var(--sans); color: var(--accent); text-decoration: none; }
+.ini-tika:hover { background: var(--accent-bg); }
+.ini-cap:focus-visible, .ini-tika:focus-visible { outline: 2px solid var(--accent-mid); outline-offset: -2px; }
+@media (pointer: coarse), (max-width: 760px) { .ini-tika { min-height: 44px; } }
+@media (min-width: 1040px) {
+  .ini-caps.n7 { grid-template-columns: repeat(7, 1fr); }
+  .ini-caps.n8 { grid-template-columns: repeat(8, 1fr); }
+  .ini-caps.n9 { grid-template-columns: repeat(9, 1fr); gap: 8px; }
+  .n8 .ini-cap, .n9 .ini-cap { padding-left: 9px; padding-right: 6px; }
+  .n9 .ini-cap-t { font-size: 17.5px; }
+  .n9 .ini-cap-r { font-size: 12.5px; letter-spacing: -.01em; }
+}
+@media (max-width: 760px) {
+  .ini-caps { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ini .ini-obra h3 { font-size: 26px; }
+  .ini-cap { padding: 8px 10px; }
+  .ini-cap.ancha .ini-cap-r { margin-left: 0; }
+}
+.ini-previstas { margin: 16px 2px 0; color: var(--text2); line-height: 1.6; }
+.ini-previstas b { font-weight: 600; color: var(--text); }
+
+/* 3. Capítulos: los botones de capítulo y un solo menú */
+.chapter-nav.fina { padding: 0; background: none; border: 0; margin: 1.25rem 0; justify-content: space-between; }
+.chapter-nav.fina .chapter-nav-title { font: 13px/1.3 var(--sans); }
+.chapter-nav.fina .chapter-nav-btn { min-height: 44px; background: var(--bg2); }
+.cap-barra {
+  position: sticky; top: var(--cabecera-h, 0px); z-index: 40;
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 1rem; padding: 5px 6px 5px 14px;
+  background: var(--bg2); border: 1px solid var(--border); border-radius: 10px;
+}
+.cap-barra .toc-burger { margin: 0 0 0 -8px; min-width: 44px; min-height: 40px; }
+.cap-donde { flex: 1 1 auto; min-width: 0; font: 400 16px/1.3 var(--serif); color: var(--text2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cap-filtro { flex: none; min-height: 32px; padding: 0 10px; border: 1px solid var(--accent-mid); border-radius: 100px; background: var(--accent-bg); color: var(--accent); font: 500 13px/1 var(--sans); cursor: pointer; }
+.cap-filtro[hidden] { display: none; }
+.cap-menu { flex: none; position: relative; }
+.cap-menu > summary {
+  display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+  border: 1px solid var(--border2); border-radius: 8px; background: var(--bg2);
+  font: 500 14.5px/1 var(--sans); color: var(--accent); cursor: pointer; list-style: none;
+}
+.cap-menu > summary::-webkit-details-marker { display: none; }
+.cap-menu > summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 1.6px 1.6px 0; transform: rotate(45deg); }
+.cap-menu[open] > summary::after { margin-top: 4px; transform: rotate(225deg); }
+.cap-menu > summary:hover, .cap-menu[open] > summary { background: var(--accent-bg); }
+.cap-menu :focus-visible, .cap-filtro:focus-visible { outline: 2px solid var(--accent-mid); outline-offset: 2px; }
+.cap-panel {
+  position: absolute; right: -7px; top: calc(100% + 10px);
+  width: min(23rem, calc(100vw - 32px));
+  max-height: calc(100vh - var(--cabecera-h, 0px) - 72px); max-height: calc(100dvh - var(--cabecera-h, 0px) - 72px);
+  overflow-y: auto; overscroll-behavior: contain;
+  padding: 14px 16px 16px; background: var(--bg2); color: var(--text);
+  border: 1px solid var(--border2); border-radius: 10px; box-shadow: 0 10px 28px rgba(0,0,0,.16);
+}
+.cap-fila { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-top: 1px solid var(--border); }
+.cap-fila.dos > * { flex: 1 1 0; justify-content: center; }
+.cap-fila > .cap-rot { flex: 1; font: 14.5px/1.3 var(--sans); color: var(--text); }
+.cap-panel .search-wrap { margin: 0 0 12px; }
+.cap-panel .search-input { min-height: 44px; font-size: 16px; background: var(--bg3); }
+.cap-panel .search-icon { top: 22px; }
+.cap-panel #search-count { font: 13px/1.3 var(--sans); color: var(--text2); }
+.cap-panel #search-count:empty { display: none; }
+.cap-panel .ctrl-btn, .cap-panel .epub-btn { min-height: 44px; padding: 0 12px; margin: 0; border: 1px solid var(--border2); border-radius: 8px; background: transparent; font: 500 14.5px/1 var(--sans); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; }
+.cap-panel .ctrl-btn:hover, .cap-panel .epub-btn:hover { background: var(--accent-bg); }
+.cap-panel #font-lbl { font: 14px/1 var(--sans); min-width: 44px; color: var(--text2); }
+.cap-panel .done-count { margin: 0; padding: 0; border: 0; background: none; font: 14.5px/1.3 var(--sans); color: var(--text); }
+.cap-partes { border-top: 1px solid var(--border); padding-top: 12px; }
+.cap-partes-r { margin: 0 0 6px; font: 500 13px/1.3 var(--sans); color: var(--text2); }
+.cap-parte, .cap-parte.kanda-nav-btn {
+  display: block; width: 100%; min-height: 40px; padding: 8px 10px; border: 0; border-radius: 6px; background: none;
+  text-align: left; text-transform: none; letter-spacing: normal; font: 400 15.5px/1.35 var(--serif); color: var(--text); cursor: pointer;
+}
+.cap-parte.kanda-nav-btn:hover { background: var(--accent-bg); }
+.cap-parte.kanda-nav-btn.active { background: none; color: var(--text); }
+.cap-parte.kanda-nav-btn.active.aqui, .cap-parte.kanda-nav-btn.aqui { background: var(--accent-bg); color: var(--accent); box-shadow: inset 3px 0 0 var(--accent-mid); }
+#main .sutta-card, #main .kanda-heading { scroll-margin-top: 4rem; }
+@media (max-width: 600px) {
+  .chapter-nav.fina { gap: 8px; }
+  .chapter-nav.fina .chapter-nav-title { text-align: left; }
+  .cap-donde { font-size: 15px; }
+}
+@media print {
+  .cap-barra { display: none !important; }
+  /* una tarjeta puede seguir en la hoja siguiente: enteras, dejaban media hoja en blanco */
+  #main .sutta-card { break-inside: auto; }
+  #main .sutta-header, .kanda-heading { break-after: avoid; break-inside: avoid; }
+  #main .gloss, #main tr { break-inside: avoid; }
+}
+/* «hidden» hace de #main y de body una caja de desplazamiento, y la barra
+   deja de quedarse arriba; «clip» recorta igual sin ese efecto. */
+body, #main { overflow-x: clip; }
+/* El contador flotante pasa al menú: tapaba el botón en el teléfono. */
+#pbadge { display: none; }
+.cap-panel #pbadge { display: inline; position: static; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; opacity: 1; font: 14.5px/1.3 var(--sans); color: var(--text2); }
+.cap-panel #pbadge[hidden] { display: none; }
+
+/* 4. /kaccayana/ con la forma de las portadas de Rūpasiddhi y Saddanīti */
+.idx.kc-libro { max-width: 900px; padding: 28px 22px 60px; font: 16px/1.55 var(--serif); }
+.kc-libro h1.display { font: 700 2.4rem/1.1 var(--serif); margin: .2em 0 .1em; }
+.kc-libro .idx-eyebrow { font: 400 1rem var(--sans); letter-spacing: 0; text-transform: none; color: var(--text2); margin: 0 0 1rem; }
+.kc-libro .idx-eyebrow .marca-arbol { display: none; }
+.idx.kc-libro .idx-lede { max-width: 46em; margin: 0; font: inherit; color: var(--text2); }
+.kc-libro h2 { border: 0; padding: 0; font: 700 1.5rem var(--serif); margin: 1.8rem 0 .4rem; color: var(--text); letter-spacing: 0; text-transform: none; }
+.kc-caps { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--border); }
+.kc-caps > li { border-bottom: 1px solid var(--border); }
+.kc-caps > li > * { display: grid; grid-template-columns: 2.4em minmax(0,1fr) auto; gap: 2px 12px; align-items: baseline; padding: .55rem .4rem; color: var(--text); text-decoration: none; }
+.kc-caps > li > a:hover { background: var(--accent-bg); }
+.kc-caps > li > a:focus-visible { outline: 2px solid var(--accent-mid); outline-offset: -2px; }
+.kc-caps .n { font: 600 13px var(--sans); color: var(--text2); }
+.kc-caps .p { font-size: 1.1rem; overflow-wrap: anywhere; }
+.kc-caps .e { font: 600 13px var(--sans); color: var(--text2); white-space: nowrap; }
+.kc-caps .t { grid-column: 2 / -1; font: 13.5px/1.45 var(--sans); color: var(--text2); }
+.kc-caps .pend .p { color: var(--text2); }

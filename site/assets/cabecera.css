@@ -154,7 +154,7 @@ header.cab {
 .cab .cab-tema[aria-pressed="true"] .cab-ico-luna { display: none; }
 .cab button.cab-menu { display: none; order: 4; }
 
-/* ── Entre 1001 y 1180 px: lo mismo, más apretado ────────────────── */
+/* ── Entre 1101 y 1180 px: lo mismo, más apretado ────────────────── */
 @media (max-width: 1180px) {
   .cab-in { padding: 0 16px; gap: 0 12px; }
   .cab-nombre { font-size: 19px; }
@@ -170,12 +170,12 @@ header.cab {
   .cab-nombre { font-size: 17px; }
 }
 
-/* ── Teléfono y tableta (≤ 1000 px; antes 760, pero con Saddanīti y
+/* ── Teléfono y tableta (≤ 1100 px; antes 1000 y 760, pero con Saddanīti y
    Rūpasiddhi la barra ya no cabía a 820 px, 2027-01-01): la navegación,
    al botón de menú ─────────
    La caja del § se queda a la vista. Sin JavaScript el menú no se
    puede abrir, de modo que entonces el panel va abierto, en su fila. */
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
   .cab-in { padding: 0 16px; gap: 0 8px; }
   .cab-marca { gap: 8px; }
   .cab .cab-marca .marca-arbol { width: 26px; height: 26px; }
@@ -211,7 +211,7 @@ header.cab {
 }
 /* Dianas de 44 px de verdad (lo de dentro del borde, no el borde) en el
    teléfono y en cualquier pantalla táctil. */
-@media (max-width: 1000px), (pointer: coarse) {
+@media (max-width: 1100px), (pointer: coarse) {
   .cab-ir { height: 46px; }
   .cab input.cab-ir-n { height: 44px; }
   .cab-lengua, .cab-js .cab-lengua { height: 46px; }
@@ -221,6 +221,57 @@ header.cab {
   .cab-nombre { font-size: 16px; }
   .cab input.cab-ir-n { width: 84px; }
 }
+
+/* ── Los desplegables de las obras (2027-01-01; contenido: generar_menus.py) ── */
+.cab .cab-m{position:relative;display:flex;align-items:center}
+.cab .cab-m>a.cab-enlace{padding-right:4px}
+.cab button.cab-m-b{display:inline-flex;align-items:center;justify-content:center;width:26px;min-height:44px;
+ margin:0;padding:0;border:0;border-radius:8px;background:none;color:var(--accent);cursor:pointer;font:500 12px/1 var(--sans)}
+.cab button.cab-m-b:hover{background:var(--accent-bg)}
+.cab .cab-m::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
+.cab .cab-m-p{display:none;position:fixed;top:var(--cabecera-h);left:50%;transform:translateX(-50%);z-index:200;
+ width:min(820px,calc(100vw - 32px));max-height:calc(100vh - var(--cabecera-h) - 16px);overflow:auto;
+ gap:28px;padding:16px 20px;background:var(--bg2);color:var(--text);border:1px solid var(--border);
+ border-radius:0 0 12px 12px;box-shadow:0 12px 28px rgba(0,0,0,.16);font:400 14px/1.35 var(--sans)}
+@media (hover:hover){.cab .cab-m:hover .cab-m-p{display:flex}}
+.cab .cab-m.abierto .cab-m-p{display:flex}
+.cab .cab-m-libro{flex:1;min-width:0}
+.cab .cab-m-libro>a{display:block;padding:2px 6px 6px;margin:0 0 4px;border-bottom:1px solid var(--border);
+ font:700 17px/1.3 var(--serif);color:var(--text);text-decoration:none}
+.cab .cab-m-libro>a span{font:400 12px var(--sans);color:var(--text2);margin-left:6px}
+.cab .cab-m ul{list-style:none;margin:0;padding:0}
+.cab .cab-m li a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;color:var(--text);text-decoration:none}
+.cab .cab-m li a:hover,.cab .cab-m li a[aria-current]{background:var(--accent-bg)}
+.cab .cab-m li a[aria-current]{box-shadow:inset 3px 0 0 var(--accent-mid)}
+.cab .cab-m li a b{flex:none;min-width:3.9em;font:600 12px var(--sans);color:var(--text2)}
+.cab .cab-m li a i{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-style:normal;font-family:var(--serif);font-size:15px}
+.cab .cab-m li a em{font-style:normal;font-size:11px;color:var(--rakta);margin-left:auto;white-space:nowrap}
+.cab .cab-m ul.cab-m-c{margin:0 0 4px 4.3em;padding-left:10px;border-left:2px solid var(--border)}
+.cab .cab-m ul.cab-m-c a{font-size:13px;color:var(--accent);padding:3px 6px}
+.cab .cab-m-libro>a.cab-m-intro{font:600 14px/1.3 var(--sans);color:var(--accent);border-bottom:0;margin:0 0 6px}
+.cab .cab-m-libro>a.cab-m-intro span{color:var(--rakta)}
+.cab .cab-m-sin{margin:0 0 4px;padding:2px 6px 6px;border-bottom:1px solid var(--border);font:700 17px/1.3 var(--serif);color:var(--text2)}
+.cab .cab-m-sin span{font:400 12px var(--sans);margin-left:6px}
+.cab .cab-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
+.cab .cab-m-nota a{color:var(--accent)}
+@media (max-width:1100px){
+ .cab-js .cab .cab-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
+ .cab-js .cab .cab-m>a.cab-enlace{flex:1;border-bottom:0}
+ .cab-js .cab button.cab-m-b{width:48px;min-height:48px;font-size:15px}
+ .cab .cab-m::after{display:none}
+ .cab .cab-m-p{position:static;transform:none;width:100%;max-height:none;flex-direction:column;gap:14px;
+  padding:6px 0 12px 10px;border:0;border-radius:0;box-shadow:none;background:none}
+ .cab .cab-m li a{padding:8px 6px}
+}
+/* el de Kaccāyana es un solo libro: panel estrecho, bajo su enlace */
+@media (min-width:1101px){.cab .cab-m[data-menu="kaccayana"] .cab-m-p{position:absolute;left:0;top:calc(100% + 1px);transform:none;width:380px}}
+.cab [data-menu="kaccayana"] ul li b,.cab [data-menu="rupasiddhi"] ul li a b{min-width:1.6em}
+.cab .cab-m-pend{display:flex;gap:8px;align-items:baseline;padding:4px 6px;color:var(--text2)}
+.cab .cab-m-pend b{flex:none;font:600 12px var(--sans)}
+.cab .cab-m-pend i{flex:1;font-style:normal;font-family:var(--serif);font-size:15px}
+.cab .cab-m-pend em{font-style:normal;font-size:11px}
+@media (max-width:1100px){.cab .cab-m-pend{padding:8px 6px}}
+html:not(.cab-js) .cab button.cab-m-b{display:none}
 
 @media print {
   header.cab, .cab-hueco { display: none !important; }

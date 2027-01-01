@@ -38,6 +38,11 @@ def correr(script, *args):
 def main():
     fallos = 0
 
+    # los desplegables de la barra (assets/menus.js): lo primero, porque
+    # entran en la huella ?v= que llevan todas las páginas
+    if all(os.path.isdir(os.path.join(RAIZ, "docs", "privado", d)) for d in ("saddaniti", "rupasiddhi")):
+        fallos += correr("generar_menus.py", "--sitio")
+
     # capítulos de las gramáticas
     sys.path.insert(0, HERR)
     from generar_capitulo import CAPITULOS

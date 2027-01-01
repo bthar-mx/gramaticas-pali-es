@@ -12,9 +12,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../../assets/base.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../../assets/base.css?v=0f5456c6" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../../assets/pali.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../../assets/pali.css?v=0f5456c6" rel="stylesheet"/>
 <style>
 /* Lo propio de la Suttamālā; los colores y las letras son los de base.css. */
 .sad-aviso{font:600 13px/1.45 var(--sans);color:var(--rakta);border:1px solid;border-radius:6px;padding:.5rem .8rem;margin:0 0 1rem}
@@ -63,52 +63,9 @@ abbr.hub-cita{text-decoration:none}
 @media print{.sad-aviso{display:none}}
 </style>
 <!-- cabecera:inicio -->
-<link href="../../../assets/cabecera.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../../assets/cabecera.css?v=0f5456c6" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
-<style id="sad-menu-css">
-/* Menú de Saddanīti (vista previa; al publicar pasa a cabecera.css y cabecera.py) */
-.cab .sad-m{position:relative;display:flex;align-items:center}
-.cab .sad-m>a.cab-enlace{padding-right:4px}
-.cab button.sad-m-b{display:inline-flex;align-items:center;justify-content:center;width:26px;min-height:44px;
- margin:0;padding:0;border:0;border-radius:8px;background:none;color:var(--accent);cursor:pointer;font:500 12px/1 var(--sans)}
-.cab button.sad-m-b:hover{background:var(--accent-bg)}
-.cab .sad-m::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
-.cab .sad-m-p{display:none;position:fixed;top:var(--cabecera-h);left:50%;transform:translateX(-50%);z-index:200;
- width:min(820px,calc(100vw - 32px));max-height:calc(100vh - var(--cabecera-h) - 16px);overflow:auto;
- gap:28px;padding:16px 20px;background:var(--bg2);color:var(--text);border:1px solid var(--border);
- border-radius:0 0 12px 12px;box-shadow:0 12px 28px rgba(0,0,0,.16);font:400 14px/1.35 var(--sans)}
-@media (hover:hover){.cab .sad-m:hover .sad-m-p{display:flex}}
-.cab .sad-m.abierto .sad-m-p{display:flex}
-.cab .sad-m-libro{flex:1;min-width:0}
-.cab .sad-m-libro>a{display:block;padding:2px 6px 6px;margin:0 0 4px;border-bottom:1px solid var(--border);
- font:700 17px/1.3 var(--serif);color:var(--text);text-decoration:none}
-.cab .sad-m-libro>a span{font:400 12px var(--sans);color:var(--text2);margin-left:6px}
-.cab .sad-m ul{list-style:none;margin:0;padding:0}
-.cab .sad-m li a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;color:var(--text);text-decoration:none}
-.cab .sad-m li a:hover,.cab .sad-m li a[aria-current]{background:var(--accent-bg)}
-.cab .sad-m li a[aria-current]{box-shadow:inset 3px 0 0 var(--accent-mid)}
-.cab .sad-m li a b{flex:none;min-width:3.9em;font:600 12px var(--sans);color:var(--text2)}
-.cab .sad-m li a i{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-style:normal;font-family:var(--serif);font-size:15px}
-.cab .sad-m li a em{font-style:normal;font-size:11px;color:var(--rakta);margin-left:auto;white-space:nowrap}
-.cab .sad-m ul.sad-m-c{margin:0 0 4px 4.3em;padding-left:10px;border-left:2px solid var(--border)}
-.cab .sad-m ul.sad-m-c a{font-size:13px;color:var(--accent);padding:3px 6px}
-.cab .sad-m-libro>a.sad-m-intro{font:600 14px/1.3 var(--sans);color:var(--accent);border-bottom:0;margin:0 0 6px}
-.cab .sad-m-libro>a.sad-m-intro span{color:var(--rakta)}
-.cab .sad-m-sin{margin:0 0 4px;padding:2px 6px 6px;border-bottom:1px solid var(--border);font:700 17px/1.3 var(--serif);color:var(--text2)}
-.cab .sad-m-sin span{font:400 12px var(--sans);margin-left:6px}
-.cab .sad-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
-.cab .sad-m-nota a{color:var(--accent)}
-@media (max-width:1000px){
- .cab-js .cab .sad-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
- .cab-js .cab .sad-m>a.cab-enlace{flex:1;border-bottom:0}
- .cab-js .cab button.sad-m-b{width:48px;min-height:48px;font-size:15px}
- .cab .sad-m::after{display:none}
- .cab .sad-m-p{position:static;transform:none;width:100%;max-height:none;flex-direction:column;gap:14px;
-  padding:6px 0 12px 10px;border:0;border-radius:0;box-shadow:none;background:none}
- .cab .sad-m li a{padding:8px 6px}
-}
-</style>
 <!-- seo:inicio -->
 <link rel="canonical" href="https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/sandhi/"/>
 <link rel="alternate" hreflang="es" href="https://gramaticas.buddha-dhamma.net/saddaniti/suttamala/sandhi/"/>
@@ -123,7 +80,7 @@ abbr.hub-cita{text-decoration:none}
 <div class="cab-in">
 <a class="cab-marca" href="../../../" aria-label="Inicio · Gramáticas Pāḷi" data-cab-aria="inicio"><span class="marca-arbol" aria-hidden="true"></span><span class="cab-nombre" data-cab-t="marca">Gramáticas Pāḷi</span></a>
 <div class="cab-panel" id="cab-panel">
-<nav class="cab-nav" aria-label="Principal" data-cab-aria="nav"><a class="cab-enlace" href="../../../kaccayana/" data-cab-t="kaccayana">Kaccāyana</a><div class="sad-m"><a class="cab-enlace" href="../../../saddaniti/" data-cab-t="saddaniti" aria-current="true">Saddanīti</a><button type="button" class="sad-m-b" aria-expanded="false" aria-controls="sad-m-p" aria-label="Abrir el menú de Saddanīti">▾</button><div class="sad-m-p" id="sad-m-p" role="region" aria-label="Libros y capítulos de Saddanīti"><div class="sad-m-libro"><a class="sad-m-intro" href="../../../saddaniti/introduccion/">Introducción a la traducción</a><a href="../../../saddaniti/padamala/" lang="pi">Padamālā<span>capítulos I–XIV</span></a><ul><li><a href="../../../saddaniti/padamala/savikaranakhyatavibhaga/"><b>I</b><i lang="pi">Savikaraṇākhyātavibhāga</i></a></li><li><a href="../../../saddaniti/padamala/bhavatikriyapadamalavibhaga/"><b>II</b><i lang="pi">Bhavatikriyāpadamālāvibhāga</i></a></li><li><a href="../../../saddaniti/padamala/pakinnakavinicchaya/"><b>III</b><i lang="pi">Pakiṇṇakavinicchaya</i></a></li><li><a href="../../../saddaniti/padamala/bhudhatumayanamikarupavibhaga/"><b>IV</b><i lang="pi">Bhūdhātumayanāmikarūpavibhāga</i></a></li><li><a href="../../../saddaniti/padamala/okarantapullinganamikapadamala/"><b>V</b><i lang="pi">Okārantapulliṅganāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/akarantapullinganamikapadamala/"><b>VI</b><i lang="pi">Ākārantapulliṅganāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/niggahitantapullinganamikapadamala/"><b>VII</b><i lang="pi">Niggahītantapulliṅganāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/itthilinganamikapadamala/"><b>VIII</b><i lang="pi">Itthiliṅganāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/napumsakalinganamikapadamala/"><b>IX</b><i lang="pi">Napuṃsakaliṅganāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/lingattayamissakanamikapadamala/"><b>X</b><i lang="pi">Liṅgattayamissakanāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/vaccabhidheyyalingadiparidipananamikapadamala/"><b>XI</b><i lang="pi">Vāccābhidheyyaliṅgādiparidīpananāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/sabbanamatamsadisanamanamikapadamala/"><b>XII</b><i lang="pi">Sabbanāmataṃsadisanāmanāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/savinicchayasankhyanamanamikapadamala/"><b>XIII</b><i lang="pi">Savinicchayasaṅkhyānāmanāmikapadamālā</i></a></li><li><a href="../../../saddaniti/padamala/atthattikavibhaga/"><b>XIV</b><i lang="pi">Atthattikavibhāga</i></a></li></ul><p class="sad-m-nota">La Dhātumālā (XV–XIX) no se traduce aquí: sus raíces están en <a href="../../../recursos/raices/">Recursos · Raíces</a>.</p></div><div class="sad-m-libro"><a href="../../../saddaniti/suttamala/" lang="pi">Suttamālā<span>capítulos XX–XXVIII</span></a><ul><li><a href="../../../saddaniti/suttamala/sandhi/" aria-current="page"><b>XX</b><i lang="pi">Sandhikappa</i></a><ul class="sad-m-c"><li><a href="../../../saddaniti/suttamala/sandhi/tabla/">Tabla general del sandhi de este capítulo</a></li><li><a href="../../../recursos/sandhi/tabla-breve/">Tabla breve del sandhi</a></li><li><a href="../../../recursos/sandhi/">La combinación eufónica (sandhi)</a></li></ul></li><li><a href="../../../saddaniti/suttamala/nama/"><b>XXI</b><i lang="pi">Nāmakappa</i></a></li><li><a href="../../../saddaniti/suttamala/karaka/"><b>XXII</b><i lang="pi">Kārakavibhāga</i></a></li><li><a href="../../../saddaniti/suttamala/samasa/"><b>XXIII</b><i lang="pi">Samāsakappa</i></a></li><li><a href="../../../saddaniti/suttamala/taddhita/"><b>XXIV</b><i lang="pi">Taddhitakappa</i></a></li><li><a href="../../../saddaniti/suttamala/akhyata/"><b>XXV</b><i lang="pi">Ākhyātakappa</i></a></li><li><a href="../../../saddaniti/suttamala/kibbidhana/"><b>XXVI</b><i lang="pi">Kibbidhānakappa</i></a></li><li><a href="../../../saddaniti/suttamala/catupada/"><b>XXVII</b><i lang="pi">Vācogadhapadavibhatti</i></a></li><li><a href="../../../saddaniti/suttamala/palinaya/"><b>XXVIII</b><i lang="pi">Pāḷinayādisaṅgaha</i></a></li></ul></div></div></div><a class="cab-enlace" href="../../../rupasiddhi/" data-cab-t="rupasiddhi">Rūpasiddhi</a><a class="cab-enlace" href="../../../recursos/" data-cab-t="recursos">Recursos</a><a class="cab-enlace" href="../../../recursos/glosario/" data-cab-t="glosario">Glosario</a><a class="cab-enlace" href="../../../guia-clases/" data-cab-t="clases">Clases</a></nav>
+<nav class="cab-nav" aria-label="Principal" data-cab-aria="nav"><div class="cab-m" data-menu="kaccayana"><a class="cab-enlace" href="../../../kaccayana/" data-cab-t="kaccayana">Kaccāyana</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-kaccayana" aria-label="Menú: Kaccāyana">▾</button><div class="cab-m-p" id="cab-m-kaccayana" role="region"></div></div><div class="cab-m" data-menu="rupasiddhi"><a class="cab-enlace" href="../../../rupasiddhi/" data-cab-t="rupasiddhi">Rūpasiddhi</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-rupasiddhi" aria-label="Menú: Rūpasiddhi">▾</button><div class="cab-m-p" id="cab-m-rupasiddhi" role="region"></div></div><div class="cab-m" data-menu="saddaniti"><a class="cab-enlace" href="../../../saddaniti/" data-cab-t="saddaniti" aria-current="true">Saddanīti</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-saddaniti" aria-label="Menú: Saddanīti">▾</button><div class="cab-m-p" id="cab-m-saddaniti" role="region"></div></div><a class="cab-enlace" href="../../../recursos/" data-cab-t="recursos">Recursos</a><a class="cab-enlace" href="../../../recursos/glosario/" data-cab-t="glosario">Glosario</a><a class="cab-enlace" href="../../../guia-clases/" data-cab-t="clases">Clases</a></nav>
 <div class="cab-herr"><div class="cab-lengua" role="group" aria-label="Idioma" data-cab-aria="idioma"><span class="cab-seg cab-cur" data-l="es" lang="es" aria-current="true" aria-label="Español">ES</span><a class="cab-seg" data-l="en" href="/en/saddaniti/suttamala/sandhi/" hreflang="en" lang="en" aria-label="English">EN</a></div><button type="button" class="cab-tema" aria-pressed="false" aria-label="Modo oscuro" data-cab-aria="tema"><svg class="cab-ico-luna" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="cab-ico-sol" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button></div>
 </div>
 <form class="cab-ir" data-ir-sutta="" role="search" aria-label="Ir a un sutta por su número o buscar en el sitio" data-cab-aria="ir" action="../../../buscar/" method="get" novalidate=""><label class="cab-ir-l" for="cab-ir-n">§<span class="cab-sr" data-cab-t="ir">Ir a un sutta por su número o buscar en el sitio</span></label><input class="cab-ir-n" id="cab-ir-n" name="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Buscar…" data-cab-ph="ir_ph"/><p class="cab-aviso" role="status" aria-live="polite" hidden=""></p></form>
@@ -148,7 +105,6 @@ if(g==='en'||g==='es')return g;
 var n=(navigator.languages&&navigator.languages[0])||navigator.language||'';
 return /^en\b/i.test(n)?'en':'es';}</script>
 <div id="pbar-wrap"><div id="pbar"></div></div>
-<div id="pbadge"></div>
 <button aria-label="Alternar modo oscuro" id="dark-btn" onclick="toggleDark()" title="Modo oscuro/claro">🌓</button>
 <script>try{if(paliLang()==='en')location.replace('/en/saddaniti/suttamala/sandhi/'+location.hash)}catch(e){}</script>
 <button aria-label="Volver al inicio" id="top-btn" onclick="volverArriba()" title="Volver al inicio">↑</button>
@@ -164,34 +120,30 @@ return /^en\b/i.test(n)?'en':'es';}</script>
 <div class="hdr-chapter">XX. Sandhikappa · Capítulo de Sandhi</div>
 <div class="hdr-meta">Edición bilingüe Pāḷi–Español · 191 suttas numerados, más 8A, 99A y 103A · 5 secciones<a href="/en/saddaniti/suttamala/sandhi/" id="lang-btn" onclick="try{localStorage.setItem('pali_lang','en')}catch(e){};this.href='/en/saddaniti/suttamala/sandhi/'+location.hash">EN</a></div>
 </div>
-<div class="search-wrap">
-<input class="search-input" id="search-box" oninput="doSearch(this.value)" placeholder="Buscar sutta (pāḷi o español)…" type="search"/>
-<svg class="search-icon" fill="none" height="14" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20" width="14"><circle cx="8" cy="8" r="5"></circle><path d="M13 13l4 4"></path></svg>
-<div id="search-count"></div>
-</div>
-<div class="chapter-nav">
+<div class="chapter-nav fina">
 <a class="chapter-nav-btn" href="../"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20"><path d="M12 5l-5 5 5 5"></path></svg><span><span class="chapter-nav-label">Índice</span>Suttamālā</span></a>
-<div class="chapter-nav-title"><strong>XX. Sandhikappa</strong><br/><span style="font-size:11px">Capítulo 1 de 9</span></div>
+<div class="chapter-nav-title">Capítulo 1 de 9</div>
 <a class="chapter-nav-btn" href="../nama/"><span><span class="chapter-nav-label">Capítulo siguiente</span>XXI. Nāmakappa</span><svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20"><path d="M8 5l5 5-5 5"></path></svg></a>
 </div>
 
-<div class="controls">
-<button class="ctrl-btn" onclick="window.print()">Imprimir / PDF</button>
-<div class="ctrl-sep"></div>
-<button class="ctrl-btn" onclick="expandAll()">Expandir todo</button>
-<button class="ctrl-btn" onclick="collapseAll()">Colapsar todo</button>
-<div class="ctrl-sep"></div>
-<button class="ctrl-btn" onclick="changeFont(-1)" title="Reducir texto">A−</button>
-<span id="font-lbl">100%</span>
-<button class="ctrl-btn" onclick="changeFont(1)" title="Aumentar texto">A+</button>
-<span class="done-count" id="done-count" title="Suttas estudiados">0 / 194 estudiados</span>
-</div>
 <p class="sad-num">Los capítulos se numeran como en los colofones de Aggavaṃsa, que cuentan de corrido la obra entera: así, Sandhikappa es el capítulo XX (<i lang="pi">Sandhikappo nāma vīsatimo paricchedo</i>). Los encabezados de la edición del Sexto Concilio, en cambio, cuentan los capítulos de la Suttamālā desde 1 («1-Sandhikappa», «2-Nāmakappa»).</p>
 <div class="sad-cuadros"><a class="sad-tabla" href="../../../saddaniti/suttamala/sandhi/tabla/"><strong>Tabla general del sandhi de este capítulo →</strong><span>todas las reglas, con sus ejemplos y su forma unida</span></a>
 <a class="sad-tabla" href="../../../recursos/sandhi/tabla-breve/"><strong>Tabla breve del sandhi →</strong><span>las reglas de una ojeada (en Recursos)</span></a>
 <a class="sad-tabla" href="../../../recursos/sandhi/"><strong>La combinación eufónica (sandhi) →</strong><span>la página del sandhi de Kaccāyana y Saddanīti (en Recursos)</span></a>
 </div>
-<div class="kanda-nav" id="kanda-nav"><span class="kanda-nav-label">Parte:</span><button aria-label="Preámbulo" class="kanda-nav-btn" id="knav-0" onclick="jumpKanda(0)" data-tip="Preámbulo">Preámbulo</button><button aria-label="Saññāparibhāsāvidhāna · Asignación de términos y máximas, §1–§29" class="kanda-nav-btn" id="knav-1" onclick="jumpKanda(1)" data-tip="Saññāparibhāsāvidhāna · Asignación de términos y máximas, §1–§29">Saññāparibhāsā</button><button aria-label="Sarasandhividhāna · Sandhi de vocales, §30–§61" class="kanda-nav-btn" id="knav-2" onclick="jumpKanda(2)" data-tip="Sarasandhividhāna · Sandhi de vocales, §30–§61">Sarasandhi</button><button aria-label="Sarānaṃ pakatividhāna · Forma original de las vocales, §62–§63" class="kanda-nav-btn" id="knav-3" onclick="jumpKanda(3)" data-tip="Sarānaṃ pakatividhāna · Forma original de las vocales, §62–§63">Sarānaṃ pakati</button><button aria-label="Vyañjanasandhividhāna · Sandhi de consonantes, §64–§133" class="kanda-nav-btn" id="knav-4" onclick="jumpKanda(4)" data-tip="Vyañjanasandhividhāna · Sandhi de consonantes, §64–§133">Vyañjanasandhi</button><button aria-label="Vomissasandhividhāna · Sandhi mixto, §134–§191" class="kanda-nav-btn" id="knav-5" onclick="jumpKanda(5)" data-tip="Vomissasandhividhāna · Sandhi mixto, §134–§191">Vomissasandhi</button><input aria-label="Ir al sutta número…" class="kanda-jump" id="kanda-jump" onkeydown="kandaJumpKey(event)" placeholder="§…" type="search"/></div><div class="kanda-section"><div class="kanda-heading sad-parte" id="kanda-0">Preámbulo</div>
+<div class="cap-barra" id="kanda-nav"><span class="cap-donde">XX. Sandhikappa</span><button type="button" class="cap-filtro" aria-label="Quitar el filtro de la búsqueda" hidden></button>
+<details class="cap-menu"><summary>Herramientas</summary><div class="cap-panel">
+<div class="search-wrap">
+<input class="search-input" id="search-box" oninput="doSearch(this.value)" placeholder="Buscar sutta (pāḷi o español)…" type="search"/>
+<svg class="search-icon" fill="none" height="14" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20" width="14"><circle cx="8" cy="8" r="5"></circle><path d="M13 13l4 4"></path></svg>
+<div id="search-count"></div>
+</div>
+<div class="cap-fila dos"><button class="ctrl-btn" onclick="expandAll()">Expandir todo</button><button class="ctrl-btn" onclick="collapseAll()">Colapsar todo</button></div>
+<div class="cap-fila"><span class="cap-rot">Tamaño de la letra</span><button class="ctrl-btn" onclick="changeFont(-1)" title="Reducir texto">A−</button><span id="font-lbl">100%</span><button class="ctrl-btn" onclick="changeFont(1)" title="Aumentar texto">A+</button></div>
+<div class="cap-fila"><span class="done-count" id="done-count" title="Suttas estudiados">0 / 194 estudiados</span></div><div class="cap-fila"><span class="cap-rot">Abiertos en esta visita</span><span id="pbadge"></span></div>
+<div class="cap-fila dos"><button class="ctrl-btn" onclick="window.print()">Imprimir / PDF</button></div>
+<div class="cap-partes"><p class="cap-partes-r">Ir a una parte</p><button type="button" class="kanda-nav-btn cap-parte" id="knav-0" onclick="jumpKanda(0)">Preámbulo</button><button type="button" class="kanda-nav-btn cap-parte" id="knav-1" onclick="jumpKanda(1)">Saññāparibhāsāvidhāna · Asignación de términos y máximas, §1–§29</button><button type="button" class="kanda-nav-btn cap-parte" id="knav-2" onclick="jumpKanda(2)">Sarasandhividhāna · Sandhi de vocales, §30–§61</button><button type="button" class="kanda-nav-btn cap-parte" id="knav-3" onclick="jumpKanda(3)">Sarānaṃ pakatividhāna · Forma original de las vocales, §62–§63</button><button type="button" class="kanda-nav-btn cap-parte" id="knav-4" onclick="jumpKanda(4)">Vyañjanasandhividhāna · Sandhi de consonantes, §64–§133</button><button type="button" class="kanda-nav-btn cap-parte" id="knav-5" onclick="jumpKanda(5)">Vomissasandhividhāna · Sandhi mixto, §134–§191</button></div>
+</div></details></div><div class="kanda-section"><div class="kanda-heading sad-parte" id="kanda-0">Preámbulo</div>
 <div class="sad-pasaje" id="p0"><div class="sad-concord">Smith p. 603,3–6</div><div class="pali-block" lang="pi"><p class="pali-para">Ito paraṃ uddesānukkamena salakkhaṇo sandhi-nāmādibhedo bhavissati. Ettha ca lakkhaṇan ti suttaṃ vuccati, suttassa hi anekāni nāmāni: suttaṃ, lakkhaṇaṃ, vacanaṃ, yogo, ārambho, satthaṃ, vākyaṃ, yatanan ti.</p></div><div class="sad-trad"><p>De aquí en adelante, siguiendo el orden de la enunciación [inicial],<span class="fn-tip"><span class="fn-sup">1</span><span class="fn-tip-box">La enunciación (<i>uddesa</i>) es la estrofa 14 del comienzo de la obra (Smith p. 1,28–29), que anuncia: las raíces y las formas hechas de ellas; el sandhi con sus lakkhaṇa; la división en nombre, etc.; y la clasificación de las palabras. En nota a esa estrofa, Smith asigna el sandhi a <a class="sutta-xref" href="#s1" onclick="jumpOpen('s1')" data-tip="§1 · Appabhut’ ekatālīsa saddā vaṇṇā. — Los cuarenta y un sonidos que comienzan con ‘a’ son “vaṇṇa”.">§1</a>–191 y el nombre, etc., a <a class="sutta-xref" href="../../../saddaniti/s/192/">§192</a>–1347. En todo el capítulo el texto pāḷi sigue la grafía del impreso del Sexto Concilio, como los capítulos XXI a XXV: <i>byañjana</i>, <i>byākaraṇa</i>, <i>byappatha</i> (Smith, <i>vy-</i>); <i>ādīsu</i> (<i>ādisu</i>); <i>saṅkh-</i>, <i>saṅk-</i> (<i>saṃkh-</i>, <i>saṃk-</i>); <i>seyyathidaṃ</i> (<i>seyyathīdaṃ</i>); <i>kriyā</i> (<i>kiriyā</i>); <i>pubbassara</i>, <i>vinimutta</i>, <i>sandhippayoga</i>, <i>atthappakāsana</i> (<i>pubbasara</i>, <i>vinimmutta</i>, <i>sandhipayoga</i>, <i>atthapakāsana</i>); pasivas en <i>-iyati</i> (<i>-īyati</i>); <i>anusvara</i> (<i>anusvāra</i>); y en <a class="sutta-xref" href="#s104" onclick="jumpOpen('s104')" data-tip="§104 · Taya-dayānaṃ saññogo ccayuga-jjayugaṃ. — La consonante conjunta de ‘t’ e ‘y’, y de ‘d’ e ‘y’, [se vuelve] la pareja ‘cc’ y la pareja ‘jj’.">§104</a>–<a class="sutta-xref" href="#s119" onclick="jumpOpen('s119')" data-tip="§119 · Mmayugaṃ myo. — ‘My’ [se vuelve] la pareja ‘mm’.">§119</a>, la consonante doblada del enunciado: <i>ccayugaṃ</i>, <i>bbayugaṃ</i> (<i>cayugaṃ</i>, <i>bayugaṃ</i>). Estas diferencias no se anotan una a una (decisión del IEBH, 2026-12-22).</span></span> vendrá la división en sandhi, nombre, etc., con sus <i>lakkhaṇa</i>. Y aquí se llama “lakkhaṇa” al sutta, pues el sutta tiene varios nombres: sutta, lakkhaṇa, vacana, yoga, ārambha, sattha,<span class="fn-tip"><span class="fn-sup">2</span><span class="fn-tip-box"><i>Satthaṃ</i>; el manuscrito Bm, <i>sātthaṃ</i> (Smith, nota a).</span></span> vākya y yatana.<span class="fn-tip"><span class="fn-sup">3</span><span class="fn-tip-box">Son sinónimos de <i>sutta</i>: designan todos el aforismo. Aggavaṃsa no los explica aquí. El sentido general de cada palabra, según Tipiṭaka Pāḷi-Myanmar Abhidhāna: <i>lakkhaṇa</i>, característica, marca; <i>vacana</i>, palabra, oración; <i>yoga</i>, aplicación, método; <i>ārambha</i>, comienzo, tarea emprendida; <i>sattha</i>, tratado; <i>vākya</i>, oración; <i>yatana</i>, esfuerzo.</span></span></p></div><hr class="divider"/><button class="collapsible-btn" data-type="fn" data-count="3" onclick="toggleSeq('p0fn', this)"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20"><path d="M4 6h12M4 10h8M4 14h10"></path></svg> Ver notas (3)</button><div class="collapsible-content" id="p0fn"><div class="fn-block"><div class="fn-item"><span class="fn-num">1</span><span class="fn-text">La enunciación (<i>uddesa</i>) es la estrofa 14 del comienzo de la obra (Smith p. 1,28–29), que anuncia: las raíces y las formas hechas de ellas; el sandhi con sus lakkhaṇa; la división en nombre, etc.; y la clasificación de las palabras. En nota a esa estrofa, Smith asigna el sandhi a <a class="sutta-xref" href="#s1" onclick="jumpOpen('s1')" data-tip="§1 · Appabhut’ ekatālīsa saddā vaṇṇā. — Los cuarenta y un sonidos que comienzan con ‘a’ son “vaṇṇa”.">§1</a>–191 y el nombre, etc., a <a class="sutta-xref" href="../../../saddaniti/s/192/">§192</a>–1347. En todo el capítulo el texto pāḷi sigue la grafía del impreso del Sexto Concilio, como los capítulos XXI a XXV: <i>byañjana</i>, <i>byākaraṇa</i>, <i>byappatha</i> (Smith, <i>vy-</i>); <i>ādīsu</i> (<i>ādisu</i>); <i>saṅkh-</i>, <i>saṅk-</i> (<i>saṃkh-</i>, <i>saṃk-</i>); <i>seyyathidaṃ</i> (<i>seyyathīdaṃ</i>); <i>kriyā</i> (<i>kiriyā</i>); <i>pubbassara</i>, <i>vinimutta</i>, <i>sandhippayoga</i>, <i>atthappakāsana</i> (<i>pubbasara</i>, <i>vinimmutta</i>, <i>sandhipayoga</i>, <i>atthapakāsana</i>); pasivas en <i>-iyati</i> (<i>-īyati</i>); <i>anusvara</i> (<i>anusvāra</i>); y en <a class="sutta-xref" href="#s104" onclick="jumpOpen('s104')" data-tip="§104 · Taya-dayānaṃ saññogo ccayuga-jjayugaṃ. — La consonante conjunta de ‘t’ e ‘y’, y de ‘d’ e ‘y’, [se vuelve] la pareja ‘cc’ y la pareja ‘jj’.">§104</a>–<a class="sutta-xref" href="#s119" onclick="jumpOpen('s119')" data-tip="§119 · Mmayugaṃ myo. — ‘My’ [se vuelve] la pareja ‘mm’.">§119</a>, la consonante doblada del enunciado: <i>ccayugaṃ</i>, <i>bbayugaṃ</i> (<i>cayugaṃ</i>, <i>bayugaṃ</i>). Estas diferencias no se anotan una a una (decisión del IEBH, 2026-12-22).</span></div><div class="fn-item"><span class="fn-num">2</span><span class="fn-text"><i>Satthaṃ</i>; el manuscrito Bm, <i>sātthaṃ</i> (Smith, nota a).</span></div><div class="fn-item"><span class="fn-num">3</span><span class="fn-text">Son sinónimos de <i>sutta</i>: designan todos el aforismo. Aggavaṃsa no los explica aquí. El sentido general de cada palabra, según Tipiṭaka Pāḷi-Myanmar Abhidhāna: <i>lakkhaṇa</i>, característica, marca; <i>vacana</i>, palabra, oración; <i>yoga</i>, aplicación, método; <i>ārambha</i>, comienzo, tarea emprendida; <i>sattha</i>, tratado; <i>vākya</i>, oración; <i>yatana</i>, esfuerzo.</span></div></div></div>
 </div>
 <div class="sad-pasaje" id="p1"><div class="sad-concord">Smith p. 603,7–18</div><div class="pali-block" lang="pi"><div class="sad-verso"><span class="num">1)</span><div>Ye sandhi-nāmādipabhedadakkhā<br/>hutvā visiṭṭhe piṭakattayasmiṃ<br/>kubbanti yogaṃ paramānubhāvā,<br/>vindanti kāmaṃ vividhatthasāraṃ;</div><div class="tr" lang="es">Quienes, siendo diestros en las divisiones de sandhi, nombre, etc., se aplican con sumo poder al excelente<span class="fn-tip"><span class="fn-sup">4</span><span class="fn-tip-box"><i>Visiṭṭhe</i>; Bm, <i>visaṭṭhe</i> (Smith, nota b).</span></span> Tipiṭaka, encuentran ciertamente la esencia de sus diversos significados;</div></div><div class="sad-verso"><span class="num">2)</span><div>ye tappabhedamhi akovidā, te<br/>yogaṃ karontā pi sadā mahantaṃ<br/>sammūḷhabhāvena padesu kāmaṃ<br/>sāraṃ na vinduṃ piṭakattayasmiṃ;</div><div class="tr" lang="es">quienes no son hábiles en esas divisiones, aunque se apliquen siempre con gran esfuerzo, debido a su confusión en las palabras ciertamente no encuentran<span class="fn-tip"><span class="fn-sup">5</span><span class="fn-tip-box"><i>Vinduṃ</i>; Ce, <i>vindaṃ</i> (Smith, nota c).</span></span> la esencia en el Tipiṭaka;</div></div><div class="sad-verso"><span class="num">3)</span><div>tasmā ahaṃ sotuhitattham ādo<br/>sandhippabhedaṃ ’va pakāsayissaṃ<br/>saññāvidhānādivicitranītiṃ<br/>dhammānurūpaṃ katasādhunītiṃ.</div><div class="tr" lang="es">por eso, para beneficio de los oyentes, explicaré primero sólo<span class="fn-tip"><span class="fn-sup">6</span><span class="fn-tip-box"><i>Va</i>, «sólo»; Ce, en este lugar, <i>ca</i>, «y» (Smith, nota d).</span></span> la división de sandhi, cuyo método es variado por la asignación de términos, etc., y cuyo buen método está hecho conforme al Dhamma.</div></div></div><hr class="divider"/><button class="collapsible-btn" data-type="fn" data-count="3" onclick="toggleSeq('p1fn', this)"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 20 20"><path d="M4 6h12M4 10h8M4 14h10"></path></svg> Ver notas (3)</button><div class="collapsible-content" id="p1fn"><div class="fn-block"><div class="fn-item"><span class="fn-num">4</span><span class="fn-text"><i>Visiṭṭhe</i>; Bm, <i>visaṭṭhe</i> (Smith, nota b).</span></div><div class="fn-item"><span class="fn-num">5</span><span class="fn-text"><i>Vinduṃ</i>; Ce, <i>vindaṃ</i> (Smith, nota c).</span></div><div class="fn-item"><span class="fn-num">6</span><span class="fn-text"><i>Va</i>, «sólo»; Ce, en este lugar, <i>ca</i>, «y» (Smith, nota d).</span></div></div></div>
@@ -5301,7 +5253,7 @@ Traducción al español: IEBH. Texto pāḷi del Sexto Concilio (Chaṭṭha Sa�
    (sesión 63). Con json.dumps no vuelve a pasar con ningún carácter. */
 window.PALI_CAPITULO = {"id": "saddaniti-sandhi", "doneKey": "saddaniti_sandhi_done", "obra": "Saddanīti", "obraSubtitulo": "Suttamālā de Aggavaṃsa", "capituloPali": "XX. Sandhikappa", "capituloEs": "Capítulo de Sandhi", "idioma": "es", "textos": {"estudiados": "estudiados", "abiertos": "abiertos", "ocultar_notas": "Ocultar notas", "ver_notas": "Ver notas", "ocultar": "Ocultar", "mostrar_mas": "Mostrar más (formación, etc.)", "encontrados": "sutta(s) encontrado(s)", "copiado": "✓ Copiado", "copiar": "Copiar §"}};
 </script>
-<script src="../../../assets/pali.js?v=d0b86f77"></script>
+<script src="../../../assets/pali.js?v=0f5456c6"></script>
 <script>
 (function(){['kandaJumpKey','tocJumpKey'].forEach(function(f){var antes=window[f];
 window[f]=function(ev){var m=ev.key==='Enter'&&ev.target.value.trim().match(/^§?\s*(\d+[a-z])$/i);
@@ -5310,13 +5262,8 @@ if(id&&document.getElementById(id)){jump(id);return}
 antes(ev)}})})();
 </script>
 <!-- cabecera:inicio -->
-<script defer src="../../../assets/cabecera.js?v=d0b86f77"></script>
+<script defer src="../../../assets/cabecera.js?v=0f5456c6"></script>
+<script defer src="../../../assets/menus.js?v=0f5456c6"></script>
 <!-- cabecera:fin -->
-<script>(function(){var m=document.querySelector('.sad-m');if(!m)return;var b=m.querySelector('.sad-m-b');
-b.addEventListener('click',function(ev){ev.stopPropagation();var a=!m.classList.contains('abierto');
-m.classList.toggle('abierto',a);b.setAttribute('aria-expanded',a)});
-document.addEventListener('click',function(ev){if(!m.contains(ev.target)){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
-document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
-})();</script>
 </body>
 </html>

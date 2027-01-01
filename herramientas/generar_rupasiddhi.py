@@ -809,14 +809,13 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
     html = cabecera.insertar(html, "rupasiddhi", idioma=lengua, otra_url=otra_url, raiz=raiz)
-    return con_menu(html, lengua, raiz)
+    return html
 
 
 # ---------------------------------------------------------------- el menú de la barra
 # «Rūpasiddhi» en la barra, con su desplegable como el de Saddanīti (IEBH, 2027-01-01):
-# la introducción; el texto, con sus siete capítulos; la Ṭīkā, con los suyos. El aspecto
-# y el comportamiento (teclado, pantalla estrecha, tema oscuro) son los del menú de
-# Saddanīti: su CSS y su JS se toman de generar_saddaniti.py, con otro prefijo.
+# la introducción; el texto, con sus siete capítulos; la Ṭīkā, con los suyos. Aquí sólo se
+# compone el contenido: lo publica generar_menus.py y su aspecto está en cabecera.css.
 ACTUAL = None            # la página que se está escribiendo: ("rupa"|"tika", dirección), "portada", "intro"
 MENU_T = {
     "es": {"region": "Capítulos de Padarūpasiddhi y de su Ṭīkā", "abrir": "Abrir el menú de Rūpasiddhi",
@@ -826,17 +825,6 @@ MENU_T = {
            "intro": "Introduction to the translation", "texto": "Padarūpasiddhi", "texto_sub": "the text",
            "tika": "Ṭīkā", "tika_sub": "Padarūpasiddhiṭīkā", "borr": "draft", "en_ingles": "in English"},
 }
-
-
-def menu_css_js():
-    import generar_saddaniti as GS
-    css = GS.MENU_CSS.replace("sad-m", "rs-m").replace("sad-menu-css", "rs-menu-css").replace(
-        "/* Menú de Saddanīti (vista previa; al publicar pasa a cabecera.css y cabecera.py) */",
-        "/* Menú de Rūpasiddhi: el de Saddanīti (generar_saddaniti.py), con otro prefijo */")
-    js = GS.MENU_JS.replace("sad-m", "rs-m")
-    if "sad-m" in css + js or css.count("rs-m") < 20:
-        raise Error("el menú de Saddanīti ha cambiado: revisar menu_css_js()")
-    return css, js
 
 
 def menu_html(lengua, raiz):
@@ -863,29 +851,14 @@ def menu_html(lengua, raiz):
         if tipo == "rupa":
             cab = '<a href="{0}{1}rupasiddhi/" lang="pi">{2}<span>{3}</span></a>'.format(raiz, pre, nombre, sub)
         else:
-            cab = '<p class="rs-m-sin" lang="pi">{0}<span>{1}</span></p>'.format(nombre, sub)
-        cols.append('<div class="rs-m-libro">{0}<ul>{1}</ul></div>'.format(cab, "".join(items)))
+            cab = '<p class="cab-m-sin" lang="pi">{0}<span>{1}</span></p>'.format(nombre, sub)
+        cols.append('<div class="cab-m-libro">{0}<ul>{1}</ul></div>'.format(cab, "".join(items)))
     if cols and publico("introduccion", lengua) and os.path.exists(intro_ruta(lengua)):
-        cols[0] = cols[0].replace('<div class="rs-m-libro">', '<div class="rs-m-libro"><a class="rs-m-intro" '
+        cols[0] = cols[0].replace('<div class="cab-m-libro">', '<div class="cab-m-libro"><a class="cab-m-intro" '
                                   'href="{0}{1}rupasiddhi/introduccion/"{2}>{3}</a>'.format(
                                       raiz, pre, ' aria-current="page"' if ACTUAL == "intro" else "",
                                       m["intro"]), 1)
-    return '<div class="rs-m-p" id="rs-m-p" role="region" aria-label="{0}">{1}</div>'.format(
-        m["region"], "".join(cols))
-
-
-def con_menu(html, lengua, raiz):
-    m = re.search(r'<a class="cab-enlace" href="[^"]*" data-cab-t="rupasiddhi"[^>]*>[^<]*</a>', html)
-    if not m:
-        raise Error("la barra no tiene el enlace de Rūpasiddhi")
-    css, js = menu_css_js()
-    nuevo = ('<div class="rs-m">{0}<button type="button" class="rs-m-b" aria-expanded="false" '
-             'aria-controls="rs-m-p" aria-label="{1}">▾</button>{2}</div>').format(
-        m.group(0), MENU_T[lengua]["abrir"], menu_html(lengua, raiz))
-    html = html[:m.start()] + nuevo + html[m.end():]
-    html = cambiar(html, "</head>", css + "\n</head>")
-    i = html.rindex("</body>")
-    return html[:i] + js + "\n" + html[i:]
+    return "".join(cols)          # el panel lo pone la barra: generar_menus.py
 
 
 # ---------------------------------------------------------------- la portada y la introducción

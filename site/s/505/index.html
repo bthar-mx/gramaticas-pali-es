@@ -10,11 +10,11 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../../assets/base.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../assets/base.css?v=0f5456c6" rel="stylesheet"/>
 <!-- cabecera:fin -->
-<link href="../../assets/pali.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../assets/pali.css?v=0f5456c6" rel="stylesheet"/>
 <!-- cabecera:inicio -->
-<link href="../../assets/cabecera.css?v=d0b86f77" rel="stylesheet"/>
+<link href="../../assets/cabecera.css?v=0f5456c6" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
 <!-- seo:inicio -->
@@ -30,7 +30,7 @@
 <div class="cab-in">
 <a class="cab-marca" href="../../" aria-label="Inicio · Gramáticas Pāḷi" data-cab-aria="inicio"><span class="marca-arbol" aria-hidden="true"></span><span class="cab-nombre" data-cab-t="marca">Gramáticas Pāḷi</span></a>
 <div class="cab-panel" id="cab-panel">
-<nav class="cab-nav" aria-label="Principal" data-cab-aria="nav"><a class="cab-enlace" href="../../kaccayana/" data-cab-t="kaccayana" aria-current="true">Kaccāyana</a><a class="cab-enlace" href="../../saddaniti/" data-cab-t="saddaniti">Saddanīti</a><a class="cab-enlace" href="../../rupasiddhi/" data-cab-t="rupasiddhi">Rūpasiddhi</a><a class="cab-enlace" href="../../recursos/" data-cab-t="recursos">Recursos</a><a class="cab-enlace" href="../../recursos/glosario/" data-cab-t="glosario">Glosario</a><a class="cab-enlace" href="../../guia-clases/" data-cab-t="clases">Clases</a></nav>
+<nav class="cab-nav" aria-label="Principal" data-cab-aria="nav"><div class="cab-m" data-menu="kaccayana"><a class="cab-enlace" href="../../kaccayana/" data-cab-t="kaccayana" aria-current="true">Kaccāyana</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-kaccayana" aria-label="Menú: Kaccāyana">▾</button><div class="cab-m-p" id="cab-m-kaccayana" role="region"></div></div><div class="cab-m" data-menu="rupasiddhi"><a class="cab-enlace" href="../../rupasiddhi/" data-cab-t="rupasiddhi">Rūpasiddhi</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-rupasiddhi" aria-label="Menú: Rūpasiddhi">▾</button><div class="cab-m-p" id="cab-m-rupasiddhi" role="region"></div></div><div class="cab-m" data-menu="saddaniti"><a class="cab-enlace" href="../../saddaniti/" data-cab-t="saddaniti">Saddanīti</a><button type="button" class="cab-m-b" aria-expanded="false" aria-controls="cab-m-saddaniti" aria-label="Menú: Saddanīti">▾</button><div class="cab-m-p" id="cab-m-saddaniti" role="region"></div></div><a class="cab-enlace" href="../../recursos/" data-cab-t="recursos">Recursos</a><a class="cab-enlace" href="../../recursos/glosario/" data-cab-t="glosario">Glosario</a><a class="cab-enlace" href="../../guia-clases/" data-cab-t="clases">Clases</a></nav>
 <div class="cab-herr"><div class="cab-lengua" role="group" aria-label="Idioma" data-cab-aria="idioma"><span class="cab-seg cab-cur" data-l="es" lang="es" aria-current="true" aria-label="Español">ES</span><a class="cab-seg" data-l="en" href="/en/s/505/" hreflang="en" lang="en" aria-label="English">EN</a></div><button type="button" class="cab-tema" aria-pressed="false" aria-label="Modo oscuro" data-cab-aria="tema"><svg class="cab-ico-luna" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="cab-ico-sol" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button></div>
 </div>
 <form class="cab-ir" data-ir-sutta="" role="search" aria-label="Ir a un sutta por su número o buscar en el sitio" data-cab-aria="ir" action="../../buscar/" method="get" novalidate=""><label class="cab-ir-l" for="cab-ir-n">§<span class="cab-sr" data-cab-t="ir">Ir a un sutta por su número o buscar en el sitio</span></label><input class="cab-ir-n" id="cab-ir-n" name="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Buscar…" data-cab-ph="ir_ph"/><p class="cab-aviso" role="status" aria-live="polite" hidden=""></p></form>
@@ -96,7 +96,8 @@ fetch('/api/preguntar?json=1',{redirect:'manual',credentials:'same-origin'})
 else{st.innerHTML='<a href="/api/preguntar">'+"Iniciar sesión para preguntar"+'</a>';}st.hidden=false;});})();
 </script>
 <!-- cabecera:inicio -->
-<script defer src="../../assets/cabecera.js?v=d0b86f77"></script>
+<script defer src="../../assets/cabecera.js?v=0f5456c6"></script>
+<script defer src="../../assets/menus.js?v=0f5456c6"></script>
 <!-- cabecera:fin -->
 </body>
 </html>

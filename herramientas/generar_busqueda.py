@@ -67,7 +67,7 @@ SITIO = os.path.join(RAIZ, "site")
 ASSETS = os.path.join(SITIO, "assets")
 
 # Los tipos, en el orden en que salen los grupos de resultados.
-TIPOS = ("suttas", "saddaniti", "rupasiddhi", "glosario", "raices", "dhatupatha", "dhatvattha",
+TIPOS = ("suttas", "rupasiddhi", "saddaniti", "glosario", "raices", "dhatupatha", "dhatvattha",
          "dhatvattha_versos", "paradigmas", "recursos")
 
 # Las páginas de una sola URL que entienden ?lang=en; las demás siguen la
@@ -83,15 +83,15 @@ T = {
     "es": {
         "titulo": "Buscar en el sitio",
         "titulo_pagina": "Buscar · Gramáticas Pāḷi",
-        "descripcion": "Búsqueda en todo el sitio: Kaccāyana, Saddanīti, Rūpasiddhi, glosario, raíces "
+        "descripcion": "Búsqueda en todo el sitio: Kaccāyana, Rūpasiddhi, Saddanīti, glosario, raíces "
                        "(Saddanīti, Dhātupāṭha y Dhātvatthasaṅgaha), "
                        "paradigmas y recursos.",
         # La explicación que llevaba la caja grande de la portada, que se quitó
         # (pedido del IEBH, 2026-10-08): la caja de la barra es la única.
         "intro": "Un número lleva a la página de ese sutta ({n} publicados). "
                  "Una palabra, en pāḷi o en español, con diacríticos o sin "
-                 "ellos, se busca en los suttas de Kaccāyana, Saddanīti y "
-                 "Rūpasiddhi, el glosario, las raíces, los paradigmas y los "
+                 "ellos, se busca en los suttas de Kaccāyana, Rūpasiddhi y "
+                 "Saddanīti, el glosario, las raíces, los paradigmas y los "
                  "recursos.",
         "etiqueta": "Palabra, término, raíz o número de sutta",
         "boton": "Buscar",
@@ -105,13 +105,13 @@ T = {
     "en": {
         "titulo": "Search the site",
         "titulo_pagina": "Search · Pāḷi Grammars",
-        "descripcion": "Search the whole site: Kaccāyana, Saddanīti, Rūpasiddhi, glossary, roots "
+        "descripcion": "Search the whole site: Kaccāyana, Rūpasiddhi, Saddanīti, glossary, roots "
                        "(Saddanīti, Dhātupāṭha and Dhātvatthasaṅgaha), "
                        "paradigms and resources.",
         "intro": "A number takes you to that sutta's page ({n} published). "
                  "A word, in Pāḷi or English, with or without diacritics, is "
-                 "looked up in the suttas of Kaccāyana, Saddanīti and "
-                 "Rūpasiddhi, the glossary, the roots, the paradigms and the "
+                 "looked up in the suttas of Kaccāyana, Rūpasiddhi and "
+                 "Saddanīti, the glossary, the roots, the paradigms and the "
                  "resources.",
         "etiqueta": "Word, term, root or sutta number",
         "boton": "Search",
@@ -127,8 +127,8 @@ T = {
 # Lo que buscar.js escribe: van en el atributo data-textos de la página.
 TEXTOS_JS = {
     "es": {
-        "grupos": {"suttas": "Suttas · Kaccāyana", "saddaniti": "Saddanīti",
-                   "rupasiddhi": "Rūpasiddhi", "glosario": "Glosario",
+        "grupos": {"suttas": "Suttas · Kaccāyana", "rupasiddhi": "Rūpasiddhi",
+                   "saddaniti": "Saddanīti", "glosario": "Glosario",
                    "raices": "Raíces · Saddanīti",
                    "dhatupatha": "Raíces · Dhātupāṭha",
                    "dhatvattha": "Raíces · Dhātvatthasaṅgaha",
@@ -146,8 +146,8 @@ TEXTOS_JS = {
         "quedan": "de {n}",
     },
     "en": {
-        "grupos": {"suttas": "Suttas · Kaccāyana", "saddaniti": "Saddanīti",
-                   "rupasiddhi": "Rūpasiddhi", "glosario": "Glossary",
+        "grupos": {"suttas": "Suttas · Kaccāyana", "rupasiddhi": "Rūpasiddhi",
+                   "saddaniti": "Saddanīti", "glosario": "Glossary",
                    "raices": "Roots · Saddanīti",
                    "dhatupatha": "Roots · Dhātupāṭha",
                    "dhatvattha": "Roots · Dhātvatthasaṅgaha",
@@ -663,7 +663,7 @@ def main():
     glos = datos_glosario()
     informe = []
     for lengua in ("es", "en"):
-        entradas = (suttas(lengua, secc) + saddaniti(lengua) + rupasiddhi(lengua)
+        entradas = (suttas(lengua, secc) + rupasiddhi(lengua) + saddaniti(lengua)
                     + glosario(lengua, glos) + raices(lengua)
                     + dhatupatha(lengua) + dhatvattha(lengua)
                     + dhatvattha_versos(lengua)

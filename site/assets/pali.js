@@ -167,7 +167,8 @@ function exportEPUB() {
   zip.folder('OEBPS').file('style.css', epub_css);
 
   // Spine items
-  var manifest_items = ['<item id="css" href="style.css" media-type="text/css"/>\n'];
+  var manifest_items = ['<item id="css" href="style.css" media-type="text/css"/>\n',
+                        '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>\n'];
   var spine_items = [];
   var toc_items = [];
 
@@ -616,7 +617,7 @@ function toggleTocDrawer(force) {
 }
 document.addEventListener('DOMContentLoaded', function() {
   var toc = document.getElementById('toc');
-  var nav = document.querySelector('.kanda-nav');
+  var nav = document.querySelector('.cap-barra');
   if (!toc || !nav) return;
   toc.classList.add('toc-drawer');
   var b = document.createElement('button');
@@ -693,3 +694,52 @@ document.addEventListener('click', function(e) {
     }
   }
 });
+
+/* ══ El menú del capítulo (2027-01-01; marcado: herramientas/menu_capitulo.py) ══ */
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    var menu = document.querySelector('.cap-menu'); if (!menu) return;
+    var caja = document.getElementById('search-box'), cuenta = document.getElementById('search-count');
+    var filtro = document.querySelector('.cap-filtro'), donde = document.querySelector('.cap-donde');
+    function cerrar() { menu.open = false; }
+    document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) cerrar(); });
+    // «/» abre el menú y lleva a la búsqueda; Escape lo cierra.
+    document.addEventListener('keydown', function (e) {
+      var en = document.activeElement;
+      if (e.key === '/' && !(en && /^(INPUT|TEXTAREA|SELECT)$/.test(en.tagName))) {
+        e.preventDefault(); e.stopPropagation(); menu.open = true; caja.focus();
+      } else if (e.key === 'Escape' && menu.open) {
+        e.stopPropagation(); cerrar(); menu.querySelector('summary').focus();
+      } else if (e.key === 'Enter' && en === caja) { cerrar(); }
+    }, true);
+    // El filtro puesto se ve en la barra aunque el menú esté cerrado.
+    new MutationObserver(function () {
+      filtro.hidden = !cuenta.textContent;
+      filtro.textContent = (parseInt(cuenta.textContent, 10) || 0) + ' § ✕';
+    }).observe(cuenta, { childList: true, characterData: true, subtree: true });
+    filtro.addEventListener('click', function () { caja.value = ''; doSearch(''); });
+    menu.querySelectorAll('.cap-parte').forEach(function (b) { b.addEventListener('click', cerrar); });
+    // La barra dice en qué parte se está: la última cuyo encabezado ya pasó.
+    var barra = document.querySelector('.cap-barra'), titulo = donde.textContent, pedido = false;
+    var cabezas = [].filter.call(document.querySelectorAll('[id^="kanda-"]'), function (h) { return /^kanda-\d+$/.test(h.id); });
+    function situar() {
+      pedido = false;
+      if (document.querySelector('#toc .toc-tema')) return;   // con índice por temas, lo dice el propio índice
+      var y = barra.getBoundingClientRect().bottom + 30, k = null;
+      cabezas.forEach(function (h) { if (h.getBoundingClientRect().top <= y) k = h.id.slice(6); });
+      if (window.scrollY < 200) k = null;
+      var b = k !== null && document.getElementById('knav-' + k);
+      var t = b ? b.textContent : titulo;
+      if (donde.textContent !== t) donde.textContent = t;
+      menu.querySelectorAll('.cap-parte').forEach(function (x) { x.classList.toggle('aqui', x === b); });
+    }
+    addEventListener('scroll', function () { if (!pedido) { pedido = true; requestAnimationFrame(situar); } }, { passive: true });
+  });
+})();
+
+/* Se imprime siempre en claro: en modo oscuro salían las hojas en negro. */
+(function () {
+  var oscuro = false;
+  addEventListener('beforeprint', function () { oscuro = document.body.classList.contains('dark'); document.body.classList.remove('dark'); });
+  addEventListener('afterprint', function () { if (oscuro) document.body.classList.add('dark'); });
+})();

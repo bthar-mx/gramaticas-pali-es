@@ -172,7 +172,7 @@ edita nada dentro de `site/`, con estas excepciones, que son fuente y no salida:
 `site/assets/buscar.js`, los SVG de la marca en `site/assets/` y
 `site/_headers`** — ningún generador los escribe. Todo lo demás lo reconstruye
 entero el hook de pre-commit en cada commit (también
-`site/assets/secciones.json`, que es salida), así que un cambio hecho ahí
+`site/assets/secciones.json` y `site/assets/menus.js`, que son salida), así que un cambio hecho ahí
 desaparece sin avisar y sin dejar rastro. Lo que se edita está en
 `kaccayana/`, `recursos/`, `comun/` y esos archivos de `site/assets/`.
 
@@ -188,6 +188,18 @@ nueva necesita su entrada en `PAGINAS` y la llamada a `insertar`.
 `generar_secciones.py` escribe el mapa §N → capítulo para «Ir a §»; el
 destino se calcula en una sola función de `cabecera.js` (`destinoSutta`).
 Notas de trabajo: `docs/navegacion/etapa-1-cabecera.md`.
+
+**Portada, desplegables y menú del capítulo** (rediseño aprobado por el IEBH,
+2027-01-01). Las obras van siempre en este orden: Kaccāyana, Rūpasiddhi,
+Saddanīti. En la barra de todas las páginas, cada una lleva su desplegable: el
+contenido lo escribe `herramientas/generar_menus.py` en
+`site/assets/menus.js` (**salida**; `generar_todo.py` lo hace lo primero) y el
+aspecto está en `cabecera.css`. Por debajo de 1100 px la barra pasa al botón
+de menú. Las tres baldosas de la portada y la línea de las obras previstas
+salen de `herramientas/portada_obras.py`. En los capítulos sólo quedan a la
+vista el anterior y el siguiente; lo demás va en el menú «Herramientas»
+(«Tools»), que compone `herramientas/menu_capitulo.py`, llamado por
+`cabecera.insertar`.
 
 **La página de cada sutta** (etapa 2, 2026-10-08): `/s/N/` y `/en/s/N/`, 810
 páginas indexadas que escribe `herramientas/generar_hub.py` con el mismo

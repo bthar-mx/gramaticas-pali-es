@@ -197,12 +197,13 @@ PAGINAS = {
                         idioma="solo-es", tema="clase", ctl_tema="#dark-btn"),
 }
 
-NAV = (("kaccayana", "kaccayana/"), ("saddaniti", "saddaniti/"), ("recursos", "recursos/"),
+# El orden de las obras, aquí y en la portada: Kaccāyana, Rūpasiddhi, Saddanīti (IEBH, 2027-01-01)
+NAV = (("kaccayana", "kaccayana/"), ("rupasiddhi", "rupasiddhi/"),
+       ("saddaniti", "saddaniti/"), ("recursos", "recursos/"),
        ("glosario", "recursos/glosario/"), ("clases", "guia-clases/"))
 
-# Rūpasiddhi (desde el 1 de enero de 2027): tras Saddanīti si está, si no tras Kaccāyana
-_i = [s for s, _ in NAV].index("saddaniti" if "saddaniti" in [s for s, _ in NAV] else "kaccayana") + 1
-NAV = NAV[:_i] + (("rupasiddhi", "rupasiddhi/"),) + NAV[_i:]
+# Las obras con desplegable en la barra, en todas las páginas (2027-01-01)
+CON_MENU = ("kaccayana", "rupasiddhi", "saddaniti")
 
 # En inglés de dos URL (los capítulos de /en/) los destinos que tienen
 # conmutador en la propia página se abren en inglés con ?lang=en. Antes el
@@ -210,7 +211,7 @@ NAV = NAV[:_i] + (("rupasiddhi", "rupasiddhi/"),) + NAV[_i:]
 CON_LANG = {"", "kaccayana/", "recursos/", "recursos/glosario/"}
 
 ARCHIVOS_VERSION = ("base.css", "recursos.css", "pali.css", "pali.js",
-                    "cabecera.css", "cabecera.js")
+                    "cabecera.css", "cabecera.js", "menus.js")
 
 
 def version_assets():
@@ -265,8 +266,15 @@ def cabecera_html(clave, idioma="es", otra_url=None, raiz=None):
         cur = ""
         if p["seccion"] == sec:
             cur = ' aria-current="{0}"'.format("page" if p["indice"] else "true")
-        enlaces.append('<a class="cab-enlace" href="{0}" data-cab-t="{1}"{2}>{3}</a>'
-                       .format(href(destino), sec, cur, _e(T[sec])))
+        enlace = ('<a class="cab-enlace" href="{0}" data-cab-t="{1}"{2}>{3}</a>'
+                  .format(href(destino), sec, cur, _e(T[sec])))
+        if sec in CON_MENU:
+            # el panel lo llena assets/menus.js (generar_menus.py)
+            enlace = ('<div class="cab-m" data-menu="{0}">{1}<button type="button" class="cab-m-b" '
+                      'aria-expanded="false" aria-controls="cab-m-{0}" aria-label="{2}">▾</button>'
+                      '<div class="cab-m-p" id="cab-m-{0}" role="region"></div></div>').format(
+                          sec, enlace, _e(T["menu"] + ": " + T[sec]))
+        enlaces.append(enlace)
 
     # el conmutador de lengua
     modo = p["idioma"]
@@ -390,12 +398,14 @@ def insertar(html, clave, idioma="es", otra_url=None, raiz=None):
 
     Es idempotente: si la página ya los lleva (una plantilla que se volviera
     a leer de la salida, por ejemplo), los reemplaza."""
+    import menu_capitulo
     import recursos_comun
     p = PAGINAS[clave]
     r = p["raiz"] if raiz is None else raiz
     v = version_assets()
     html = _BLOQUE.sub("", html)
     html = recursos_comun.componer(html)
+    html = menu_capitulo.componer(html, idioma)
     hojas = ('{ini}\n<link href="https://fonts.googleapis.com" rel="preconnect"/>\n'
              '<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>\n'
              '<link href="{fuentes}" rel="stylesheet"/>\n'
@@ -409,7 +419,8 @@ def insertar(html, clave, idioma="es", otra_url=None, raiz=None):
               .format(ini=MARCA_INI, fin=MARCA_FIN, r=r, v=v, ocultos=ocultos(clave)))
     barra = "{0}\n{1}{2}\n".format(MARCA_INI, cabecera_html(clave, idioma, otra_url, r),
                                    MARCA_FIN)
-    guion = ('{ini}\n<script defer src="{r}assets/cabecera.js?v={v}"></script>\n{fin}\n'
+    guion = ('{ini}\n<script defer src="{r}assets/cabecera.js?v={v}"></script>\n'
+             '<script defer src="{r}assets/menus.js?v={v}"></script>\n{fin}\n'
              .format(ini=MARCA_INI, fin=MARCA_FIN, r=r, v=v))
     for marca in ("</head>", "</body>"):
         if html.count(marca) != 1:

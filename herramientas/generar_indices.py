@@ -23,12 +23,12 @@ import json
 import os
 import re
 import sys
-import unicodedata
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 
 from generar_capitulo import CAPITULOS, parsear, version_assets  # noqa: E402
+import portada_obras
 import cabecera  # noqa: E402
 from generar_secciones import mapa as mapa_secciones  # noqa: E402
 
@@ -68,79 +68,6 @@ DETALLE = {
     6: "§406–§523, en cuatro kaṇḍas.",
 }
 
-OBRAS = [
-    ("kaccayana/", "Kacc<span class=\"dia\">ā</span>yana-By<span class=\"dia\">ā"
-     "</span>kara<span class=\"dia\">ṇ</span>a<span class=\"dia\">ṃ</span>",
-     "Gramática de Kaccāyana. La más antigua de las gramáticas pāḷi. "
-     "Edición base: Bhikkhu Nandisena."),
-    (None, "Nyāsa",
-     "Atribuido a Vimalabuddhi (siglo XI), y llamado también "
-     "<i>Mukhamattadīpanī</i>. El comentario clásico de la gramática de "
-     "Kaccāyana: recorre los aforismos uno a uno y suple lo que la brevedad "
-     "del aforismo calla. El proyecto ya lo consulta y utiliza como fuente "
-     "de segunda capa."),
-    ("rupasiddhi/", "Padarūpasiddhi y su Ṭīkā",
-     "De Buddhappiya (siglos XII–XIII), llamado también Dīpaṅkara. Reordena por temas, en "
-     "siete secciones, el material de Kaccāyana, y forma cada palabra "
-     "paso a paso, aforismo por aforismo. La Ṭīkā, obra del mismo autor,"
-     " explica lo que el texto deja implícito. Las dos se traducen "
-     "juntas, capítulo por capítulo, con los mismos números y enlaces de"
-     " una a otra."),
-    ("saddaniti/", "Saddanīti · Padamālā y Suttamālā",
-     "De Aggavaṃsa (siglo XII). La gramática pāḷi más extensa. "
-     "Traducción de Padamālā, la serie de las formas, y de Suttamālā, la "
-     "parte de los aforismos, con ayuda del nissaya de Sayadaw U Budh."),
-    (None, "Nirutti-dīpanī",
-     "De Ledi Sayadaw. Explicación propia, en pāḷi, de los aforismos de la "
-     "gramática de Moggallāna."),
-]
-
-# Obras previstas con aviso: su tarjeta es un botón que abre una ventana con
-# este texto (es, en), y en lugar de «prevista» lleva la leyenda de LEYENDAS,
-# con la fecha. Pedidos del IEBH, 2026-12-22. Cuando la obra se publique
-# basta con poner su dirección en OBRAS, en lugar de None: la tarjeta pasa a
-# ser un enlace y el aviso deja de salir.
-AVISOS = {
-    "Saddanīti · Padamālā y Suttamālā": (
-        "La traducción de Saddanīti —Padamālā (capítulos I–XIV) y Suttamālā "
-        "(capítulos XX–XXVIII)— estará disponible en español a partir del 1 de "
-        "enero de 2027. La edición inglesa de Suttamālā saldrá en borrador; la "
-        "de Padamālā, más adelante. La traducción se ha hecho con ayuda del "
-        "nissaya de Sayadaw U Budh, que da el pāḷi de las dos partes palabra "
-        "por palabra con su sentido en birmano.",
-        "The translation of Saddanīti, Padamālā (chapters I–XIV) and Suttamālā "
-        "(chapters XX–XXVIII), will be available in Spanish from 1 January 2027. "
-        "The English of Suttamālā will appear as a draft; that of Padamālā will "
-        "follow later. The translation was made with the help of Sayadaw U "
-        "Budh's nissaya, which gives the Pāḷi of both parts word by word with "
-        "its meaning in Burmese."),
-    # pedido del IEBH, 2026-12-26: sin fecha exacta ni orden de las lenguas
-    "Padarūpasiddhi y su Ṭīkā": (
-        "La traducción de Padarūpasiddhi y de su Ṭīkā, en español y en inglés, "
-        "está en preparación, con la guía de las clases del Ven. U Sīlānanda. "
-        "Los primeros capítulos se publicarán a comienzos de 2027.",
-        "The translation of Padarūpasiddhi and its Ṭīkā, in Spanish and in "
-        "English, is in preparation, guided by the classes of the Ven. U "
-        "Sīlānanda. The first chapters will be published in early 2027."),
-}
-LEYENDAS = {
-    "Saddanīti · Padamālā y Suttamālā": ("Próximamente · 1 de enero de 2027",
-                                         "Coming soon · 1 January 2027"),
-    "Padarūpasiddhi y su Ṭīkā": ("Próximamente · comienzo de 2027",
-                                 "Coming soon · early 2027"),
-}
-
-# Títulos de tarjeta que cambian con la lengua (los demás son nombres pāḷi).
-TITULOS_EN = {
-    "Padarūpasiddhi y su Ṭīkā": "Padarūpasiddhi and its Ṭīkā",
-    "Saddanīti · Padamālā y Suttamālā": "Saddanīti · Padamālā and Suttamālā",
-}
-
-
-def titulo_bi(titulo):
-    """El título de una tarjeta en las dos lenguas, si cambia de una a otra."""
-    en = TITULOS_EN.get(titulo)
-    return bi(titulo, en) if en and en != titulo else titulo
 
 RECURSOS = [
     ("sandhi/", "__SANDHI_BADGE__", "Sandhi — referencia interactiva",
@@ -967,8 +894,6 @@ GRUPOS_RECURSOS = [
     ]),
 ]
 
-NUMEROS = {1: ("Una", "One"), 2: ("dos", "two"), 3: ("tres", "three"),
-           4: ("cuatro", "four"), 5: ("cinco", "five"), 6: ("seis", "six")}
 
 
 def rango(ns):
@@ -1044,54 +969,6 @@ def grupos_recursos():
     return "\n".join(bloques)
 
 
-def id_aviso(titulo):
-    llano = unicodedata.normalize("NFD", titulo.lower())
-    return "aviso-" + re.sub(r"[^a-z]", "", llano)
-
-
-# Las obras publicadas enteras llevan en su tarjeta la versión, en lugar de «en curso»
-# (2027-01-01): la misma que su portada, tomada de la lista VERSIONES de su generador.
-VERSION_DE = {"saddaniti/": "generar_saddaniti", "rupasiddhi/": "generar_rupasiddhi"}
-
-
-def version_obra(href):
-    if href not in VERSION_DE:
-        return None
-    import importlib
-    return importlib.import_module(VERSION_DE[href]).VERSIONES[-1][0]
-
-
-def tarjeta_obra(href, titulo, desc):
-    """La tarjeta de una obra que no es Kaccāyana: enlace si está publicada,
-    botón si tiene aviso, y si no, sólo texto."""
-    pronto = not href and titulo in LEYENDAS
-    v = version_obra(href)
-    estado = (bi("Versión " + v, "Version " + v) if v else bi("en curso", "in progress") if href
-              else bi(*LEYENDAS[titulo]) if pronto else bi("prevista"))
-    dentro = ('<span class="ini-prev-e{3}">{0}</span>'
-              '<span class="ini-prev-t">{1}</span>'
-              '<span class="ini-prev-d">{2}</span>').format(
-                  estado, titulo_bi(titulo), bi(desc), " pronto" if pronto else "")
-    if href:
-        return '<li><a class="ini-prev activa" href="{0}">{1}</a></li>'.format(href, dentro)
-    if titulo in AVISOS:
-        return ('<li><button class="ini-prev activa" type="button" '
-                'aria-haspopup="dialog" onclick="var d=document.getElementById('
-                "'{0}'" ');d.showModal?d.showModal():d.setAttribute(\'open\',\'\')">'
-                '{1}</button></li>').format(id_aviso(titulo), dentro)
-    return '<li class="ini-prev">{0}</li>'.format(dentro)
-
-
-def ventana_aviso(titulo):
-    """La ventana del aviso. Se cierra con su botón, con Esc y pulsando fuera."""
-    i = id_aviso(titulo)
-    return ('<dialog class="ini-aviso" id="{0}" aria-labelledby="{0}-t" '
-            'onclick="if(event.target===this)this.close()">'
-            '<form method="dialog"><h3 id="{0}-t">{1}</h3><p>{2}</p>'
-            '<button class="ini-btn prim">{3}</button></form></dialog>\n').format(
-                i, titulo_bi(titulo), bi(*AVISOS[titulo]), bi("Cerrar", "Close"))
-
-
 def portada(pub):
     secc = mapa_secciones()
     caps = secc["capitulos"]
@@ -1119,37 +996,12 @@ def portada(pub):
                 '<span class="ini-cap-r">{2}</span></div></li>'.format(
                     num, nombre, bi(es, en)))
 
-    n_pub = len(pub)
-    kacc = OBRAS[0]
-    previstas = [o for o in OBRAS if not o[0]]
-    en_curso = len(OBRAS) - len(previstas)
-    resumen = bi("{0} {1} en curso, {2} previstas".format(
-                     NUMEROS[en_curso][0].capitalize(),
-                     "traducción" if en_curso == 1 else "traducciones",
-                     NUMEROS[len(previstas)][0]),
-                 "{0} {1} in progress, {2} planned".format(
-                     NUMEROS[en_curso][1].capitalize(),
-                     "translation" if en_curso == 1 else "translations",
-                     NUMEROS[len(previstas)][1]))
-    obra = (
-        '<article class="ini-obra">\n'
-        '<div class="ini-obra-cab"><h3><a href="kaccayana/">{titulo}</a></h3>'
-        '<span class="ini-estado">{estado}</span></div>\n'
-        '<p class="ini-obra-d">{desc}</p>\n'
-        '<ul class="ini-caps">\n{baldosas}\n</ul>\n'
-        '</article>').format(
-            titulo=kacc[1], desc=bi(kacc[2]), baldosas="\n".join(baldosas),
-            estado=bi("{0} de {1} capítulos · {2}".format(n_pub, len(CAPITULOS_KACC), total),
-                      "{0} of {1} chapters · {2}".format(n_pub, len(CAPITULOS_KACC), total)))
-    otras = "\n".join(tarjeta_obra(*o) for o in OBRAS[1:])
-    avisos = "".join(ventana_aviso(t) for _h, t, _d in previstas if t in AVISOS)
-
     heroe = (
         '<p class="idx-lede ini-lede">' + bi(
-            'Traducciones al español de las gramáticas clásicas pāḷi, con '
+            'Traducciones al español y al inglés de las gramáticas clásicas pāḷi, con '
             'glosario terminológico común y concordancia entre las obras. '
             'Un término pāḷi se traduce siempre igual en todas ellas.',
-            'English translations of the classical Pāḷi grammars, with a '
+            'Translations of the classical Pāḷi grammars into Spanish and English, with a '
             'shared terminological glossary and a concordance between the '
             'works. A Pāḷi term is always translated the same way in all of '
             'them.') + '</p>\n'
@@ -1160,10 +1012,7 @@ def portada(pub):
 
     cuerpo = (
         heroe +
-        '<section class="ini-sec" aria-labelledby="t-obras">\n'
-        '<div class="ini-sec-cab"><h2 id="t-obras">' + bi('Obras') + '</h2>'
-        '<span>' + resumen + '</span></div>\n'
-        + obra + '\n<ul class="ini-prevs">\n' + otras + '\n</ul>\n' + avisos + '</section>\n\n'
+        portada_obras.seccion(bi, "\n".join(baldosas), len(pub), len(CAPITULOS_KACC), total) + '\n'
         '<section class="ini-sec" id="recursos" aria-labelledby="t-recursos">\n'
         '<div class="ini-sec-cab"><h2 id="t-recursos">' + bi('Recursos') + '</h2>'
         '<a href="recursos/">' + bi('Todos los recursos →', 'All resources →')
@@ -1190,21 +1039,19 @@ def portada(pub):
 
     return pagina(
         assets_v=version_assets(), clase_main="idx ini",
-        titulo="Gramáticas Pāḷi en español",
-        descripcion="Traducciones al español de las gramáticas clásicas de la "
+        titulo="Gramáticas Pāḷi",
+        descripcion="Traducciones al español y al inglés de las gramáticas clásicas de la "
                     "lengua pāḷi. Instituto de Estudios Buddhistas Hispano.",
         raiz="",
         eyebrow="Instituto de Estudios Buddhistas Hispano",
-        lang_en="Pāḷi Grammars in English",
-        descripcion_en="English translations of the classical grammars of the "
-                       "Pāḷi language. Instituto de Estudios Buddhistas Hispano.",
+        lang_en="Pāḷi Grammars",
+        descripcion_en="Translations of the classical grammars of the Pāḷi "
+                       "language into Spanish and English. Instituto de Estudios Buddhistas Hispano.",
         # El inglés es el mismo que ya llevaba `lang_en` para la pestaña del
         # navegador, de modo que el título de la página y el de la pestaña
         # dicen lo mismo.
-        h1=bi('Gramáticas P<span class="dia">ā</span><span class="dia">ḷ</span>i '
-              'en español',
-              'P<span class="dia">ā</span><span class="dia">ḷ</span>i '
-              'Grammars in English'),
+        h1=bi('Gramáticas P<span class="dia">ā</span><span class="dia">ḷ</span>i',
+              'P<span class="dia">ā</span><span class="dia">ḷ</span>i Grammars'),
         cuerpo=cuerpo,
         pie=(bi('Edición con DOI', 'Edition with DOI')
              + ' <a href="https://doi.org/10.5281/zenodo.21948010">'
@@ -1216,23 +1063,25 @@ def portada(pub):
              + '\n  {0}.').format(FUENTES))
 
 
+def fila_kacc(href, num, titulo, insignia, desc):
+    """Una fila de la lista de capítulos, con la forma de las de Rūpasiddhi y Saddanīti."""
+    et, fin = ('a href="{0}"'.format(href), "a") if href else ('div class="pend"', "div")
+    return ('  <li><{0}><span class="n">{1}</span><span class="p" lang="pi">{2}</span>'
+            '<span class="e">{3}</span><span class="t">{4}</span></{5}></li>').format(
+                et, num, titulo, insignia, desc, fin)
+
+
 def indice_kaccayana(pub):
-    tarjetas = []
+    filas = []
     for num, titulo, _clave, desc in CAPITULOS_KACC:
         if num in pub:
             slug, n = pub[num]
             detalle = DETALLE.get(num, "")
             d = (bi(desc) + " " + (bi(detalle) if detalle else "")
                  + " " + bi("Traducción completa.")).replace("  ", " ").strip()
-            tarjetas.append(tarjeta(
-                slug + "/", bi("{0} suttas".format(n),
-                               "{0} suttas".format(n)),
-                "{0} · {1}".format(num, titulo), d,
-                traducir_titulo=False))
+            filas.append(fila_kacc(slug + "/", num, titulo, "{0} suttas".format(n), d))
         else:
-            tarjetas.append(tarjeta(None, "prevista",
-                                    "{0} · {1}".format(num, titulo), desc,
-                                    wip=True, traducir_titulo=False))
+            filas.append(fila_kacc(None, num, titulo, bi("prevista"), bi(desc)))
 
     cuerpo = (
         '<p class="idx-lede">' + bi(
@@ -1261,16 +1110,16 @@ def indice_kaccayana(pub):
             'is the corresponding number in Padarūpasiddhi; the one in '
             'parentheses is that of Saddanīti-Suttamālā, absent in some '
             'suttas.') + '</p>\n'
-    ).format(lista(tarjetas))
+    ).format('<ul class="kc-caps">\n' + "\n".join(filas) + '\n</ul>')
 
     return pagina(
-        assets_v=version_assets(),
-        titulo="Kaccāyana-Byākaraṇaṃ · Gramáticas Pāḷi en español",
+        assets_v=version_assets(), clase_main="idx kc-libro",
+        titulo="Kaccāyana-Byākaraṇaṃ · Gramáticas Pāḷi",
         descripcion="Traducción al español de la gramática de Kaccāyana, "
                     "capítulo por capítulo.",
         raiz="../",
         eyebrow=bi("Gramática de Kaccāyana"),
-        lang_en="Kaccāyana-Byākaraṇaṃ · Pāḷi Grammars in English",
+        lang_en="Kaccāyana-Byākaraṇaṃ · Pāḷi Grammars",
         descripcion_en="English translation of Kaccāyana's grammar, chapter "
                        "by chapter.",
         h1='Kacc<span class="dia">ā</span>yana-By<span class="dia">ā</span>'
@@ -1447,11 +1296,11 @@ def indice_recursos():
 
     return pagina(
         assets_v=version_assets(),
-        titulo="Recursos · Gramáticas Pāḷi en español",
+        titulo="Recursos · Gramáticas Pāḷi",
         descripcion="Material de apoyo para el estudio de la gramática pāḷi: "
                     "reglas, tablas y glosarios.",
         raiz="../",
-        lang_en="Resources · Pāḷi Grammars in English",
+        lang_en="Resources · Pāḷi Grammars",
         descripcion_en="Reference material for the study of Pāḷi grammar: "
                        "rules, tables and glossaries.",
         principal=principal)

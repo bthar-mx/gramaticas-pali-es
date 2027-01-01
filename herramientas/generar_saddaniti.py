@@ -1142,61 +1142,10 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
     html = cabecera.insertar(html, "saddaniti", idioma=lengua, otra_url=otra_url, raiz=raiz)
-    return con_menu(html, lengua, raiz)
+    return html
 
 
 # ---------------------------------------------------------------- el menú
-
-MENU_CSS = """<style id="sad-menu-css">
-/* Menú de Saddanīti (vista previa; al publicar pasa a cabecera.css y cabecera.py) */
-.cab .sad-m{position:relative;display:flex;align-items:center}
-.cab .sad-m>a.cab-enlace{padding-right:4px}
-.cab button.sad-m-b{display:inline-flex;align-items:center;justify-content:center;width:26px;min-height:44px;
- margin:0;padding:0;border:0;border-radius:8px;background:none;color:var(--accent);cursor:pointer;font:500 12px/1 var(--sans)}
-.cab button.sad-m-b:hover{background:var(--accent-bg)}
-.cab .sad-m::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
-.cab .sad-m-p{display:none;position:fixed;top:var(--cabecera-h);left:50%;transform:translateX(-50%);z-index:200;
- width:min(820px,calc(100vw - 32px));max-height:calc(100vh - var(--cabecera-h) - 16px);overflow:auto;
- gap:28px;padding:16px 20px;background:var(--bg2);color:var(--text);border:1px solid var(--border);
- border-radius:0 0 12px 12px;box-shadow:0 12px 28px rgba(0,0,0,.16);font:400 14px/1.35 var(--sans)}
-@media (hover:hover){.cab .sad-m:hover .sad-m-p{display:flex}}
-.cab .sad-m.abierto .sad-m-p{display:flex}
-.cab .sad-m-libro{flex:1;min-width:0}
-.cab .sad-m-libro>a{display:block;padding:2px 6px 6px;margin:0 0 4px;border-bottom:1px solid var(--border);
- font:700 17px/1.3 var(--serif);color:var(--text);text-decoration:none}
-.cab .sad-m-libro>a span{font:400 12px var(--sans);color:var(--text2);margin-left:6px}
-.cab .sad-m ul{list-style:none;margin:0;padding:0}
-.cab .sad-m li a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;color:var(--text);text-decoration:none}
-.cab .sad-m li a:hover,.cab .sad-m li a[aria-current]{background:var(--accent-bg)}
-.cab .sad-m li a[aria-current]{box-shadow:inset 3px 0 0 var(--accent-mid)}
-.cab .sad-m li a b{flex:none;min-width:3.9em;font:600 12px var(--sans);color:var(--text2)}
-.cab .sad-m li a i{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-style:normal;font-family:var(--serif);font-size:15px}
-.cab .sad-m li a em{font-style:normal;font-size:11px;color:var(--rakta);margin-left:auto;white-space:nowrap}
-.cab .sad-m ul.sad-m-c{margin:0 0 4px 4.3em;padding-left:10px;border-left:2px solid var(--border)}
-.cab .sad-m ul.sad-m-c a{font-size:13px;color:var(--accent);padding:3px 6px}
-.cab .sad-m-libro>a.sad-m-intro{font:600 14px/1.3 var(--sans);color:var(--accent);border-bottom:0;margin:0 0 6px}
-.cab .sad-m-libro>a.sad-m-intro span{color:var(--rakta)}
-.cab .sad-m-sin{margin:0 0 4px;padding:2px 6px 6px;border-bottom:1px solid var(--border);font:700 17px/1.3 var(--serif);color:var(--text2)}
-.cab .sad-m-sin span{font:400 12px var(--sans);margin-left:6px}
-.cab .sad-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
-.cab .sad-m-nota a{color:var(--accent)}
-@media (max-width:1000px){
- .cab-js .cab .sad-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
- .cab-js .cab .sad-m>a.cab-enlace{flex:1;border-bottom:0}
- .cab-js .cab button.sad-m-b{width:48px;min-height:48px;font-size:15px}
- .cab .sad-m::after{display:none}
- .cab .sad-m-p{position:static;transform:none;width:100%;max-height:none;flex-direction:column;gap:14px;
-  padding:6px 0 12px 10px;border:0;border-radius:0;box-shadow:none;background:none}
- .cab .sad-m li a{padding:8px 6px}
-}
-</style>"""
-
-MENU_JS = """<script>(function(){var m=document.querySelector('.sad-m');if(!m)return;var b=m.querySelector('.sad-m-b');
-b.addEventListener('click',function(ev){ev.stopPropagation();var a=!m.classList.contains('abierto');
-m.classList.toggle('abierto',a);b.setAttribute('aria-expanded',a)});
-document.addEventListener('click',function(ev){if(!m.contains(ev.target)){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
-document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
-})();</script>"""
 
 MENU_T = {
     "es": {"libros": "Libros y capítulos de Saddanīti", "abrir": "Abrir el menú de Saddanīti",
@@ -1238,40 +1187,24 @@ def menu_html(lengua, raiz):
                 url_cap(c, lengua, raiz), cur, c["num"], c["pali"], marca)
             cs = cuadros(c, lengua, raiz)
             if cs:
-                li += '<ul class="sad-m-c">{0}</ul>'.format("".join(
+                li += '<ul class="cab-m-c">{0}</ul>'.format("".join(
                     '<li><a href="{0}">{1}</a></li>'.format(u, rot) for u, rot, _ in cs))
             items.append(li + "</li>")
         if items:
             cab = '<a href="{0}{1}saddaniti/{2}/" lang="pi">{3}<span>{4}</span></a><ul>{5}</ul>'.format(
                 raiz, pre, libro, nombre, sub, "".join(items))
         else:
-            cab = '<p class="sad-m-sin" lang="pi">{0}<span>{1} · {2}</span></p>'.format(nombre, sub, m["prep"])
-        cols.append('<div class="sad-m-libro">{0}{1}</div>'.format(
-            cab, '<p class="sad-m-nota">{0}</p>'.format(m["dhatu"].format(raiz)) if libro == "padamala" else ""))
+            cab = '<p class="cab-m-sin" lang="pi">{0}<span>{1} · {2}</span></p>'.format(nombre, sub, m["prep"])
+        cols.append('<div class="cab-m-libro">{0}{1}</div>'.format(
+            cab, '<p class="cab-m-nota">{0}</p>'.format(m["dhatu"].format(raiz)) if libro == "padamala" else ""))
     if hay_intro():
         # el español de la introducción está aprobado (IEBH, 2026-12-25): sin rótulo
-        cols[0] = cols[0].replace('<div class="sad-m-libro">', '<div class="sad-m-libro"><a class="sad-m-intro" '
+        cols[0] = cols[0].replace('<div class="cab-m-libro">', '<div class="cab-m-libro"><a class="cab-m-intro" '
                                   'href="{0}">{1}{2}</a>'.format(
                                       url_intro(lengua, raiz), m["intro"],
                                       "" if lengua == "es" else "<span>{0}</span>".format(
                                           m["borr_intro_en"] if intro_en() else m["borr_intro"])), 1)
-    return ('<div class="sad-m-p" id="sad-m-p" role="region" aria-label="{0}">{1}</div>'.format(
-        m["libros"], "".join(cols)))
-
-
-def con_menu(html, lengua, raiz):
-    """El enlace «Saddanīti» de la barra, con su desplegable: libro → capítulo → cuadros
-    (IEBH, 2026-12-24)."""
-    m = re.search(r'<a class="cab-enlace" href="[^"]*" data-cab-t="saddaniti"[^>]*>[^<]*</a>', html)
-    if not m:
-        raise Error("la barra no tiene el enlace de Saddanīti")
-    nuevo = ('<div class="sad-m">{0}<button type="button" class="sad-m-b" aria-expanded="false" '
-             'aria-controls="sad-m-p" aria-label="{1}">▾</button>{2}</div>').format(
-        m.group(0), MENU_T[lengua]["abrir"], menu_html(lengua, raiz))
-    html = html[:m.start()] + nuevo + html[m.end():]
-    html = cambiar(html, "</head>", MENU_CSS + "\n</head>")
-    i = html.rindex("</body>")
-    return html[:i] + MENU_JS + "\n" + html[i:]
+    return "".join(cols)          # el panel lo pone la barra: generar_menus.py
 
 
 # ---------------------------------------------------------------- cada sutta
