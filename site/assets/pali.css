@@ -1587,7 +1587,7 @@ html[data-ver="pali"] .dos-textos :is(.sutta-body, .sad-pasaje, .rs-pasaje):has(
 .con-cita .sutta-card { position: relative; }
 .sutta-card > .cit-b { position: absolute; top: 9px; right: 42px; }
 .con-cita .sutta-card > .sutta-header .sutta-meta { padding-right: 36px; }
-.con-cita .sutta-footer :is(.share-btn, .copy-btn) { display: none; }   /* ya están en el menú; Kaccāyana conserva los suyos */
+.con-cita .sutta-footer :is(.share-btn, .copy-btn) { display: none; }   /* ya están en el menú */
 .rs-sub .cit-b, .kanda-heading .cit-b, .rs-ir .cit-b { margin-left: 4px; }
 .cit-tip { position: fixed; z-index: 410; max-width: min(260px, calc(100vw - 16px)); padding: .35rem .6rem; font: 400 12px/1.35 var(--sans); color: var(--bg); background: var(--text); border-radius: 6px; pointer-events: none; }
 .cit-tip[hidden] { display: none; }

@@ -212,11 +212,12 @@ comportamiento en `pali.js`. En los maestros de Saddanīti una nota puede llevar
 nombre (`[^saliṅga]`): el generador renumera entonces todas las del capítulo.
 
 **El botón «···», los enlaces y el índice por temas** (IEBH, 2027-01-01). En todos
-los capítulos de Saddanīti, Rūpasiddhi y su Ṭīkā, cada sutta y cada pasaje lleva
-un botón para citar, copiar y compartir: el marcado lo pone
+los capítulos de Kaccāyana, Rūpasiddhi, su Ṭīkā y Saddanīti, cada sutta y cada
+pasaje lleva un botón para citar, copiar y compartir: el marcado lo pone
 `herramientas/citar.py`; el menú está en `pali.js` y el aspecto en `pali.css`. El
 enlace de un pasaje de Saddanīti es la página y la línea de Smith
-(`#smith-99-12`). Kaccāyana conserva los botones del pie de la tarjeta. Un enlace
+(`#smith-99-12`). En Kaccāyana la cita acredita la traducción como el pie de sus
+páginas: Bhikkhu Nandisena (IEBH). Un enlace
 compartido conserva su lengua: a quién se lleva a la otra lo decide
 `cabecera.guion_lengua`, y sólo desde las páginas de dos lenguas y una dirección.
 El índice lateral por temas lo pone `herramientas/indice_temas.py` en los

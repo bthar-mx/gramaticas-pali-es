@@ -2,7 +2,7 @@
 """
 El botón «···» de cada sutta y de cada pasaje (IEBH, 2027-01-01): citar, copiar el
 pāḷi o la traducción, copiar el enlace y compartir. En todos los capítulos de
-Padamālā, Suttamālā, Rūpasiddhi y su Ṭīkā.
+Kaccāyana, Rūpasiddhi y su Ṭīkā, Padamālā y Suttamālā.
 
 poner() lo llama cada generador al final de un capítulo. Aquí sólo va el marcado:
 el menú y lo que copia están en pali.js («Citar, copiar y compartir») y el
@@ -17,9 +17,9 @@ import re
 
 BASE = "https://gramaticas.buddha-dhamma.net"
 T = {"es": dict(pasaje="Citar, copiar o compartir este pasaje", sutta="Citar, copiar o compartir este sutta",
-                trad="Traducción: IEBH, versión {0}{1}.", borr=" (borrador)"),
+                trad="Traducción: {2}, versión {0}{1}.", borr=" (borrador)"),
      "en": dict(pasaje="Quote, copy or share this passage", sutta="Quote, copy or share this sutta",
-                trad="Translation: IEBH, version {0}{1}.", borr=" (draft)")}
+                trad="Translation: {2}, version {0}{1}.", borr=" (draft)")}
 ICO = ('<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4.5" cy="10" r="1.6"/>'
        '<circle cx="10" cy="10" r="1.6"/><circle cx="15.5" cy="10" r="1.6"/></svg>')
 
@@ -35,7 +35,7 @@ def _boton(lengua, que, ancla, ref):
             'aria-label="{0}: {1}" data-tip="{0}" data-a="{2}" data-ref="{1}">{3}</button>').format(t, r, ancla, ICO)
 
 
-def poner(html, lengua, obra, url, version, borrador):
+def poner(html, lengua, obra, url, version, borrador=False, traductor="IEBH"):
     """obra: «Aggavaṃsa, Saddanīti, Padamālā, V. …»; url: «/en/saddaniti/…/»."""
     i = html.index("</head>")
     cab, c = html[:i], html[i:]
@@ -95,12 +95,20 @@ def poner(html, lengua, obra, url, version, borrador):
     for j in range(1, len(trozos)):
         x = trozos[j]
         sid = re.match(r'<div class="sutta-card[^"]*" id="([^"]+)">', x)
-        ref = "§" + _plano(re.search(r'<span class="sutta-ref">(.*?)</span>', x, re.S)[1]).rstrip(".")
+        kacc = 'class="sutta-concord"' in x.split('<div class="sutta-body">')[0]
+        if sid[1] == "intro":           # los versos introductorios de Kaccāyana (Sandhi y Ākhyāta)
+            tit = _plano(re.search(r'<span class="sutta-pali-title">(.*?)</span>', x, re.S)[1])
+            ref = tit[0].lower() + tit[1:]
+        elif kacc:                      # Kaccāyana: su número y, entre paréntesis, los de las otras dos
+            con = _plano(re.search(r'<div class="sutta-concord">(.*?)</div>', x, re.S)[1])
+            ref = "§{0} ({1})".format(sid[1][1:], re.sub(r"(Rū|Sad) ", r"\1. §", con))
+        else:
+            ref = "§" + _plano(re.search(r'<span class="sutta-ref">(.*?)</span>', x, re.S)[1]).rstrip(".")
         s = re.search(r'<div class="sad-concord">(.*?)</div>', x, re.S)
         kc = re.search(r'<div class="sutta-breakdown">(.*?)</div>', x, re.S)
         if s:
             ref += " ({0})".format(_plano(s[1]).split(" · ")[0])
-        elif kc and _plano(kc[1]).startswith("Kacc. §"):
+        elif not kacc and kc and _plano(kc[1]).startswith("Kacc. §"):
             ref += " ({0})".format(_plano(kc[1]))
         y, k = re.subn(r'\n?<div class="sutta-body">', lambda m: _boton(lengua, "sutta", ancla(sid[1]), ref) + m[0], x, count=1)
         if k != 1:
@@ -111,6 +119,6 @@ def poner(html, lengua, obra, url, version, borrador):
     if not vistos:
         raise ValueError("citar: capítulo sin pasajes ni suttas")
     t = T[lengua]
-    cita = {"obra": obra, "trad": t["trad"].format(version, t["borr"] if borrador else ""), "url": BASE + url}
+    cita = {"obra": obra, "trad": t["trad"].format(version, t["borr"] if borrador else "", traductor), "url": BASE + url}
     f = n.rindex("<script")              # antes del último guion de la página; pali.js lo lee al pulsar
     return cab + n[:f] + "<script>window.CITA=" + json.dumps(cita, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n" + n[f:]

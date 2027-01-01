@@ -842,7 +842,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // ─── Citar, copiar, enlazar y compartir ──────────────────────────
 /* El botón «···» de cada sutta y de cada pasaje (IEBH, 2027-01-01), en los capítulos
-   de Saddanīti, Rūpasiddhi y su Ṭīkā. CITA (obra, versión, dirección pública), el ancla
+   de Kaccāyana, Rūpasiddhi, su Ṭīkā y Saddanīti. CITA (obra, versión, dirección pública), el ancla
    y la referencia de cada botón los escribe herramientas/citar.py. */
 document.addEventListener('DOMContentLoaded', function () {
   if (!window.CITA) return;
@@ -855,7 +855,7 @@ document.addEventListener('DOMContentLoaded', function () {
     b: 'Citar, copiar o compartir', pali: 'Copiar el pāḷi', tr: 'Copiar la traducción', cita: 'Citar',
     citas: 'Pāḷi, traducción y referencia', link: 'Copiar el enlace', share: 'Compartir…', ok: '✓ Copiado', mal: 'No se pudo copiar'
   };
-  var FUERA = '.fn-tip,.fn-sup,.cit-b,.cit-anc,.sad-concord,.collapsible-btn,.collapsible-content,.sutta-enlaces,.sutta-footer,.rs-ir,.rs-sin,.rs-sub,hr,script,style,svg';
+  var FUERA = '.fn-tip,.fn-sup,.cit-b,.cit-anc,.sad-concord,.collapsible-btn,.collapsible-content,.sutta-enlaces,.sutta-footer,.rs-ir,.rs-sin,.rs-sub,.ref-tip-box,.tip-box,.sutta-ref-num,hr,script,style,svg';
   var BLOQUE = /^(P|DIV|LI|UL|OL|TABLE|BLOCKQUOTE|H[1-6]|DL|DT|DD|FIGURE|CAPTION)$/;
 
   /* Texto corrido: sin llamadas de nota, un renglón por verso o fila. */
@@ -880,9 +880,16 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   function partes(o) {
     var P = [], R = [], rot = 0 /* los rótulos van por pares: pāḷi y traducción */, t = o.querySelector('.sutta-pali-title'), c = o.querySelector('.sutta-body') || o;
-    if (t && !t.classList.contains('rs-dup')) P.push(plano(t));   // rs-dup: el cuerpo lo repite
+    if (t && o.id !== 'intro' && !t.classList.contains('rs-dup')) P.push(plano(t));   // rs-dup: el cuerpo lo repite
     [].forEach.call(c.children, function (x) {
       if (x.matches(FUERA)) return;
+      if (x.matches('.intro-block')) {        // versos introductorios de Kaccāyana
+        [].forEach.call(x.children, function (v) {
+          var n = '(' + plano(v.querySelector('.intro-num')) + ') ';
+          P.push(n + plano(v.querySelector('.intro-pali'))); R.push(n + plano(v.querySelector('.intro-trans')));
+        });
+        return;
+      }
       var s = plano(x);
       if (s) (x.classList.contains('pali-block') || (x.classList.contains('sad-rotulo') && rot++ % 2 === 0) ? P : R).push(s);
     });
@@ -896,7 +903,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   var m = d.createElement('div'), voz = d.createElement('div'), bot = null, obj = null, reloj = 0;
-  var tip = d.createElement('div'), mudo = false, espera = 0;
+  var tip = d.createElement('div'), mudo = false, sube = false, espera = 0;
   m.className = 'cit-m'; m.id = 'cit-menu'; m.hidden = true; m.setAttribute('role', 'menu'); m.setAttribute('aria-label', T.b);
   voz.className = 'cit-voz'; voz.setAttribute('aria-live', 'polite');
   var IT = [['cita', T.cita, T.citas], ['pali', T.pali], ['tr', T.tr], ['link', T.link]];
@@ -924,12 +931,17 @@ document.addEventListener('DOMContentLoaded', function () {
     var p = partes(obj);
     m.querySelector('[data-m=pali]').hidden = !p.pali; m.querySelector('[data-m=tr]').hidden = !p.tr;
     m.hidden = false; b.setAttribute('aria-expanded', 'true');
-    var r = b.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight, ancho = d.documentElement.clientWidth;
-    var x = Math.max(8, Math.min(r.left, ancho - w - 8)), y = r.bottom + 4;
-    if (y + h > window.innerHeight - 60 && r.top - h - 4 > 120) y = r.top - h - 4;
-    m.style.left = x + window.scrollX + 'px'; m.style.top = y + window.scrollY + 'px';
+    var r = b.getBoundingClientRect(), h = m.offsetHeight;
+    sube = r.bottom + 4 + h > window.innerHeight - 60 && r.top - h - 4 > 120;
+    situa();
     visibles()[0].focus({ preventScroll: true });
   }
+  function situa() {                    // pegado a su botón, aunque la página cambie de altura
+    var r = bot.getBoundingClientRect(), x = Math.max(8, Math.min(r.left, d.documentElement.clientWidth - m.offsetWidth - 8));
+    m.style.left = x + window.scrollX + 'px';
+    m.style.top = (sube ? r.top - m.offsetHeight - 4 : r.bottom + 4) + window.scrollY + 'px';
+  }
+  addEventListener('scroll', function () { if (!m.hidden) situa(); }, { passive: true });
   function visibles() { return [].filter.call(m.children, function (b) { return !b.hidden; }); }
   function copia(x, b) {
     function dice(bien) {
