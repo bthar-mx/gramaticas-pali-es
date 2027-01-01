@@ -67,7 +67,7 @@ SITIO = os.path.join(RAIZ, "site")
 ASSETS = os.path.join(SITIO, "assets")
 
 # Los tipos, en el orden en que salen los grupos de resultados.
-TIPOS = ("suttas", "glosario", "raices", "dhatupatha", "dhatvattha",
+TIPOS = ("suttas", "saddaniti", "rupasiddhi", "glosario", "raices", "dhatupatha", "dhatvattha",
          "dhatvattha_versos", "paradigmas", "recursos")
 
 # Las páginas de una sola URL que entienden ?lang=en; las demás siguen la
@@ -83,15 +83,16 @@ T = {
     "es": {
         "titulo": "Buscar en el sitio",
         "titulo_pagina": "Buscar · Gramáticas Pāḷi",
-        "descripcion": "Búsqueda en todo el sitio: suttas, glosario, raíces "
+        "descripcion": "Búsqueda en todo el sitio: Kaccāyana, Saddanīti, Rūpasiddhi, glosario, raíces "
                        "(Saddanīti, Dhātupāṭha y Dhātvatthasaṅgaha), "
                        "paradigmas y recursos.",
         # La explicación que llevaba la caja grande de la portada, que se quitó
         # (pedido del IEBH, 2026-10-08): la caja de la barra es la única.
         "intro": "Un número lleva a la página de ese sutta ({n} publicados). "
                  "Una palabra, en pāḷi o en español, con diacríticos o sin "
-                 "ellos, se busca en los suttas, el glosario, las raíces, los "
-                 "paradigmas y los recursos.",
+                 "ellos, se busca en los suttas de Kaccāyana, Saddanīti y "
+                 "Rūpasiddhi, el glosario, las raíces, los paradigmas y los "
+                 "recursos.",
         "etiqueta": "Palabra, término, raíz o número de sutta",
         "boton": "Buscar",
         "ayuda": "Con diacríticos o sin ellos: «karaka» encuentra kāraka. "
@@ -104,13 +105,14 @@ T = {
     "en": {
         "titulo": "Search the site",
         "titulo_pagina": "Search · Pāḷi Grammars",
-        "descripcion": "Search the whole site: suttas, glossary, roots "
+        "descripcion": "Search the whole site: Kaccāyana, Saddanīti, Rūpasiddhi, glossary, roots "
                        "(Saddanīti, Dhātupāṭha and Dhātvatthasaṅgaha), "
                        "paradigms and resources.",
         "intro": "A number takes you to that sutta's page ({n} published). "
                  "A word, in Pāḷi or English, with or without diacritics, is "
-                 "looked up in the suttas, the glossary, the roots, the "
-                 "paradigms and the resources.",
+                 "looked up in the suttas of Kaccāyana, Saddanīti and "
+                 "Rūpasiddhi, the glossary, the roots, the paradigms and the "
+                 "resources.",
         "etiqueta": "Word, term, root or sutta number",
         "boton": "Search",
         "ayuda": "With or without diacritics: «karaka» finds kāraka. "
@@ -125,7 +127,8 @@ T = {
 # Lo que buscar.js escribe: van en el atributo data-textos de la página.
 TEXTOS_JS = {
     "es": {
-        "grupos": {"suttas": "Suttas", "glosario": "Glosario",
+        "grupos": {"suttas": "Suttas · Kaccāyana", "saddaniti": "Saddanīti",
+                   "rupasiddhi": "Rūpasiddhi", "glosario": "Glosario",
                    "raices": "Raíces · Saddanīti",
                    "dhatupatha": "Raíces · Dhātupāṭha",
                    "dhatvattha": "Raíces · Dhātvatthasaṅgaha",
@@ -143,7 +146,8 @@ TEXTOS_JS = {
         "quedan": "de {n}",
     },
     "en": {
-        "grupos": {"suttas": "Suttas", "glosario": "Glossary",
+        "grupos": {"suttas": "Suttas · Kaccāyana", "saddaniti": "Saddanīti",
+                   "rupasiddhi": "Rūpasiddhi", "glosario": "Glossary",
                    "raices": "Roots · Saddanīti",
                    "dhatupatha": "Roots · Dhātupāṭha",
                    "dhatvattha": "Roots · Dhātvatthasaṅgaha",
@@ -249,6 +253,104 @@ def suttas(lengua, secc):
                    quitar=pali)
         out.append(["suttas", "§{0} {1}".format(n, pali), trad, url, k])
     return out
+
+
+# ---------------------------------------------------------------- Saddanīti y Rūpasiddhi
+# (2027-01-01) Lo publicado de las dos obras: sus páginas en site/, como los suttas de
+# Kaccāyana. Si una obra no está publicada, no entra nada de ella.
+
+
+def titulo_pagina(s):
+    return plano(re.search(r"<title>(.*?)</title>", s, re.S).group(1))
+
+
+def capitulos_de(obra, lengua):
+    """Una entrada por capítulo publicado (y por la introducción), con el título de la página.
+    En inglés, el capítulo que aún no tiene inglés entra con su página española."""
+    out = []
+    base = os.path.join(SITIO, obra)
+    if not os.path.isdir(base):
+        return out
+    for raiz, dirs, fs in sorted(os.walk(base)):
+        dirs.sort()
+        rel = os.path.relpath(raiz, SITIO).replace(os.sep, "/") + "/"
+        if "index.html" not in fs or "/s/" in rel or rel == obra + "/":
+            continue
+        url, l_texto = rel, ""
+        if lengua == "en":
+            en = os.path.join(SITIO, "en", rel, "index.html")
+            if os.path.exists(en):
+                url = "en/" + rel
+            else:
+                l_texto = "es"
+        s = leer(os.path.join(SITIO, url, "index.html"))
+        t = titulo_pagina(s)
+        if obra == "rupasiddhi" and not t.startswith(("Padarūpasiddhi", "Introduc")):
+            continue
+        out.append([obra, t, "", url, "", False] + ([l_texto] if l_texto else []))
+
+    def orden(e):        # la introducción, los libros, y los capítulos por su número
+        m = re.search(r"· (\d+|[IVXL]+)\. ", e[1])
+        if not m:
+            return (0 if "introduc" in e[3] else 1, 0, e[1])
+        n = m.group(1)
+        n = int(n) if n.isdigit() else ROMANOS.index(n) + 1
+        return (2, n, e[1])
+    return sorted(out, key=orden)
+
+
+ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV",
+           "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI", "XXII", "XXIII", "XXIV", "XXV",
+           "XXVI", "XXVII", "XXVIII"]
+
+
+def saddaniti(lengua):
+    """Las páginas /saddaniti/s/N/ (/en/saddaniti/s/N/): §N, el sutta, su línea de traducción
+    y, como claves, las palabras pāḷi de su desglose y de su vutti; y un enlace por capítulo."""
+    out = []
+    base = os.path.join(SITIO, "saddaniti", "s")
+    if not os.path.isdir(base):
+        return out
+    for n in sorted(os.listdir(base), key=lambda x: (int(re.match(r"\d+", x).group(0)), x)):
+        url = "saddaniti/s/{0}/".format(n)
+        if lengua == "en" and os.path.exists(os.path.join(SITIO, "en", url, "index.html")):
+            url = "en/" + url
+        s = leer(os.path.join(SITIO, url, "index.html"))
+        pali = plano(re.search(r'<h1 lang="pi"[^>]*>(.*?)</h1>', s, re.S).group(1))
+        trad = re.search(r'<p class="hub-trad">(.*?)</p>', s, re.S)
+        bloque = re.search(r'<div class="pali-block"[^>]*>(.*?)</div>', s, re.S)
+        desglose = re.search(r'<div class="sutta-breakdown">\[(.*?)=', s, re.S)
+        k = claves(plano(desglose.group(1)) if desglose else "", plano(bloque.group(1)) if bloque else "",
+                   quitar=pali)
+        out.append(["saddaniti", "§{0} {1}".format(n, pali), plano(trad.group(1)) if trad else "", url, k])
+    return out + capitulos_de("saddaniti", lengua)
+
+
+def rupasiddhi(lengua):
+    """Los suttas de los capítulos publicados de Rūpasiddhi (#sN en la página del capítulo):
+    §N, el sutta en pāḷi y su traducción; las palabras del comentario no entran (el índice
+    tiene que ser pequeño). Y un enlace por capítulo, del texto y de la Ṭīkā."""
+    out = []
+    base = os.path.join(SITIO, "rupasiddhi")
+    if not os.path.isdir(base):
+        return out
+    for slug in sorted(os.listdir(base)):
+        if slug in ("tika", "introduccion") or not os.path.isdir(os.path.join(base, slug)):
+            continue
+        url = "rupasiddhi/{0}/".format(slug)
+        if lengua == "en" and os.path.exists(os.path.join(SITIO, "en", url, "index.html")):
+            url = "en/" + url
+        s = leer(os.path.join(SITIO, url, "index.html"))
+        trozos = re.split(r'<div class="sutta-card" id="s(\d+)">', s)
+        for n, card in zip(trozos[1::2], trozos[2::2]):
+            pali = re.search(r'<span class="sutta-pali-title[^"]*" lang="pi">(.*?)</span>', card, re.S)
+            trad = re.search(r'<p class="gloss-p"><strong>(.*?)</strong>', card, re.S)
+            if not pali:
+                raise SystemExit("rupasiddhi/{0} §{1}: sin el sutta en pāḷi".format(slug, n))
+            out.append(["rupasiddhi", "§{0} {1}".format(n, plano(pali.group(1))),
+                        plano(trad.group(1)) if trad else "", url + "#s" + n, ""])
+    out.sort(key=lambda e: int(re.match(r"§(\d+)", e[1]).group(1)))
+    return out + capitulos_de("rupasiddhi", lengua)
 
 
 # ---------------------------------------------------------------- glosario
@@ -561,7 +663,8 @@ def main():
     glos = datos_glosario()
     informe = []
     for lengua in ("es", "en"):
-        entradas = (suttas(lengua, secc) + glosario(lengua, glos) + raices(lengua)
+        entradas = (suttas(lengua, secc) + saddaniti(lengua) + rupasiddhi(lengua)
+                    + glosario(lengua, glos) + raices(lengua)
                     + dhatupatha(lengua) + dhatvattha(lengua)
                     + dhatvattha_versos(lengua)
                     + paradigmas(lengua) + recursos(lengua))

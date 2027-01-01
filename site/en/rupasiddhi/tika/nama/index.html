@@ -56,6 +56,49 @@ details.rs-como ul{margin:.5rem 0 0;padding-left:1.2rem}
 <link href="../../../../assets/cabecera.css?v=00f18def" rel="stylesheet"/>
 <style>#dark-btn,#lang-btn{display:none!important}</style>
 <!-- cabecera:fin -->
+<style id="rs-menu-css">
+/* Menú de Rūpasiddhi: el de Saddanīti (generar_saddaniti.py), con otro prefijo */
+.cab .rs-m{position:relative;display:flex;align-items:center}
+.cab .rs-m>a.cab-enlace{padding-right:4px}
+.cab button.rs-m-b{display:inline-flex;align-items:center;justify-content:center;width:26px;min-height:44px;
+ margin:0;padding:0;border:0;border-radius:8px;background:none;color:var(--accent);cursor:pointer;font:500 12px/1 var(--sans)}
+.cab button.rs-m-b:hover{background:var(--accent-bg)}
+.cab .rs-m::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
+.cab .rs-m-p{display:none;position:fixed;top:var(--cabecera-h);left:50%;transform:translateX(-50%);z-index:200;
+ width:min(820px,calc(100vw - 32px));max-height:calc(100vh - var(--cabecera-h) - 16px);overflow:auto;
+ gap:28px;padding:16px 20px;background:var(--bg2);color:var(--text);border:1px solid var(--border);
+ border-radius:0 0 12px 12px;box-shadow:0 12px 28px rgba(0,0,0,.16);font:400 14px/1.35 var(--sans)}
+@media (hover:hover){.cab .rs-m:hover .rs-m-p{display:flex}}
+.cab .rs-m.abierto .rs-m-p{display:flex}
+.cab .rs-m-libro{flex:1;min-width:0}
+.cab .rs-m-libro>a{display:block;padding:2px 6px 6px;margin:0 0 4px;border-bottom:1px solid var(--border);
+ font:700 17px/1.3 var(--serif);color:var(--text);text-decoration:none}
+.cab .rs-m-libro>a span{font:400 12px var(--sans);color:var(--text2);margin-left:6px}
+.cab .rs-m ul{list-style:none;margin:0;padding:0}
+.cab .rs-m li a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;color:var(--text);text-decoration:none}
+.cab .rs-m li a:hover,.cab .rs-m li a[aria-current]{background:var(--accent-bg)}
+.cab .rs-m li a[aria-current]{box-shadow:inset 3px 0 0 var(--accent-mid)}
+.cab .rs-m li a b{flex:none;min-width:3.9em;font:600 12px var(--sans);color:var(--text2)}
+.cab .rs-m li a i{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-style:normal;font-family:var(--serif);font-size:15px}
+.cab .rs-m li a em{font-style:normal;font-size:11px;color:var(--rakta);margin-left:auto;white-space:nowrap}
+.cab .rs-m ul.rs-m-c{margin:0 0 4px 4.3em;padding-left:10px;border-left:2px solid var(--border)}
+.cab .rs-m ul.rs-m-c a{font-size:13px;color:var(--accent);padding:3px 6px}
+.cab .rs-m-libro>a.rs-m-intro{font:600 14px/1.3 var(--sans);color:var(--accent);border-bottom:0;margin:0 0 6px}
+.cab .rs-m-libro>a.rs-m-intro span{color:var(--rakta)}
+.cab .rs-m-sin{margin:0 0 4px;padding:2px 6px 6px;border-bottom:1px solid var(--border);font:700 17px/1.3 var(--serif);color:var(--text2)}
+.cab .rs-m-sin span{font:400 12px var(--sans);margin-left:6px}
+.cab .rs-m-nota{margin:8px 6px 0;font-size:12px;color:var(--text2)}
+.cab .rs-m-nota a{color:var(--accent)}
+@media (max-width:760px){
+ .cab-js .cab .rs-m{flex-wrap:wrap;border-bottom:1px solid var(--border)}
+ .cab-js .cab .rs-m>a.cab-enlace{flex:1;border-bottom:0}
+ .cab-js .cab button.rs-m-b{width:48px;min-height:48px;font-size:15px}
+ .cab .rs-m::after{display:none}
+ .cab .rs-m-p{position:static;transform:none;width:100%;max-height:none;flex-direction:column;gap:14px;
+  padding:6px 0 12px 10px;border:0;border-radius:0;box-shadow:none;background:none}
+ .cab .rs-m li a{padding:8px 6px}
+}
+</style>
 <!-- seo:inicio -->
 <link rel="canonical" href="https://gramaticas.buddha-dhamma.net/en/rupasiddhi/tika/nama/"/>
 <link rel="alternate" hreflang="es" href="https://gramaticas.buddha-dhamma.net/rupasiddhi/tika/nama/"/>
@@ -70,7 +113,7 @@ details.rs-como ul{margin:.5rem 0 0;padding-left:1.2rem}
 <div class="cab-in">
 <a class="cab-marca" href="../../../../?lang=en" aria-label="Home · Pāḷi Grammars" data-cab-aria="inicio"><span class="marca-arbol" aria-hidden="true"></span><span class="cab-nombre" data-cab-t="marca">Pāḷi Grammars</span></a>
 <div class="cab-panel" id="cab-panel">
-<nav class="cab-nav" aria-label="Main" data-cab-aria="nav"><a class="cab-enlace" href="../../../../kaccayana/?lang=en" data-cab-t="kaccayana">Kaccāyana</a><a class="cab-enlace" href="../../../../saddaniti/" data-cab-t="saddaniti">Saddanīti</a><a class="cab-enlace" href="../../../../rupasiddhi/" data-cab-t="rupasiddhi" aria-current="true">Rūpasiddhi</a><a class="cab-enlace" href="../../../../recursos/?lang=en" data-cab-t="recursos">Resources</a><a class="cab-enlace" href="../../../../recursos/glosario/?lang=en" data-cab-t="glosario">Glossary</a><a class="cab-enlace" href="../../../../guia-clases/" data-cab-t="clases">Classes</a></nav>
+<nav class="cab-nav" aria-label="Main" data-cab-aria="nav"><a class="cab-enlace" href="../../../../kaccayana/?lang=en" data-cab-t="kaccayana">Kaccāyana</a><a class="cab-enlace" href="../../../../saddaniti/" data-cab-t="saddaniti">Saddanīti</a><div class="rs-m"><a class="cab-enlace" href="../../../../rupasiddhi/" data-cab-t="rupasiddhi" aria-current="true">Rūpasiddhi</a><button type="button" class="rs-m-b" aria-expanded="false" aria-controls="rs-m-p" aria-label="Open the Rūpasiddhi menu">▾</button><div class="rs-m-p" id="rs-m-p" role="region" aria-label="Chapters of Padarūpasiddhi and its Ṭīkā"><div class="rs-m-libro"><a class="rs-m-intro" href="../../../../en/rupasiddhi/introduccion/">Introduction to the translation</a><a href="../../../../en/rupasiddhi/" lang="pi">Padarūpasiddhi<span>the text</span></a><ul><li><a href="../../../../en/rupasiddhi/sandhi/"><b>1</b><i lang="pi">Sandhikaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/nama/"><b>2</b><i lang="pi">Nāmakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/karaka/"><b>3</b><i lang="pi">Kārakakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/samasa/"><b>4</b><i lang="pi">Samāsakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/taddhita/"><b>5</b><i lang="pi">Taddhitakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/akhyata/"><b>6</b><i lang="pi">Ākhyātakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/kibbidhana/"><b>7</b><i lang="pi">Kibbidhānakaṇḍa</i></a></li></ul></div><div class="rs-m-libro"><p class="rs-m-sin" lang="pi">Ṭīkā<span>Padarūpasiddhiṭīkā</span></p><ul><li><a href="../../../../en/rupasiddhi/tika/sandhi/"><b>1</b><i lang="pi">Sandhikaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/nama/" aria-current="page"><b>2</b><i lang="pi">Nāmakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/karaka/"><b>3</b><i lang="pi">Kārakakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/samasa/"><b>4</b><i lang="pi">Samāsakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/taddhita/"><b>5</b><i lang="pi">Taddhitakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/akhyata/"><b>6</b><i lang="pi">Ākhyātakaṇḍa</i></a></li><li><a href="../../../../en/rupasiddhi/tika/kibbidhana/"><b>7</b><i lang="pi">Kibbidhānakaṇḍa</i></a></li></ul></div></div></div><a class="cab-enlace" href="../../../../recursos/?lang=en" data-cab-t="recursos">Resources</a><a class="cab-enlace" href="../../../../recursos/glosario/?lang=en" data-cab-t="glosario">Glossary</a><a class="cab-enlace" href="../../../../guia-clases/" data-cab-t="clases">Classes</a></nav>
 <div class="cab-herr"><div class="cab-lengua" role="group" aria-label="Language" data-cab-aria="idioma"><a class="cab-seg" data-l="es" href="/rupasiddhi/tika/nama/" hreflang="es" lang="es" aria-label="Español">ES</a><span class="cab-seg cab-cur" data-l="en" lang="en" aria-current="true" aria-label="English">EN</span></div><button type="button" class="cab-tema" aria-pressed="false" aria-label="Dark mode" data-cab-aria="tema"><svg class="cab-ico-luna" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="cab-ico-sol" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button></div>
 </div>
 <form class="cab-ir" data-ir-sutta="" role="search" aria-label="Go to a sutta by its number or search the site" data-cab-aria="ir" action="../../../../en/buscar/" method="get" novalidate=""><label class="cab-ir-l" for="cab-ir-n">§<span class="cab-sr" data-cab-t="ir">Go to a sutta by its number or search the site</span></label><input class="cab-ir-n" id="cab-ir-n" name="q" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Search…" data-cab-ph="ir_ph"/><p class="cab-aviso" role="status" aria-live="polite" hidden=""></p></form>
@@ -4283,5 +4326,11 @@ window.PALI_CAPITULO = {"id": "rupasiddhi-tika-nama", "doneKey": "rupasiddhi_tik
 <!-- cabecera:inicio -->
 <script defer src="../../../../assets/cabecera.js?v=00f18def"></script>
 <!-- cabecera:fin -->
+<script>(function(){var m=document.querySelector('.rs-m');if(!m)return;var b=m.querySelector('.rs-m-b');
+b.addEventListener('click',function(ev){ev.stopPropagation();var a=!m.classList.contains('abierto');
+m.classList.toggle('abierto',a);b.setAttribute('aria-expanded',a)});
+document.addEventListener('click',function(ev){if(!m.contains(ev.target)){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){m.classList.remove('abierto');b.setAttribute('aria-expanded','false')}});
+})();</script>
 </body>
 </html>

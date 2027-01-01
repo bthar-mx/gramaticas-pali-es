@@ -192,11 +192,11 @@
     var mejor = {};
     idx.tipos.forEach(function (t) {
       var l = grupos[t];
-      if (num !== null && t === 'suttas') {
+      if (num !== null && (t === 'suttas' || t === 'saddaniti' || t === 'rupasiddhi')) {
         l.forEach(function (r) { if (r.e.t.indexOf('§' + num + ' ') === 0) r.p += 10000; });
       }
       l.sort(function (a, b) {
-        if (t === 'suttas' && a.vis !== b.vis) return a.vis ? -1 : 1;
+        if ((t === 'suttas' || t === 'saddaniti' || t === 'rupasiddhi') && a.vis !== b.vis) return a.vis ? -1 : 1;
         return b.p - a.p || a.e.i - b.e.i;
       });
       mejor[t] = l.reduce(function (m, r) { return Math.max(m, r.p); }, -Infinity);

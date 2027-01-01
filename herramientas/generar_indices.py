@@ -1049,11 +1049,24 @@ def id_aviso(titulo):
     return "aviso-" + re.sub(r"[^a-z]", "", llano)
 
 
+# Las obras publicadas enteras llevan en su tarjeta la versión, en lugar de «en curso»
+# (2027-01-01): la misma que su portada, tomada de la lista VERSIONES de su generador.
+VERSION_DE = {"saddaniti/": "generar_saddaniti", "rupasiddhi/": "generar_rupasiddhi"}
+
+
+def version_obra(href):
+    if href not in VERSION_DE:
+        return None
+    import importlib
+    return importlib.import_module(VERSION_DE[href]).VERSIONES[-1][0]
+
+
 def tarjeta_obra(href, titulo, desc):
     """La tarjeta de una obra que no es Kaccāyana: enlace si está publicada,
     botón si tiene aviso, y si no, sólo texto."""
     pronto = not href and titulo in LEYENDAS
-    estado = (bi("en curso", "in progress") if href
+    v = version_obra(href)
+    estado = (bi("Versión " + v, "Version " + v) if v else bi("en curso", "in progress") if href
               else bi(*LEYENDAS[titulo]) if pronto else bi("prevista"))
     dentro = ('<span class="ini-prev-e{3}">{0}</span>'
               '<span class="ini-prev-t">{1}</span>'

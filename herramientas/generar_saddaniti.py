@@ -69,11 +69,19 @@ if SITIO_MODO:
 PUBLICAR = {
     "suttamala": True,       # XX–XXVIII con la Nigamanakathā; el inglés, en borrador (IEBH, 2026-12-24)
     "padamala": True,        # I–XIV en español; su inglés, después (IEBH, 2026-12-25)
-    "padamala_en": False,    # el borrador inglés del capítulo I, sólo en la vista previa
     "introduccion": True,    # el español, aprobado por el IEBH el 2026-12-25; el inglés, en borrador
     "tabla_general": True,   # la tabla general del sandhi, bajo el XX (IEBH, 2026-12-25)
     "indexar": True,         # como el resto del sitio, desde el primer día (IEBH, 2026-12-25)
 }
+
+
+# El inglés de la Padamālā sale en borrador, capítulo por capítulo, a medida que esté
+# listo (IEBH, 2027-01-01: «publish them as draft until I revise the questions»). Un
+# capítulo entra aquí cuando su borrador inglés está terminado; en la vista previa se ven
+# todos los que tienen maestro inglés.
+PADAMALA_EN = {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"}
+# el día en que sale el primer inglés de la Padamālā: la versión 1.1 de la lista de cambios
+FECHA_PADAMALA_EN = "2027-01-01"
 
 
 def publico(clave):
@@ -144,7 +152,7 @@ def catalogo():
                 c["es"] = ""
             c["aprobado_es"] = libro == "suttamala" or num in PADAMALA_APROBADOS
             c["hay_en"] = (os.path.exists(os.path.join(FUENTE, maestro + ".en.md"))
-                           and (libro != "padamala" or publico("padamala_en")))
+                           and (libro != "padamala" or not SITIO_MODO or num in PADAMALA_EN))
             caps.append(c)
     for libro in ("padamala", "suttamala"):
         del_libro = [c for c in caps if c["libro"] == libro]
@@ -1414,8 +1422,7 @@ LIBRO_T = {
                     "numbered as in Aggavaṃsa's colophons. The English is a draft that follows "
                     "the Spanish approved by IEBH.",
            "pada": "Padamālā", "sutta": "Suttamālā", "dhatu": "Dhātumālā",
-           "pada_d": "The series of forms: the verbs and the nominal paradigms. For now it is "
-                     "available in Spanish; the English translation will follow.",
+           "pada_d": "The series of forms: the verbs and the nominal paradigms.",
            "sutta_d": "The series of suttas: 1,347 numbered suttas, with their vutti and examples, "
                       "and the unnumbered closing chapters.",
            "dhatu_d": 'Chapters XV–XIX, the roots: not translated here. See '
@@ -1453,6 +1460,34 @@ main.sad-libro{max-width:900px;margin:0 auto;padding:28px 22px 60px}
 </style>"""
 
 
+def pada_desc(lengua):
+    """La descripción de la Padamālā, con lo que hay de ella en inglés (sigue a PADAMALA_EN)."""
+    d = LIBRO_T[lengua]["pada_d"]
+    if lengua == "es":
+        return d
+    caps = [c for c in CAPITULOS if c["libro"] == "padamala"]
+    con = [c["num"] for c in caps if c["hay_en"]]
+    if not con:
+        return d + " For now it is available in Spanish; the English translation will follow."
+    if len(con) == len(caps):
+        return d + " The English is a draft that follows the Spanish approved by IEBH."
+    return d + " The English of {0} {1} is a draft that follows the Spanish approved by IEBH; the other " \
+               "chapters are for now available in Spanish, and their English will follow.".format(
+                   "chapter" if len(con) == 1 else "chapters", rango_romanos(con))
+
+
+def rango_romanos(nums):
+    """["I", "II", "III", "V"] → «I–III and V»."""
+    idx = sorted(ROMANOS.index(n) for n in nums)
+    tramos, ini = [], idx[0]
+    for a, b in zip(idx, idx[1:] + [None]):
+        if b != a + 1:
+            tramos += ([ROMANOS[ini]] if ini == a else [ROMANOS[ini], ROMANOS[a]] if a == ini + 1
+                       else ["{0}–{1}".format(ROMANOS[ini], ROMANOS[a])])
+            ini = b
+    return tramos[0] if len(tramos) == 1 else ", ".join(tramos[:-1]) + " and " + tramos[-1]
+
+
 def lista_caps(lengua, libro, raiz):
     L = LIBRO_T[lengua]
     out = []
@@ -1488,6 +1523,30 @@ VERSIONES = [
      "First published version: the introduction, the Padamālā (chapters I–XIV, in Spanish "
      "only for now) and the Suttamālā (chapters XX–XXVIII), with the index of its suttas."),
 ]
+
+
+def version_padamala_en():
+    """La 1.1: el inglés de la Padamālā, en borrador, con los capítulos que haya en PADAMALA_EN."""
+    if not PADAMALA_EN:
+        return None
+    nums = sorted(PADAMALA_EN, key=ROMANOS.index)
+    es = rango_romanos(nums).replace(" and ", " y ")
+    uno = len(nums) == 1
+    if len(nums) == 14:
+        return ("1.1", FECHA_PADAMALA_EN,
+                "La edición inglesa de la Padamālā, capítulos I–XIV, en borrador que sigue al "
+                "español aprobado por el IEBH.",
+                "The English edition of the Padamālā, chapters I–XIV, as a draft that follows the "
+                "Spanish approved by IEBH.")
+    return ("1.1", FECHA_PADAMALA_EN,
+            "La edición inglesa de la Padamālā empieza a publicarse, en borrador: {0} {1}. Los demás "
+            "capítulos se añadirán a medida que estén listos.".format("el capítulo" if uno else "los capítulos", es),
+            "The English edition of the Padamālā begins to be published, as a draft: {0} {1}. The other "
+            "chapters will be added as they are ready.".format("chapter" if uno else "chapters", rango_romanos(nums)))
+
+
+if version_padamala_en():
+    VERSIONES.append(version_padamala_en())
 
 
 def fecha_larga(f, lengua):
@@ -1535,7 +1594,7 @@ def pagina_libro(lengua, libro):
     if libro is None:
         titulo = L["titulo"]
         pada = ('<h2><a href="padamala/" lang="pi">{0}</a></h2><p class="desc">{1}</p>{2}'.format(
-            L["pada"], L["pada_d"], lista_caps(lengua, "padamala", raiz)) if publico("padamala") else
+            L["pada"], pada_desc(lengua), lista_caps(lengua, "padamala", raiz)) if publico("padamala") else
             '<h2 lang="pi">{0}</h2><p class="desc">{1} <span class="borrador">{2}</span></p>'.format(
                 L["pada"], L["pada_d"], MENU_T[lengua]["prep"]))
         cuerpo = ('<h1>Saddanīti</h1><p class="autor">{autor}</p>{ver}<p class="intro">{intro}</p>{lintro}'
@@ -1557,7 +1616,7 @@ def pagina_libro(lengua, libro):
         titulo = "{0} · Saddanīti".format(nombre)
         cuerpo = ('<p class="autor"><a href="../">Saddanīti</a></p><h1 lang="pi">{0}</h1>{4}'
                   '<p class="desc">{1}</p>{2}{3}').format(
-            nombre, L["pada_d"] if libro == "padamala" else L["sutta_d"], lista_caps(lengua, libro, raiz),
+            nombre, pada_desc(lengua) if libro == "padamala" else L["sutta_d"], lista_caps(lengua, libro, raiz),
             '<p class="mas"><a href="{0}saddaniti/suttamala/">{1} →</a></p>'.format(raiz, L["indice"])
             if libro == "suttamala" else "", version_linea(lengua, "../#versiones"))
     otra = "en" if lengua == "es" else "es"
@@ -1850,7 +1909,7 @@ def enlazar_desde_kaccayana(conc, suttas, de_smith):
             if not (extra or any(expandir([x])[0] in suttas for x in sad)) or not os.path.exists(origen):
                 continue
             html = open(origen, encoding="utf-8").read()
-            if SITIO_MODO and "saddaniti/s/" in html:     # ya enlazada (generar_hub no la rehízo)
+            if "saddaniti/s/" in html:     # ya enlazada (generar_hub no la rehízo; en la vista previa, la publicada)
                 hechas += 1
                 continue
             if sad:
@@ -1937,7 +1996,7 @@ def preparar_salida():
     for sub in ("", "assets", "en", "s", os.path.join("en", "s")):
         for f in sorted(os.listdir(os.path.join(SITIO, sub))):
             dest = os.path.join(SALIDA, sub, f)
-            if not os.path.lexists(dest):
+            if not os.path.lexists(dest) and f != "saddaniti":   # lo publicado se rehace aquí
                 os.symlink(os.path.join(SITIO, sub, f), dest)
 
 
@@ -2026,7 +2085,8 @@ def main():
             raise Error("cabecera.py no tiene aún «Saddanīti» en la barra: es el lanzamiento "
                         "(docs/privado/saddaniti/lanzamiento/lanzar.py)")
     else:
-        cabecera.NAV = (cabecera.NAV[0], ("saddaniti", "saddaniti/")) + cabecera.NAV[1:]
+        if ("saddaniti", "saddaniti/") not in cabecera.NAV:    # ya está en la barra desde el 1-1-2027
+            cabecera.NAV = (cabecera.NAV[0], ("saddaniti", "saddaniti/")) + cabecera.NAV[1:]
         for l in ("es", "en"):
             cabecera.TEXTOS[l]["saddaniti"] = "Saddanīti"
     datos = json.load(open(os.path.join(RAIZ, "comun", "concordancia.json"), encoding="utf-8"))

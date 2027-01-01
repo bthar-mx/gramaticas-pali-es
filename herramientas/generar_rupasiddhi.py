@@ -808,7 +808,84 @@ def barra_comun(html, lengua, raiz, otra_url, indice=False, tema="clase", ctl_te
         raiz=raiz, seccion="rupasiddhi", indice=indice,
         idioma="enlace" if otra_url else "solo-es", ctl_idioma="#lang-btn",
         tema=tema, ctl_tema=ctl_tema)
-    return cabecera.insertar(html, "rupasiddhi", idioma=lengua, otra_url=otra_url, raiz=raiz)
+    html = cabecera.insertar(html, "rupasiddhi", idioma=lengua, otra_url=otra_url, raiz=raiz)
+    return con_menu(html, lengua, raiz)
+
+
+# ---------------------------------------------------------------- el menú de la barra
+# «Rūpasiddhi» en la barra, con su desplegable como el de Saddanīti (IEBH, 2027-01-01):
+# la introducción; el texto, con sus siete capítulos; la Ṭīkā, con los suyos. El aspecto
+# y el comportamiento (teclado, pantalla estrecha, tema oscuro) son los del menú de
+# Saddanīti: su CSS y su JS se toman de generar_saddaniti.py, con otro prefijo.
+ACTUAL = None            # la página que se está escribiendo: ("rupa"|"tika", dirección), "portada", "intro"
+MENU_T = {
+    "es": {"region": "Capítulos de Padarūpasiddhi y de su Ṭīkā", "abrir": "Abrir el menú de Rūpasiddhi",
+           "intro": "Introducción a la traducción", "texto": "Padarūpasiddhi", "texto_sub": "el texto",
+           "tika": "Ṭīkā", "tika_sub": "Padarūpasiddhiṭīkā", "borr": "borrador", "en_ingles": "en inglés"},
+    "en": {"region": "Chapters of Padarūpasiddhi and its Ṭīkā", "abrir": "Open the Rūpasiddhi menu",
+           "intro": "Introduction to the translation", "texto": "Padarūpasiddhi", "texto_sub": "the text",
+           "tika": "Ṭīkā", "tika_sub": "Padarūpasiddhiṭīkā", "borr": "draft", "en_ingles": "in English"},
+}
+
+
+def menu_css_js():
+    import generar_saddaniti as GS
+    css = GS.MENU_CSS.replace("sad-m", "rs-m").replace("sad-menu-css", "rs-menu-css").replace(
+        "/* Menú de Saddanīti (vista previa; al publicar pasa a cabecera.css y cabecera.py) */",
+        "/* Menú de Rūpasiddhi: el de Saddanīti (generar_saddaniti.py), con otro prefijo */")
+    js = GS.MENU_JS.replace("sad-m", "rs-m")
+    if "sad-m" in css + js or css.count("rs-m") < 20:
+        raise Error("el menú de Saddanīti ha cambiado: revisar menu_css_js()")
+    return css, js
+
+
+def menu_html(lengua, raiz):
+    m, pre = MENU_T[lengua], "en/" if lengua == "en" else ""
+    cols = []
+    for tipo, nombre, sub in (("rupa", m["texto"], m["texto_sub"]), ("tika", m["tika"], m["tika_sub"])):
+        items = []
+        for c in CAP.values():
+            if tipo == "tika" and not any(archivos(c, "tika", l) for l in (lengua, "en")):
+                continue
+            u, l = url_cap(c["slug"], tipo, lengua, raiz)
+            if not u:
+                continue
+            marca = ""
+            if l != lengua:
+                marca = "<em>{0}</em>".format(m["en_ingles"])
+            elif not aprobado(c["slug"], l):
+                marca = "<em>{0}</em>".format(m["borr"])
+            cur = ' aria-current="page"' if ACTUAL == (tipo, c["slug"]) else ""
+            items.append('<li><a href="{0}"{1}><b>{2}</b><i lang="pi">{3}</i>{4}</a></li>'.format(
+                u, cur, c["num"], c["pali"], marca))
+        if not items:
+            continue
+        if tipo == "rupa":
+            cab = '<a href="{0}{1}rupasiddhi/" lang="pi">{2}<span>{3}</span></a>'.format(raiz, pre, nombre, sub)
+        else:
+            cab = '<p class="rs-m-sin" lang="pi">{0}<span>{1}</span></p>'.format(nombre, sub)
+        cols.append('<div class="rs-m-libro">{0}<ul>{1}</ul></div>'.format(cab, "".join(items)))
+    if cols and publico("introduccion", lengua) and os.path.exists(intro_ruta(lengua)):
+        cols[0] = cols[0].replace('<div class="rs-m-libro">', '<div class="rs-m-libro"><a class="rs-m-intro" '
+                                  'href="{0}{1}rupasiddhi/introduccion/"{2}>{3}</a>'.format(
+                                      raiz, pre, ' aria-current="page"' if ACTUAL == "intro" else "",
+                                      m["intro"]), 1)
+    return '<div class="rs-m-p" id="rs-m-p" role="region" aria-label="{0}">{1}</div>'.format(
+        m["region"], "".join(cols))
+
+
+def con_menu(html, lengua, raiz):
+    m = re.search(r'<a class="cab-enlace" href="[^"]*" data-cab-t="rupasiddhi"[^>]*>[^<]*</a>', html)
+    if not m:
+        raise Error("la barra no tiene el enlace de Rūpasiddhi")
+    css, js = menu_css_js()
+    nuevo = ('<div class="rs-m">{0}<button type="button" class="rs-m-b" aria-expanded="false" '
+             'aria-controls="rs-m-p" aria-label="{1}">▾</button>{2}</div>').format(
+        m.group(0), MENU_T[lengua]["abrir"], menu_html(lengua, raiz))
+    html = html[:m.start()] + nuevo + html[m.end():]
+    html = cambiar(html, "</head>", css + "\n</head>")
+    i = html.rindex("</body>")
+    return html[:i] + js + "\n" + html[i:]
 
 
 # ---------------------------------------------------------------- la portada y la introducción
@@ -1208,6 +1285,7 @@ def preparar_salida():
 
 
 def main():
+    global ACTUAL
     if not SITIO_MODO:
         if "rupasiddhi" not in [x for x, _ in cabecera.NAV]:
             cabecera.NAV = (cabecera.NAV[0], ("rupasiddhi", "rupasiddhi/")) + cabecera.NAV[1:]
@@ -1252,10 +1330,12 @@ def main():
             else:
                 info[tipo] = {"suttas": set(), "partes": set(), "existe": False}
         try:
+            ACTUAL = ("rupa", slug)
             html, n, nn, borr = capitulo(c, "rupa", l, dr, info["tika"])
             escribir(os.path.join(base, slug, "index.html"), html)
             linea = "{0} {1}: {2} suttas, {3} notas".format(slug, l, n, nn)
             if dt:
+                ACTUAL = ("tika", slug)
                 html, n, nn, _ = capitulo(c, "tika", l, dt, info["rupa"])
                 escribir(os.path.join(base, "tika", slug, "index.html"), html)
                 linea += "; Ṭīkā {0} secciones con número, {1} notas".format(n, nn)
@@ -1264,7 +1344,9 @@ def main():
         print(linea + (" · borrador" if borr else ""))
     for l in ("es", "en"):
         base = os.path.join(SALIDA, "en" if l == "en" else "", "rupasiddhi")
+        ACTUAL = "portada"
         escribir(os.path.join(base, "index.html"), portada(l))
+        ACTUAL = "intro"
         h = introduccion(l)
         if h:
             escribir(os.path.join(base, "introduccion", "index.html"), h)
