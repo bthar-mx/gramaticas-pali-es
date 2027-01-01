@@ -1,56 +1,54 @@
 cff-version: 1.2.0
-title: "Kaccāyana-byākaraṇa — traducción española"
-message: "Si usa esta traducción, por favor cítela con estos metadatos."
+title: "Gramáticas pāḷi — traducciones al español y al inglés"
+message: "Cite la obra que use, con su DOI: están en «references» y en el README."
 type: dataset
 abstract: >-
-  Traducción española del Kaccāyana-byākaraṇa, la gramática clásica más
-  antigua de la lengua pāḷi, con el texto pāḷi completo, análisis morfológico
-  de los ejemplos, notas, glosario terminológico y concordancia con el
-  Padarūpasiddhi y el Saddanīti-Suttamālā. La gramática comprende los cuatro
-  primeros capítulos completos, 343 suttas: Sandhi-kappa (§1–§51), Nāma-kappa
-  (§52–§270), Kāraka-kappa (§271–§315) y Samāsa-kappa (§316–§343), con las
-  321 referencias canónicas y los 990 tramos de la negrita con que Nandisena
-  señala, dentro del vutti, las letras que cada sutta nombra, restituidos
-  desde la edición base y verificados por reconstrucción. La versión 2.1.0
-  añade el Samāsa-kappa, el capítulo de los compuestos, revisado por el IEBH
-  y con su terminología fijada en el glosario. La versión 2.0.0 añadió el aparato de
-  referencia: las 1.698 raíces del Saddanīti-dhātumālā en la edición del
-  Venerable U Sīlānanda, con las 643 entradas del Dhātupāṭha y las 154
-  estrofas de la Dhātumañjūsā; 84 paradigmas de declinación; las 49 reglas de
-  combinación eufónica con 266 formas atestiguadas y su secuencia de
-  formación; el verbo (ākhyāta) con 105 paradigmas; y un solucionador de
-  sandhis que propone los cortes y verifica cada propuesta recomponiéndola,
-  con 262 casos adjudicados por el IEBH. Edición base: la traducción de
-  Bhikkhu Nandisena (ITBMU); referencias secundarias: Ven. A. Thitzana,
-  Rūpasiddhi y el Nyāsa-Pāḷi. Las obras ajenas conservan su propia licencia.
-  Un proyecto del Instituto de Estudios Buddhistas Hispano (IEBH).
+  Traducciones de las gramáticas clásicas de la lengua pāḷi, con el texto pāḷi, notas, glosario común y
+  concordancia: Kaccāyana-byākaraṇa (capítulos 1–6), Padarūpasiddhi de Buddhappiya con su Ṭīkā (obra completa)
+  y Saddanīti de Aggavaṃsa (Padamālā y Suttamālā). Un proyecto del Instituto de Estudios Buddhistas Hispano
+  (IEBH). Las obras ajenas conservan su propia licencia.
 authors:
-  - name: "Instituto de Estudios Buddhistas Hispano (IEBH)"
+  - family-names: "Bhikkhu Nandisena"
+    affiliation: "Instituto de Estudios Buddhistas Hispano (IEBH)"
 keywords:
   - Pāḷi
-  - Kaccāyana
-  - byākaraṇa
-  - vyākaraṇa
   - gramática pāḷi
+  - Kaccāyana
+  - Padarūpasiddhi
+  - Saddanīti
   - Theravāda
   - traducción española
-  - digital humanities
 url: "https://gramaticas.buddha-dhamma.net"
 repository-code: "https://github.com/bthar-mx/gramaticas-pali-es"
 license: CC-BY-NC-ND-4.0
-version: "2.1.0"
-date-released: "2026-09-06"
-doi: "10.5281/zenodo.21948010"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.21948010"
-    description: "Zenodo concept DOI — always resolves to the latest version"
-  - type: doi
-    value: "10.5281/zenodo.22557794"
-    description: "Zenodo archive of v2.1.0"
-  - type: doi
-    value: "10.5281/zenodo.22037060"
-    description: "Zenodo archive of v1.1.0"
-  - type: doi
-    value: "10.5281/zenodo.21948011"
-    description: "Zenodo archive of v1.0.0"
+references:
+  - type: book
+    title: "Kaccāyana-byākaraṇa — traducción al español y al inglés"
+    authors:
+      - family-names: "Bhikkhu Nandisena"
+        affiliation: "Instituto de Estudios Buddhistas Hispano (IEBH)"
+    version: "3.0.0"
+    year: 2027
+    url: "https://gramaticas.buddha-dhamma.net/kaccayana/"
+    doi: "10.5281/zenodo.21948010"
+    license: CC-BY-NC-ND-4.0
+  - type: book
+    title: "Padarūpasiddhi de Buddhappiya, con su Ṭīkā — traducción al inglés y al español"
+    authors:
+      - family-names: "Bhikkhu Nandisena"
+        affiliation: "Instituto de Estudios Buddhistas Hispano (IEBH)"
+    version: "1.1"
+    year: 2027
+    url: "https://gramaticas.buddha-dhamma.net/rupasiddhi/"
+    doi: "10.5281/zenodo.25879808"
+    license: CC-BY-NC-ND-4.0
+  - type: book
+    title: "Saddanīti de Aggavaṃsa: Padamālā y Suttamālā — traducción al español y al inglés"
+    authors:
+      - family-names: "Bhikkhu Nandisena"
+        affiliation: "Instituto de Estudios Buddhistas Hispano (IEBH)"
+    version: "1.3"
+    year: 2027
+    url: "https://gramaticas.buddha-dhamma.net/saddaniti/"
+    doi: "10.5281/zenodo.25879672"
+    license: CC-BY-NC-ND-4.0

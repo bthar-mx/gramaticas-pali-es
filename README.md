@@ -1,79 +1,67 @@
-# Gramáticas Pāḷi — Traducciones al español
+# Gramáticas pāḷi — traducciones al español y al inglés
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21948010.svg)](https://doi.org/10.5281/zenodo.21948010)
+Traducciones de las gramáticas clásicas de la lengua pāḷi, con glosario terminológico común y
+concordancia entre las obras. Se leen en <https://gramaticas.buddha-dhamma.net>.
 
-Traducciones al español de las gramáticas clásicas de la lengua pāḷi,
-con glosario terminológico común y concordancia entre las obras.
+Traductor: Bhikkhu Nandisena (IEBH). Un proyecto del Instituto de Estudios Buddhistas Hispano (IEBH).
 
-Un proyecto del Instituto de Estudios Buddhistas Hispano (IEBH).
+## Las obras
 
-## Contenido
+| Obra | Carpeta | Contenido | Estado | DOI |
+| --- | --- | --- | --- | --- |
+| **Kaccāyana-byākaraṇa** | `kaccayana/` | capítulos 1–6, §1–§523 | en curso | [10.5281/zenodo.21948010](https://doi.org/10.5281/zenodo.21948010) |
+| **Padarūpasiddhi**, de Buddhappiya, con su **Ṭīkā** | `rupasiddhi/`, `rupasiddhi/tika/` | obra completa, Rū. §1–§684 | 1.1; inglés y español aprobados por el IEBH | [10.5281/zenodo.25879808](https://doi.org/10.5281/zenodo.25879808) |
+| **Saddanīti**, de Aggavaṃsa | `saddaniti/padamala/`, `saddaniti/suttamala/` | Padamālā, I–XIV; Suttamālā, XX–XXVIII | 1.3; español aprobado por el IEBH, inglés en borrador | [10.5281/zenodo.25879672](https://doi.org/10.5281/zenodo.25879672) |
 
-| Ruta         | Contenido                                                      |
-| ------------ | -------------------------------------------------------------- |
-| `kaccayana/` | Kaccāyana-byākaraṇa — texto pāḷi y traducción española          |
-| `comun/`     | glosario, convenciones, guía de estilo y concordancia          |
-| `site/`      | sitio publicado (HTML) — **salida**, no fuente                 |
+En cada carpeta, `nombre.md` es el español y `nombre.en.md` el inglés. La introducción de Padarūpasiddhi y la
+de Saddanīti (`introduccion.md`) dicen de qué edición sale el texto, qué fuentes se han usado y cómo se lee
+la traducción.
 
-Obras previstas: Nyāsa, Padarūpasiddhi, Saddanīti, Nirutti-dīpanī.
-Las carpetas se crearán cuando haya texto que colocar en ellas.
+Obras previstas: Nyāsa y Niruttidīpanī.
 
-El markdown de `kaccayana/` es la fuente de verdad. El HTML de `site/` es la
-presentación de ese texto: se corrige en el markdown y se vuelve a generar,
-nunca al revés.
+## Lo demás
+
+| Ruta | Contenido |
+| --- | --- |
+| `comun/` | glosario, convenciones, guía de estilo y concordancia |
+| `recursos/` | datos de las herramientas de estudio: raíces, paradigmas, sandhi, compuestos, verbo |
+| `herramientas/` | generadores del sitio y comprobaciones |
+| `docs/` | documentos de trabajo |
+| `site/` | el sitio publicado (HTML): **salida**, no fuente |
 
 ## Convenciones
 
-El glosario es normativo: un término pāḷi se traduce siempre igual en todas
-las obras de este repositorio. Ver `comun/convenciones.md` antes de traducir.
+El glosario es normativo: un término pāḷi se traduce siempre igual en todas las obras. Ver
+`comun/convenciones.md`.
 
-Los suttas se citan por el número secuencial de Kaccāyana (`§30`), que es
-también el ancla permanente de cada sutta en el sitio (`#s30`). Las
-concordancias con Padarūpasiddhi y Saddanīti-Suttamālā están en
-`comun/concordancia.json`.
+«§N» solo es un sutta de la obra que se lee; «Kacc. §N», de Kaccāyana; «Rū. §N», de Padarūpasiddhi. Saddanīti se cita
+por la página de la edición de Helmer Smith. Las concordancias están en `comun/concordancia.json`.
+
+## Cómo citar
+
+Cada obra tiene su DOI, en la tabla de arriba; es el que remite siempre a la versión más reciente. Por ejemplo:
+
+> Bhikkhu Nandisena (IEBH). *Padarūpasiddhi de Buddhappiya, con su Ṭīkā — traducción al
+> inglés y al español*. Versión 1.1, 2027. <https://doi.org/10.5281/zenodo.25879808>
 
 ## Publicación
 
-El sitio se sirve en <https://gramaticas.buddha-dhamma.net> desde Cloudflare
-Workers (assets estáticos), conectado a este repositorio. Cada `git push` a
-`main` publica.
-
-La configuración está en `wrangler.jsonc`: se publica únicamente `./site`.
-El markdown de `kaccayana/` y los documentos de `comun/` quedan en el
-repositorio pero no se sirven.
-
-Sin paso de compilación: los HTML son estáticos y no hay dependencias que
-instalar.
-
-Rutas: `/kaccayana/` índice de la obra, `/kaccayana/sandhi/` capítulo 1.
-Los estilos y la lógica compartidos están en `site/assets/`; cada capítulo
-define sus propios datos en `window.PALI_CAPITULO` antes de cargar `pali.js`.
+El sitio se sirve desde Cloudflare Workers, conectado a este repositorio: cada envío a `main` publica. Sólo se
+publica `./site` (`wrangler.jsonc`).
 
 ## Licencia
 
-Copyright © 2026 Instituto de Estudios Buddhistas Hispano (IEBH).
+Copyright © 2026–2027 Instituto de Estudios Buddhistas Hispano (IEBH).
 
-El texto pāḷi, la traducción española y los documentos de este repositorio se
-publican bajo [Creative Commons Atribución-NoComercial-SinDerivadas 4.0
-Internacional](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es)
-(CC BY-NC-ND 4.0). El texto legal completo está en `LICENSE`.
+Las traducciones, las notas y los documentos propios de este repositorio se publican bajo [Creative Commons
+Atribución-NoComercial-SinDerivadas 4.0 Internacional](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es) (CC BY-NC-ND 4.0). El texto legal está en `LICENSE`.
+Este material puede ser reproducido para uso personal y distribuido de forma gratuita.
 
-Este material puede ser reproducido para uso personal y distribuido de forma
-gratuita.
-
-Dos precisiones sobre el alcance:
-
-- **Las marcas no van en la licencia.** El logotipo y el nombre del IEBH son
-  marca, y la sección 2(b)(2) de la licencia deja fuera los derechos de marca
-  y de patente. Reproducir el texto no autoriza a usar la marca.
-- **Las obras ajenas conservan la suya.** El Digital Pāḷi Dictionary, que el
-  solucionador consulta como testigo de ocurrencia, se publica bajo
-  CC BY-NC-SA y no cambia de licencia por aparecer aquí. Lo mismo vale para
-  el material tomado de Ven. A. Thitzana, de Rūpasiddhi y del Nyāsa, señalado
-  como suyo en cada caso.
+- **Las marcas no van en la licencia.** Reproducir el texto no autoriza a usar el logotipo ni el nombre del IEBH.
+- **Las obras ajenas conservan la suya.** El Digital Pāḷi Dictionary se publica bajo CC BY-NC-SA. Los textos de
+  GRETIL (`docs/fuentes/gretil/`) conservan la atribución y las condiciones de su cabecera. Lo mismo vale para lo
+  tomado de Ven. A. Thitzana y de otras obras, señalado en cada caso.
 
 ## Textos relacionados
 
-Corpus del Sexto Concilio: <https://buddha-dhamma.net\> ·
-<https://github.com/bthar-mx/OSBCT\>
-
+Corpus del Sexto Concilio: <https://buddha-dhamma.net> · <https://github.com/bthar-mx/OSBCT>
